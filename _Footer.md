@@ -13,6 +13,7 @@
 [ECMAScript](https://github.com/sabrinabm94/javascript/wiki/ECMAScript)
 [Javascript](https://github.com/sabrinabm94/javascript/wiki/Javascript)
 [Tipos primitivos](https://github.com/sabrinabm94/javascript/wiki/Tipos-primitivos)
+[Loops](https://github.com/sabrinabm94/javascript/wiki/Loops)
 
 ### Intermediário
 [Programação funcional](https://github.com/sabrinabm94/javascript/wiki/Programa%C3%A7%C3%A3o-funcional)
