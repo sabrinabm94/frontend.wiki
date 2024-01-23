@@ -30,19 +30,19 @@ npm fund
 npm run build
 ```
 
-## Instalar
+## Instalação
 
 ```jsx
 npm install --save-dev pacote@ˆ0.00.0
 ```
 
-## Atualizar
+## Atualização
 
 ```jsx
 npm update -g firebase-tools
 ```
 
-## Remover
+## Remoção
 
 ```jsx
 npm uninstall nome-do-pacoate
@@ -54,7 +54,7 @@ npm uninstall nome-do-pacoate
 npm ls webpack
 ```
 
-## Problemas
+## Consertar problemas
 
 ### Fix para problemas de memória no node
 
@@ -62,7 +62,7 @@ npm ls webpack
 export NODE_OPTIONS="--max-old-space-size=8192"
 ```
 
-## Fix para Python 2 no Macbook m1
+### Fix para Python 2 no Macbook m1
 
 ```jsx
 cd ingresso-gospel-web/
