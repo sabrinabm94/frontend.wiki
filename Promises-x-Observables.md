@@ -6,6 +6,22 @@
 `const fs = require('fs')`
 `const texto = fs.readFileSync('./arquivo.txt')`
 
+```jsx
+const p1 = Promise.race([
+  new Promise(resolve => setTimeout(resolve, 4000)),
+  new Promise((resolve, reject) => setTimeout(reject, 8000))
+])
+
+const p2 = Promise.race([
+  p1,
+  new Promise(resolve => setTimeout(resolve, 6000)),
+  new Promise(resolve => setTimeout(resolve, 10000)),
+  new Promise((resolve, reject) => setTimeout(reject, 2000))
+])
+
+p2.then(result => console.log(result))
+p2.catch(err => console.error(err))
+```
 
 <h2>Assíncrono</h2>
 <p>É uma forma de realizar funções paralelas, para isso passamos callbacks para a função para que x ação seja executada somente após a finalização da requisição, enquanto seguimos com outras ações da função.</p>
