@@ -1,5 +1,5 @@
 # NPM
-Fix de dependências com versões conflitantes.
+Comandos para de fix para dependências do NPM.
 
 ## Instalação legado
 
