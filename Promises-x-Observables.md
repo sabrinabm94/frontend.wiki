@@ -146,6 +146,8 @@ buscarPokemon
 ```
 
 Com o uso das promises definimos ações futuras para funções que serão executadas no futuro para cada um de seus *Pending, Fulfilled, Rejected e Settled.*
+![Promises(1)](https://github.com/sabrinabm94/javascript/assets/17547039/7e450500-29bc-4c5d-bd69-f7cf157eb36e)
+
 
 O Encadeamento das promises por ser feito por meio do then e catch.
 
