@@ -139,3 +139,25 @@ As classes podem ter as definições de acesso como:
 - público: pode ser acessado por qualquer lugar do sistema
 - privado: pode ser acessado somente dentro da classe que foi declarado
 - protegido: pode ser acesso somente pela classe que foi declarado e seus tipos derivados
+
+```jsx
+class Person {
+  constructor(
+    private age: number = 29,
+    public name: string = 'Sabrina',
+    protected dateBirth: string = '06/01/1994'
+  ) {
+    this.age = age;
+    this.name = name;
+    this.dateBirth = dateBirth;
+  }
+
+  personData(): string {
+    return `${this.name} - ${this.age} - ${this.dateBirth}`;
+  }
+}
+
+const woman: Person = new Person(18, "Lys", "09/03/2003");
+
+console.log(woman.personData());     
+```
