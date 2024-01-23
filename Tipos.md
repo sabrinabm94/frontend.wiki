@@ -1,0 +1,162 @@
+## Tipos primitivos
+
+No javascript temos 5 tipos primitivos
+
+Boolean
+
+Number
+
+String
+
+Null
+
+Undefined
+
+### Boolean
+
+Pode receber os tipos de valores abaixo
+
+```jsx
+let bool: boolean = null;
+bool = undefined;
+
+bool = false;
+bool = true;
+
+bool = (() => true)();
+bool = (() => false)();
+```
+
+### Number
+
+Pode receber os tipos de valores de decimal, hexadecimal, binário e octal.
+
+```jsx
+let num: number = null;
+num = undefined;
+
+num = 0;
+num = 1;
+num = -1;
+num = 1.0;
+num = 0xf00d;
+num = 0b1010;
+num = 0o744;
+
+bool = (() => 100)();
+```
+
+### String
+
+Pode receber os tipos de valores abaixo
+
+```jsx
+let str: string = null;
+str = undefined;
+
+str = 'hello';
+str = "hello";
+str = `hello`;
+
+str = (() => "bye")();
+```
+
+### Null
+
+Pode receber os tipos de valores abaixo
+
+```jsx
+let nu: null = null;
+nu = undefined;
+
+nu = (() => null)();
+nu = (() => undefined)();
+```
+
+### Undefined
+
+Pode receber os tipos de valores abaixo
+
+```jsx
+let und: undefined = undefined;
+und = null;
+
+und = (() => undefined)();
+und = (() => null)();
+```
+
+## Tipos especiais
+
+Temos 5 tipos especiais no Javascript:
+
+Void
+
+Array
+
+Tuple
+
+Enum
+
+Any
+
+### Void
+
+É usado em funções que não retorna nada
+
+```jsx
+function print(message: string): void {
+	console.log(message);
+}
+```
+
+### Array
+
+São listas que podem usar os tipos primitivos como subtipos
+
+```jsx
+let fruits: string[];
+fruits = ["mango", "strawberry", "cramberry", "blueberry"];
+```
+
+### Tuple
+
+São matrizes que podem usar os tipos primitivos como subtipos
+
+```jsx
+let coordenates: [string, number, number];
+
+coordenates = ["hello", 1.4, -100];
+```
+
+### Enum
+
+São matrizes que podem usar os tipos primitivos como subtipos
+
+```jsx
+enum days {
+	MONDAY,
+	TUESDAY,
+	WEDNESDAY,
+	THURSDAY,
+	FRIDAY,
+	SATURNDAY,
+	SUNDAY,
+}
+
+let today: days;
+today = days.WEDNESDAY;
+```
+
+### Any
+
+É o tipo usado quando se quer tipar mas não se quer definir o tipo de uma variável
+
+```jsx
+let user: any = {
+	name: string,
+	age: number
+} = {
+	name: "Sara",
+	age: 26
+}
+```
