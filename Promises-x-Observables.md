@@ -3,30 +3,16 @@
 <!--StartFragment--><h2>Sincrono</h2>
 <p>É uma função pausada a ser realizada uma requisição, e que só será continuada quando essa requisição feita for finalizada.</p>
 
-`const fs = require('fs')`
-`const texto = fs.readFileSync('./arquivo.txt')`
-
 ```jsx
-const p1 = Promise.race([
-  new Promise(resolve => setTimeout(resolve, 4000)),
-  new Promise((resolve, reject) => setTimeout(reject, 8000))
-])
+const fs = require('fs')
 
-const p2 = Promise.race([
-  p1,
-  new Promise(resolve => setTimeout(resolve, 6000)),
-  new Promise(resolve => setTimeout(resolve, 10000)),
-  new Promise((resolve, reject) => setTimeout(reject, 2000))
-])
-
-p2.then(result => console.log(result))
-p2.catch(err => console.error(err))
+const texto = fs.readFileSync('./arquivo.txt')
 ```
 
 <h2>Assíncrono</h2>
 <p>É uma forma de realizar funções paralelas, para isso passamos callbacks para a função para que x ação seja executada somente após a finalização da requisição, enquanto seguimos com outras ações da função.</p>
-<pre><code class="language-jsx">const fs = require('fs')
 
+```jsx
 fs.readFile('./arquivo.txt', (err, dados) =&gt; {
   if (err) throw new Error(err)
   fs.writeFile('./outroarquivo.txt', dados, (err) =&gt; {
@@ -40,14 +26,16 @@ fs.readFile('./arquivo.txt', (err, dados) =&gt; {
     })
   })
 })
-</code></pre>
+```
+
 <p>Entanto vemos acima um exemplo de callback hell, que é um encadeamento de callbacks para funções assíncronas, e para evitar essas situações usamos as promises.</p>
 <h2>Promises</h2>
 <p>É um padrão de desenvolvimento que representa a conclusão de funções assíncronas, que se tornou nativa no JS após o ES6, substituindo os callbacks.</p>
 <p>Podemos considerar sua definição como uma promessa de que a requisição vai ser realizada, com sucesso ou não.</p>
 <h3>New promise</h3>
 <p>Há várias formas de criar uma promise, com o new Promise, como o exemplo abaixo:</p>
-<pre><code class="language-jsx">const fs = require('fs')
+
+```jsx
 const { promisify } = require('util')
 const readFilePromise = promisify(fs.readFile)
 const writeFilePromise = promisify(fs.writeFile)
@@ -72,11 +60,14 @@ readFilePromise('./arquivo.txt')
   .then(outraFuncaoAssincrona)
   .then(maisUmaFuncaoAssincrona)
   .catch(console.error)
-</code></pre>
+```
+
 <p>E como a promise trabalha de forma assíncrona, o resto do código vai continuar a ser executado enquanto ela busca seu retorno.</p>
 <h3>Função assíncrona</h3>
 <p>Outra forma de utilizar as promises é definindo uma função como assíncrona, como em qualquer um dos exemplos abaixo, onde a palavra async indica a promise:</p>
-<pre><code class="language-jsx">async function myFunction() {
+
+```jsx
+async function myFunction() {
   return 'Olá, mundo!';
 }
 
@@ -87,10 +78,13 @@ const myConstArrowFunction = async () =&gt; {
 const myConstFunction = async function() {
   return 'Olá, mundo!';
 }
-</code></pre>
+```
+
 <p><strong>Await</strong></p>
 <p>Também é possível utilizar a promise dentro de uma função async para remover sua característica assíncrona utilizando o await, demonstrado no exemplo abaixo:</p>
-<pre><code class="language-jsx">/**
+
+```jsx
+/**
  * Esperamos a requisição de um pokemon com
  * Id 1 terminar.
  */
@@ -104,12 +98,15 @@ const pokemon = await fetch('&lt;https://pokeapi.co/api/v2/pokemon/1&gt;')
 /**
  * Conseguimos utilizar os dados da promise logo em seguida
  */
-console.log(pokemon.name);
-</code></pre>
+console.log(pokemon.name);}
+```
+
 <p>É uma forma de fazer uma promise esperar pela execução de outra para então continuar, evitando o paralelismo (de ambas as promises serem executadas em conjunto).</p>
 <h3>Fetch</h3>
 <p>O fetch permite você executar ações baseadas no protocolo HTTP para fazer requisições, sendo a resposta do Fetch uma promise, sendo necessário indicar que você deseja o json (ou xml) do corpo da resposta para filtrar o conteúdo do retorno.</p>
-<pre><code class="language-jsx">/**
+
+```jsx
+/**
  * Criamos uma constante que seu valor
  * está ligado a uma função fetch que
  * nesse exemplo é uma busca na pokeapi
@@ -133,12 +130,15 @@ buscarPokemon
      */
     console.log(res);
   });
-</code></pre>
+```
+
 <p>Com o uso das promises definimos ações futuras para funções que serão executadas no futuro para cada um de seus <em>Pending, Fulfilled, Rejected e Settled.</em></p>
 <p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ea9078c6-a838-4e85-bcae-14d6d44e6b5d/Untitled.png" alt="Untitled"></p>
 <p>O Encadeamento das promises por ser feito por meio do then e catch.</p>
 <p>O ES9 trouxe o finally que será executado independente da promise ser resolvida ou rejeitada.</p>
-<pre><code class="language-jsx">const p = new Promise((resolve, reject) =&gt; {
+
+```jsx
+const p = new Promise((resolve, reject) =&gt; {
   if (Math.random() &gt; 0.5) resolve('yay')
   reject('no')
 })
@@ -146,11 +146,13 @@ buscarPokemon
 p.then(console.log)
 .catch(console.error)
 .finally(() =&gt; console.log('Eu sempre sou executado')
-</code></pre>
+```
+
 <h3>Promise.all</h3>
 <p>É utilizado para executar uma série de promises e aguardar que todas tenham o seu retorno para então continuar a execução, usado pegar informações de várias apis que não são relacionadas.</p>
 <p>Recebendo um array de promises e executando todas elas, caso todas tenham sucesso o método all terá sucesso, caso uma tenha falha, o método retornará um erro.</p>
-<pre><code class="language-jsx">Promise.all([
+
+```jsx
   new Promise(resolve =&gt; setTimeout(resolve, 1500)),
   new Promise(resolve =&gt; setTimeout(resolve, 900)),
   new Promise(resolve =&gt; setTimeout(resolve, 2200))
@@ -158,10 +160,14 @@ p.then(console.log)
 .then(results =&gt; results.length.b.c)
 .then(c =&gt; console.info(c))
 .catch(err =&gt; console.error(err))
-</code></pre>
+```
+
+
 <h3>Promise.allSettled</h3>
 <p>Chegou com o ES8, para executar um array de promises paralelas mas que retornasse o resultado de todas elas e não somente ou erro ou os sucessos, e sim ambos.</p>
-<pre><code class="language-jsx">const promises = [ fetch('index.html'), fetch('&lt;https://does-not-exist/&gt;') ];
+
+```jsx
+const promises = [ fetch('index.html'), fetch('&lt;https://does-not-exist/&gt;') ];
 const results = await Promise.allSettled(promises);
 const successfulPromises = results.filter(p =&gt; p.status === 'fulfilled');
 
@@ -170,10 +176,13 @@ const successfulPromises = results.filter(p =&gt; p.status === 'fulfilled');
   { status: 'resolved', value: 'valor da resolução' },
   { status: 'rejected', reason: 'mensagem de erro' }
 ]
-</code></pre>
+```
+
 <h3>Promise.race</h3>
 <p>Recebe um array de promises e executa todos o mesmo tempo, a primeira destas que tiver retorno, será o retorno do método.</p>
-<pre><code class="language-jsx">const p1 = Promise.race([
+
+```jsx
+const p1 = Promise.race([
   new Promise(resolve =&gt; setTimeout(resolve, 4000)),
   new Promise((resolve, reject) =&gt; setTimeout(reject, 8000))
 ])
@@ -187,7 +196,8 @@ const p2 = Promise.race([
 
 p2.then(result =&gt; console.log(result))
 p2.catch(err =&gt; console.error(err))
-</code></pre>
+```
+
 <h2>Observable</h2>
 
 Observables | Promises
@@ -199,11 +209,13 @@ Provide the map for forEach, filter, reduce, retry, and retryWhen operators. | D
 Deliver errors to the subscribers. | Push errors to the child promises.
 
 
-<h2>Documentações</h2>
+<h2>Complementos</h2>
 <p><a href="https://medium.com/trainingcenter/entendendo-promises-de-uma-vez-por-todas-32442ec725c2">Entendendo promises de uma vez por todas</a></p>
 <!-- notionvc: b72352f8-2ff3-4514-84c8-276d1b1d472a --><!--EndFragment-->
 </body>
-</html>## Sincrono
+</html>
+
+## Sincrono
 
 É uma função pausada a ser realizada uma requisição, e que só será continuada quando essa requisição feita for finalizada.
 
