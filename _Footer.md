@@ -1,17 +1,19 @@
-# Pacotes
+# Arquivos
+
+## Pacotes
 [Gerenciamento de pacotes](https://github.com/sabrinabm94/javascript/wiki/Gerenciador-de-pacotes)
 [Dependências de desenvolvimento](https://github.com/sabrinabm94/javascript/wiki/Depend%C3%AAncias-de-desenvolvimento)
 
-# Conceitos
-## Básicos
+## Conceitos
+### Básicos
 [Javascript](https://github.com/sabrinabm94/javascript/wiki/Javascript)
 [Tipos primitivos](https://github.com/sabrinabm94/javascript/wiki/Tipos-primitivos)
 
-## Intermediário
+### Intermediário
 [Programação funcional](https://github.com/sabrinabm94/javascript/wiki/Programa%C3%A7%C3%A3o-funcional)
 [Promises x Observables](https://github.com/sabrinabm94/javascript/wiki/Promises-x-Observables)
 
-## Avançados
+### Avançados
 [Expressões](https://github.com/sabrinabm94/javascript/wiki/Express%C3%B5es)
 [Módulos](https://github.com/sabrinabm94/javascript/wiki/M%C3%B3dulos)
 [Prototype](https://github.com/sabrinabm94/javascript/wiki/Prototype)
