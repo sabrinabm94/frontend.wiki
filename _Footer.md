@@ -6,6 +6,7 @@
 
 ## Conceitos de programação
 [Micro serviços x monolito](https://github.com/sabrinabm94/javascript/wiki/Micro-servi%C3%A7os-x-Mon%C3%B3lito)
+[Solid](https://github.com/sabrinabm94/javascript/wiki/Solid)
 
 ## Conceitos do Javascript
 ### Básicos
