@@ -1,1 +1,1 @@
-Documentações sobre Javascript
+Documentações sobre Javascript.
