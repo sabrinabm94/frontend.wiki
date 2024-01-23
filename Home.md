@@ -1,1 +1,1 @@
-Welcome to the javascript wiki!
+Documentações sobre Javascript
