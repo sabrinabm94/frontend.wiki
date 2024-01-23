@@ -1,4 +1,6 @@
 # NPM
+Fix de dependências com versões conflitantes.
+
 ## Instalação legado
 
 ```jsx
@@ -14,7 +16,7 @@ npm install --force
 
 ## Atualização
 
-```json
+```jsx
 npm cache clean --force
 
 npm outdated
@@ -30,25 +32,25 @@ npm run build
 
 ## Instalar
 
-```json
+```jsx
 npm install --save-dev pacote@ˆ0.00.0
 ```
 
 ## Atualizar
 
-```json
+```jsx
 npm update -g firebase-tools
 ```
 
 ## Remover
 
-```json
+```jsx
 npm uninstall nome-do-pacoate
 ```
 
 ## Ver versões do pacote necessárias pelo projeto
 
-```json
+```jsx
 npm ls webpack
 ```
 
@@ -56,13 +58,13 @@ npm ls webpack
 
 ### Fix para problemas de memória no node
 
-```json
+```jsx
 export NODE_OPTIONS="--max-old-space-size=8192"
 ```
 
 ## Fix para Python 2 no Macbook m1
 
-```json
+```jsx
 cd ingresso-gospel-web/
 
 brew install pyenv
