@@ -3,7 +3,7 @@ O método forEach do JavaScript é uma ferramenta popular para iterar listas.
 Ele executa uma função fornecida uma vez para cada elemento da lista. 
 No entanto, diferentemente dos loops for ou while, o forEach foi projetado para executar a função para cada elemento, sem um mecanismo integrado para interromper ou parar o loop prematuramente.
 
-`
+```js
 const fruits = ["apple", "banana", "cherry"];
 
 fruits.forEach(function(fruit) {
@@ -14,7 +14,7 @@ fruits.forEach(function(fruit) {
 apple
 banana
 cherry
-`
+``
 
 ## Break
 Uma limitação importante do forEach é a incapacidade de parar ou interromper o loop usando instruções de controle tradicionais como break ou return. 
