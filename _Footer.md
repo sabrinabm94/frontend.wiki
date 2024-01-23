@@ -9,7 +9,7 @@
 [Solid](https://github.com/sabrinabm94/javascript/wiki/Solid)
 
 ## Conceitos do Javascript
-### Básicos
+### Básico
 [ECMAScript](https://github.com/sabrinabm94/javascript/wiki/ECMAScript)
 [Javascript](https://github.com/sabrinabm94/javascript/wiki/Javascript)
 [Tipos primitivos](https://github.com/sabrinabm94/javascript/wiki/Tipos-primitivos)
@@ -18,7 +18,10 @@
 [Programação funcional](https://github.com/sabrinabm94/javascript/wiki/Programa%C3%A7%C3%A3o-funcional)
 [Promises x Observables](https://github.com/sabrinabm94/javascript/wiki/Promises-x-Observables)
 
-### Avançados
+### Avançado
 [Expressões](https://github.com/sabrinabm94/javascript/wiki/Express%C3%B5es)
 [Módulos](https://github.com/sabrinabm94/javascript/wiki/M%C3%B3dulos)
 [Prototype](https://github.com/sabrinabm94/javascript/wiki/Prototype)
+
+## Outros
+[Git](https://github.com/sabrinabm94/javascript/wiki/Git)
