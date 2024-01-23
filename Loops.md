@@ -14,13 +14,13 @@ fruits.forEach(function(fruit) {
 apple
 banana
 cherry
-``
+```
 
 ## Break
 Uma limitação importante do forEach é a incapacidade de parar ou interromper o loop usando instruções de controle tradicionais como break ou return. 
 Se você tentar usar break dentro de forEach, encontrará um erro de sintaxe porque break não é aplicável em uma função de retorno de chamada.
 
-`
+```js
 const numbers = [1, 2, 3, 4, 5];
 
 numbers.forEach(number => {
@@ -28,14 +28,15 @@ numbers.forEach(number => {
     break; // Syntax Error: Illegal break statement
   }
   console.log(number);
-});`
+});
+```
 
 Quando você tenta usar break em um loop forEach, o JavaScript gera um erro de sintaxe. Isso ocorre porque break foi projetado para ser usado em loops tradicionais (como for, while, do...while) e não é reconhecido na função de retorno de chamada de forEach.
 
 ## Return
 Em outros loops ou funções, o return sai do loop ou função, retornando um valor, se especificado.
 
-`
+```js
 const numbers = [1, 2, 3, 4, 5];
 
 numbers.forEach(number => {
@@ -50,7 +51,7 @@ numbers.forEach(number => {
 2
 4
 5
-`
+```
 
 No contexto de forEach, return não sai do loop. Em vez disso, ele simplesmente sai da iteração atual da função de retorno de chamada e passa para o próximo elemento da matriz.
 
@@ -63,7 +64,8 @@ Flexibilidade: permite o uso de instruções break, continue e return.
 Legibilidade: Oferece sintaxe clara e concisa, tornando o código mais fácil de ler e entender.
 Versatilidade: Capaz de iterar em uma ampla variedade de objetos iteráveis, não apenas em listas.
 
-`const numbers = [1, 2, 3, 4, 5];
+```js
+const numbers = [1, 2, 3, 4, 5];
 
 for (const number of numbers) {
   if (number > 3) {
@@ -75,7 +77,8 @@ for (const number of numbers) {
 //
 1
 2
-3`
+3
+```
 
 # Complemento
 (JavaScript Interview: Can You Stop or Break a forEach Loop? 🛑)]https://javascript.plainenglish.io/javascript-interview-can-you-stop-or-break-a-foreach-loop-9608ba2a1710]
