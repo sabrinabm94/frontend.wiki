@@ -33,7 +33,7 @@ ssh-add --apple-use-keychain ~/.ssh/id_rsa
 pbcopy < ~/.ssh/id_rsa.pub
 //agora vá no [github](https://github.com/settings/keys) ou no [bitbucket](https://bitbucket.org/account/settings/ssh-keys/) e adicione a chave SSH
 
-open /Users/sabrinamoreira/.ssh/known_hosts
+open /Users/user/.ssh/known_hosts
 //ao abrir o arquivo, pule uma linha e cole sua chave ssh aqui
 ```
 
@@ -61,7 +61,7 @@ Use o comando abaixo
 
 ```jsx
 
-open /Users/sabrinamoreira/.ssh/known_hosts
+open /Users/user/.ssh/known_hosts
 
 //verique os ips e remova um a um com o comando abaixo
 ssh-keygen -R ip-da-listagem
