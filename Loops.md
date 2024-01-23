@@ -3,7 +3,9 @@ O método forEach do JavaScript é uma ferramenta popular para iterar listas.
 Ele executa uma função fornecida uma vez para cada elemento da lista. 
 No entanto, diferentemente dos loops for ou while, o forEach foi projetado para executar a função para cada elemento, sem um mecanismo integrado para interromper ou parar o loop prematuramente.
 
-`const fruits = ["apple", "banana", "cherry"];
+`
+const fruits = ["apple", "banana", "cherry"];
+
 fruits.forEach(function(fruit) {
   console.log(fruit);
 });
@@ -18,7 +20,9 @@ cherry
 Uma limitação importante do forEach é a incapacidade de parar ou interromper o loop usando instruções de controle tradicionais como break ou return. 
 Se você tentar usar break dentro de forEach, encontrará um erro de sintaxe porque break não é aplicável em uma função de retorno de chamada.
 
-`const numbers = [1, 2, 3, 4, 5];
+`
+const numbers = [1, 2, 3, 4, 5];
+
 numbers.forEach(number => {
   if (number > 3) {
     break; // Syntax Error: Illegal break statement
@@ -31,7 +35,9 @@ Quando você tenta usar break em um loop forEach, o JavaScript gera um erro de s
 ## Return
 Em outros loops ou funções, o return sai do loop ou função, retornando um valor, se especificado.
 
-`const numbers = [1, 2, 3, 4, 5];
+`
+const numbers = [1, 2, 3, 4, 5];
+
 numbers.forEach(number => {
   if (number === 3) {
     return; // Exits only the current iteration
