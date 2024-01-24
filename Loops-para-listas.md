@@ -108,3 +108,4 @@ for (const number of numbers) {
 
 # Complemento
 [JavaScript Interview: Can You Stop or Break a forEach Loop? 🛑](https://javascript.plainenglish.io/javascript-interview-can-you-stop-or-break-a-foreach-loop-9608ba2a1710)
+[9 Ways to Loop Arrays in JavaScript](https://levelup.gitconnected.com/9-ways-to-loop-arrays-in-javascript-75abd3f6193a)
