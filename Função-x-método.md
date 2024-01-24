@@ -6,6 +6,7 @@ As funções são como os blocos de construção do seu código, permitindo divi
 function greet(name) {
   return "Hello, " + name + "!";
 }
+console.log(greet("Zoe Ishigara"));
 ```
 
 # Métodos 
@@ -19,6 +20,7 @@ let person = {
     return "Hello, " + this.firstName + " " + this.lastName;
   }
 };
+console.log(person.greet());
 ```
 
 
