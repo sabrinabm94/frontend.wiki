@@ -235,6 +235,15 @@ Suas vantagens comparadas aos promises podem ser vistas abaixo:
 As observables tem 3 callbacks, complete, next e error.
 
 ```jsx
+getData(): Observable<Data> {
+  return this.http.get<Data>(this.apiUrl).pipe(
+    catchError(error => {
+      console.error('Data fetch failed:', error);
+      return of({} as Data); // Return default value or empty object
+    })
+  );
+}
+
 oneFunction = new Observable((observer) => {
     observer.next('1');
     observer.next('2');
@@ -242,9 +251,12 @@ oneFunction = new Observable((observer) => {
   });
 
 this.oneFunction.subscribe();
+this.oneFunction.unsubscribe(); //lembre-se de sempre unsubscribe o observable após ser utilizado, para evitar problemas de performance, por exemplo, ao ser destruido o componente ou serviço.
 ```
 
 Deve ser passado o observer como objeto para poder utilizar os callbacks do observable, para ser instanciado e executado, o observable precisa user o método subscribe.
+
+
 
 ## Complementos
 
