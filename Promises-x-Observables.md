@@ -235,15 +235,6 @@ Suas vantagens comparadas aos promises podem ser vistas abaixo:
 As observables tem 3 callbacks, complete, next e error.
 
 ```jsx
-getData(): Observable<Data> {
-  return this.http.get<Data>(this.apiUrl).pipe(
-    catchError(error => {
-      console.error('Data fetch failed:', error);
-      return of({} as Data); // Return default value or empty object
-    })
-  );
-}
-
 oneFunction = new Observable((observer) => {
     observer.next('1');
     observer.next('2');
