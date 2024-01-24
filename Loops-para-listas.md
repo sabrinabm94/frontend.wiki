@@ -1,5 +1,5 @@
 # For
-Método traadicional de loop, que te dá acesso a cada elemento, ao contador do loop e controle de cada operação.
+Método tradicional de loop, que te dá acesso a cada elemento, ao contador do loop e controle de cada operação.
 
 ```js
 const fruits = ['Apple', 'Banana', 'Cherry'];
@@ -11,7 +11,18 @@ for (let i = 0; i < fruits.length; i++) {
 ```
 
 # While
+O loop while é excelente quando a duração do loop depende de uma condição diferente do comprimento do array. Ele continua funcionando enquanto a condição for verdadeira. É útil quando a condição de encerramento é dinâmica e pode mudar durante a execução do loop.
 
+```js
+const fruits = ['Apple', 'Banana', 'Cherry'];
+let i = 0;
+while (i < fruits.length) {
+  console.log(fruits[i]);
+  i++;
+}
+// Result
+// Apple, Banana, Cherry
+```
 
 # ForEach 
 O método forEach do JavaScript é uma ferramenta popular para iterar listas por deixar o código menor e legível. 
