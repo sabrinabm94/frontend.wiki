@@ -29,3 +29,8 @@ console.log(person.greet());
 | Functions are independent code blocks. | Methods are functions bound to objects. |
 | Functions are called directly by their name, like functionName(). | Methods are invoked through objects using dot notation, such as object.method(). |
 | Methods are invoked through objects using dot notation, such as object.method(). | Methods are specialized for actions related to a specific object. |
+
+
+
+# Complemento
+[Function vs Method in JavaScript? 🤔](https://medium.com/@jsomineni/function-vs-method-in-javascript-1d92b3d4eae4)
