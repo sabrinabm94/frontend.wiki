@@ -1,4 +1,28 @@
-| Function | Method |
+# Funções 
+Uma função é um bloco de código reutilizável que executa uma tarefa específica ou um conjunto de tarefas.
+As funções são como os blocos de construção do seu código, permitindo dividir tarefas complexas em partes menores, retilizáveis e gerenciáveis. 
+
+```js
+function greet(name) {
+  return "Hello, " + name + "!";
+}
+```
+
+# Métodos 
+Métodos são funções armazenadas como propriedades de objetos e usadas para definir o comportamento desse objeto.
+
+```js
+let person = {
+  firstName: "Zoe",
+  lastName: "Ishigara",
+  greet: function() {
+    return "Hello, " + this.firstName + " " + this.lastName;
+  }
+};
+```
+
+
+| Funções | Métodos |
 | --- | --- |
 | Functions are independent code blocks. | Methods are functions bound to objects. |
 | Functions are called directly by their name, like functionName(). | Methods are invoked through objects using dot notation, such as object.method(). |
