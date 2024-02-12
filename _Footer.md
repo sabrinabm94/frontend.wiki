@@ -23,6 +23,7 @@
 [Programação funcional](https://github.com/sabrinabm94/javascript/wiki/Programa%C3%A7%C3%A3o-funcional)
 [Promises x Observables](https://github.com/sabrinabm94/javascript/wiki/Promises-x-Observables)
 [Currying](https://github.com/sabrinabm94/javascript/wiki/Currying)
+[Compose](https://github.com/sabrinabm94/javascript/wiki/Compose)
 
 ### Avançado
 [Expressões](https://github.com/sabrinabm94/javascript/wiki/Express%C3%B5es)
