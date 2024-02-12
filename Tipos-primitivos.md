@@ -71,6 +71,15 @@ str = (() => "bye")();
 **Icamento**
 Faz todas as variaveis usadas serem criadas no topo do arquivo, mas sem valor atribuido (undefined).
 
+```js
+console.log(hi);
+//undefined
+
+var hi = "oi";
+console.log(hi);
+//oi
+```
+
 ### Null
 Uma variável com o tipo null é considerada com valor atribuido.
 Pode receber os tipos de valores abaixo
