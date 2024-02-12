@@ -2,15 +2,15 @@
 
 No javascript temos 5 tipos primitivos
 
-Boolean
+* Boolean
 
-Number
+* Number
 
-String
+* String
 
-Null
+* Null
 
-Undefined
+* Undefined
 
 ### Boolean
 
