@@ -68,6 +68,9 @@ str = `hello`;
 str = (() => "bye")();
 ```
 
+**Icamento**
+Faz todas as variaveis usadas serem criadas no topo do arquivo, mas sem valor atribuido (undefined).
+
 ### Null
 Uma variável com o tipo null é considerada com valor atribuido.
 Pode receber os tipos de valores abaixo
