@@ -96,15 +96,11 @@ und = (() => null)();
 
 Temos 5 tipos especiais no Javascript:
 
-Void
-
-Array
-
-Tuple
-
-Enum
-
-Any
+* Void
+* Array
+* Tuple
+* Enum
+* Any
 
 ### Void
 
