@@ -104,6 +104,10 @@ und = (() => undefined)();
 und = (() => null)();
 ```
 
+### Object
+Funciona como um array associativo em outras linguagens com propriedades de chave e valor.
+
+
 ## Tipos especiais
 
 Temos 5 tipos especiais no Javascript:
@@ -175,3 +179,5 @@ let user: any = {
 	age: 26
 }
 ```
+
+# Referencias
