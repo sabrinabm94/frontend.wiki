@@ -46,6 +46,11 @@ num = 0b1010;
 num = 0o744;
 
 bool = (() => 100)();
+
+console.log(typeof NaN);
+console.log(typeof -infinity);
+console.log(typeof +infinity);
+
 ```
 
 ### String
