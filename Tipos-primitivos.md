@@ -69,7 +69,7 @@ str = (() => "bye")();
 ```
 
 ### Null
-
+Uma variável com o tipo null é considerada com valor atribuido.
 Pode receber os tipos de valores abaixo
 
 ```jsx
@@ -81,7 +81,7 @@ nu = (() => undefined)();
 ```
 
 ### Undefined
-
+Uma variável com valor Undefined não é considerada com valor atribuído.
 Pode receber os tipos de valores abaixo
 
 ```jsx
