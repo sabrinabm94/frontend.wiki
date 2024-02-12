@@ -17,6 +17,7 @@
 [Função x método](https://github.com/sabrinabm94/javascript/wiki/Função-x-método/)
 [Loops para listas](https://github.com/sabrinabm94/javascript/wiki/Loops-para-listas)
 [Loops para objetos](https://github.com/sabrinabm94/javascript/wiki/Loops-para-objetos)
+[This](https://github.com/sabrinabm94/javascript/wiki/This)
 
 ### Intermediário
 [Programação funcional](https://github.com/sabrinabm94/javascript/wiki/Programa%C3%A7%C3%A3o-funcional)
