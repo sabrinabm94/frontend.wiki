@@ -2,6 +2,23 @@
 Possui tipagem dinâmica e fraca, case sensitive com uso opcional de ;
 É considerada multiparadigma (Orientação a objetos, imperativo e funcional).
 
+Exemplo de tipagem fraca e dinâmica
+```js
+let one = 1;
+console.log(one);
+//1
+
+one = "one";
+console.log(one);
+//one
+```
+
+Exemplo de case sensitive
+```js
+console.log(one);
+console.Log(one); //uncaght typeerror
+```
+
 ## Para que serve ?
 É usada para manipular o html, alterando estilos, sua estrutura e criando ou alterando eventos.
 Pode ser usada no backend com o node.js
