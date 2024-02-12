@@ -107,6 +107,9 @@ und = (() => null)();
 ### Object
 Funciona como um array associativo em outras linguagens com propriedades de chave e valor.
 
+```js
+
+```
 
 ## Tipos especiais
 
@@ -181,3 +184,4 @@ let user: any = {
 ```
 
 # Referencias
+https://www.youtube.com/watch?v=x89T_rGiFiY&list=PLnDvRpP8BneysKU8KivhnrVaKpILD3gZ6&index=10
