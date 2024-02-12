@@ -16,7 +16,7 @@ console.log(one);
 Exemplo de case sensitive
 ```js
 console.log(one);
-console.Log(one); //uncaght typeerror
+console.Log(one); //Uncaght TypeError
 
 function myFunction() {
 console.log("A great function");
@@ -26,7 +26,7 @@ myFunction();
 //A great function
 
 MyFunction();
-//uncaght typeerror
+//Uncaught ReferenceError: MyFunction is not defined
 ```
 
 ## Para que serve ?
