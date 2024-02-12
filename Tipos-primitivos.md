@@ -3,14 +3,11 @@
 No javascript temos 5 tipos primitivos
 
 * Boolean
-
 * Number
-
 * String
-
 * Null
-
 * Undefined
+* Object
 
 ### Boolean
 
