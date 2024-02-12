@@ -9,6 +9,8 @@ No javascript temos 5 tipos primitivos
 * Undefined
 * Object
 
+Podemos chegar o tipo usando a função **typeof**.
+
 ### Boolean
 
 Pode receber os tipos de valores abaixo
