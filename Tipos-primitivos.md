@@ -108,7 +108,12 @@ und = (() => null)();
 Funciona como um array associativo em outras linguagens com propriedades de chave e valor.
 
 ```js
+let obj = {
+name: "Sabrina",
+age: 30,
+}
 
+console.log(obj.name);
 ```
 
 ## Tipos especiais
