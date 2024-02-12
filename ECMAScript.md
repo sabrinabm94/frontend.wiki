@@ -1,4 +1,4 @@
-# ES
+# European Computer Manufacture`s Association - ES
 
 O ECMAScript é um conjunto de regras que os criadores de navegadores devem seguir para garantir a padronização e suporte do javascript, que é linguagem que roda nos navegadores.
 
