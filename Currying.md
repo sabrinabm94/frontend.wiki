@@ -27,3 +27,6 @@ const hello = greeting('Hello');
 hello('World'); // Hello World
 hello('Matheus'); // Hello Matheus
 ```
+
+# Referências
+[TUDO que você deve estudar de JavaScript antes do React - YouTube](https://www.youtube.com/watch?v=37SwqREHRGI)
