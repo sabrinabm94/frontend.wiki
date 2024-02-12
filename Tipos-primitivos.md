@@ -9,7 +9,7 @@ No javascript temos 5 tipos primitivos
 * Undefined
 * Object
 
-Podemos chegar o tipo usando a função **typeof**.
+Podemos chegar o tipo usando o operador **typeof**.
 
 ### Boolean
 
