@@ -1,10 +1,13 @@
-# European Computer Manufacture`s Association - ES
+# European Computer Manufacture`s Association - ECMA Internation
+É uma organização global que cria padrões para utilização da comunicação envolvendo a tecnologia.
 
+# ECMAScript
 O ECMAScript é um conjunto de regras que os criadores de navegadores devem seguir para garantir a padronização e suporte do javascript, que é linguagem que roda nos navegadores.
 
 Então o ECMAScript são as diretivas do javascript que estão sempre em atualização para fazer o alinhamento entre os navegadores e a evolução do js.
 
 ## ES6 - ECMAScript 6 - ES2015
+Após 2015 o ECMAscript passou a ser relacionado ao ano e não mais a versão.
 
 Infelizmente a maioria dos navegadores ainda não suportam as novas diretivas do ES6, que foram feitas para evoluir alguns problemas antigos do js e escalar melhor em aplicações complexas.
 
