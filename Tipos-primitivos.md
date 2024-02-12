@@ -112,8 +112,12 @@ let obj = {
 name: "Sabrina",
 age: 30,
 }
-
 console.log(obj.name);
+//Sabrina
+
+obj.name = "Sara";
+console.log(obj.name);
+//Sara
 ```
 
 ## Tipos especiais
