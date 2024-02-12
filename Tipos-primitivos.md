@@ -142,7 +142,7 @@ function print(message: string): void {
 
 ### Array
 
-São listas que podem usar os tipos primitivos como subtipos
+São objeto usados como listas que podem usar os tipos primitivos como subtipos
 
 ```jsx
 let fruits: string[];
