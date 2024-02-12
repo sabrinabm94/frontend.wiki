@@ -17,6 +17,16 @@ Exemplo de case sensitive
 ```js
 console.log(one);
 console.Log(one); //uncaght typeerror
+
+function myFunction() {
+console.log("A great function");
+}
+
+myFunction();
+//A great function
+
+MyFunction();
+//uncaght typeerror
 ```
 
 ## Para que serve ?
