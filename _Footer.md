@@ -10,6 +10,7 @@
 
 ## Conceitos do Javascript
 ### Básico
+[DOM](https://github.com/sabrinabm94/javascript/wiki/Document-Object-Model-DOM)
 [ECMAScript](https://github.com/sabrinabm94/javascript/wiki/ECMAScript)
 [Javascript](https://github.com/sabrinabm94/javascript/wiki/Javascript)
 [Tipos primitivos](https://github.com/sabrinabm94/javascript/wiki/Tipos-primitivos)
