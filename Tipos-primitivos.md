@@ -24,6 +24,9 @@ bool = true;
 
 bool = (() => true)();
 bool = (() => false)();
+
+console.log(typeof bool);
+//boolean
 ```
 
 ### Number
