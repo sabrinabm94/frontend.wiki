@@ -142,7 +142,8 @@ function print(message: string): void {
 
 ### Array
 
-São objeto usados como listas que podem usar os tipos primitivos como subtipos
+São objeto usados como listas que podem usar os tipos primitivos como subtipos. 
+Não há listas associativas e por isso sua navegação é somente por índice.
 
 ```jsx
 let fruits: string[];
