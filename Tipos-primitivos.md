@@ -147,7 +147,18 @@ Não há listas associativas e por isso sua navegação é somente por índice.
 
 ```jsx
 let fruits: string[];
-fruits = ["mango", "strawberry", "cramberry", "blueberry"];
+fruits = ["mango", "strawberry", "cramberry", "blackberry"];
+console.log(fruits);
+//["mango", "strawberry", "cramberry", "blackberry"]
+
+fruits[1] = "blueberry";
+console.log(fruits);
+//["mango", "blueberry", "strawberry", "cramberry", "blackberry"]
+
+console.log(fruits[1]);
+//"blueberry"
+
+
 ```
 
 ### Tuple
