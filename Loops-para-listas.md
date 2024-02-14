@@ -6,7 +6,6 @@ const fruits = ['Apple', 'Banana', 'Cherry'];
 for (let i = 0; i < fruits.length; i++) {
   console.log(`Fruit ${i}: ${fruits[i]}`);
 }
-// Result
 // Fruit 0: Apple, Fruit 1: Banana, Fruit 2: Cherry
 ```
 
@@ -20,7 +19,6 @@ while (i < fruits.length) {
   console.log(fruits[i]);
   i++;
 }
-// Result
 // Apple, Banana, Cherry
 ```
 
@@ -31,6 +29,7 @@ const i = 3;
 while (i < 4) {
   console.log("Loop infinido rodando...");
 }
+//Loop infinido rodando..
 ```
 
 # ForEach 
@@ -45,10 +44,7 @@ fruits.forEach(function(fruit) {
   console.log(fruit);
 });
 
-//result
-apple
-banana
-cherry
+//apple banana cherry
 ```
 
 ## Break
@@ -81,11 +77,7 @@ numbers.forEach(number => {
   console.log(number);
 });
 
-//retorno
-1
-2
-4
-5
+// 1 2 4 5
 ```
 
 No contexto de forEach, return não sai do loop. Em vez disso, ele simplesmente sai da iteração atual da função de retorno de chamada e passa para o próximo elemento da matriz.
@@ -109,10 +101,7 @@ for (const number of numbers) {
   console.log(number);
 }
 
-//
-1
-2
-3
+//1 2 3
 ```
 
 # Complemento
