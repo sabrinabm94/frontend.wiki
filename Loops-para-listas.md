@@ -62,7 +62,34 @@ numbers.forEach(number => {
 });
 ```
 
-Quando você tenta usar break em um loop forEach, o JavaScript gera um erro de sintaxe. Isso ocorre porque break foi projetado para ser usado em loops tradicionais (como for, while, do...while) e não é reconhecido na função de retorno de chamada de forEach.
+Quando você tenta usar break em um loop forEach, o JavaScript gera um erro de sintaxe.
+Isso ocorre porque break foi projetado para ser usado em loops tradicionais (como for, while, do...while) e não é reconhecido na função de retorno de chamada de forEach.
+
+```js
+for(let i = 10; i > 0; i--) {
+
+if(i == 4) {
+continue;
+
+// Vai pular o 4, indo para o 3
+}
+
+if(i === 2) {
+break;
+
+// Vai parar o look aqui, sendo último valor impresso o 3
+}
+
+console.log(i);
+}
+```
+
+## Continue
+É utilizado para pular uma instrução.
+
+```js
+
+```
 
 ## Return
 Em outros loops ou funções, o return sai do loop ou função, retornando um valor, se especificado.
