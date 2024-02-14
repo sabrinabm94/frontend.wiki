@@ -1,6 +1,7 @@
 # Funções 
 Uma função é um bloco de código reutilizável que executa uma tarefa específica ou um conjunto de tarefas.
 As funções são como os blocos de construção do seu código, permitindo dividir tarefas complexas em partes menores, retilizáveis e gerenciáveis. 
+Uma função precisa ser invocada para ser executada, e tem a opção de retornar algum valor dela com o return.
 
 ```js
 function greet(name) {
