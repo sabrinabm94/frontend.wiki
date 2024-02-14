@@ -29,7 +29,7 @@ const i = 3;
 while (i < 4) {
   console.log("Loop infinido rodando...");
 }
-//Loop infinido rodando..
+// Loop infinido rodando..
 ```
 
 # ForEach 
@@ -44,7 +44,7 @@ fruits.forEach(function(fruit) {
   console.log(fruit);
 });
 
-//apple banana cherry
+// apple banana cherry
 ```
 
 ## Break
@@ -101,7 +101,7 @@ for (const number of numbers) {
   console.log(number);
 }
 
-//1 2 3
+// 1 2 3
 ```
 
 # Complemento
