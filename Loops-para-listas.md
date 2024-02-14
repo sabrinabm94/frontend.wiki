@@ -24,6 +24,15 @@ while (i < fruits.length) {
 // Apple, Banana, Cherry
 ```
 
+É preciso cuidar com o loop infinido, que faz o while nunca ser quebrado e rodar infinitamente.
+
+```js
+const i = 3;
+while (i < 4) {
+  console.log("Loop infinido rodando...");
+}
+```
+
 # ForEach 
 O método forEach do JavaScript é uma ferramenta popular para iterar listas por deixar o código menor e legível. 
 Ele executa uma função fornecida uma vez para cada elemento da lista. 
