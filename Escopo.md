@@ -1,6 +1,28 @@
 # Global
 É o escopo geral, onde todas as variáveis podem ser lidas em todas as áreas do arquivo javascript em questão.
 
+```js
+// escopo global
+let name = 'Sabrina';
+
+function notAGlobalScope() {
+// escopo específico
+let nickname = 'Brina';
+let name = 'Sara';
+
+console.log(name); //Sara
+
+name = 'Rebeka';
+console.log(name); //Rebeka
+}
+
+console.log(name); //Sabrina
+
+notAGlobalScope();
+console.log(nickname); //Undefined
+console.log(name); //Rebeka
+```
+
 # Específico
 Se uma variável é definida dentro de uma função, existirá somente dentro desta função, e será undefined nos outros blocos de código do arquivo javascript.
 
