@@ -12,7 +12,7 @@ No exemplo abaixo, vamos adicionar uma lista de frutas a uma tela html.
 let fruits = ['redberry', 'blueberry', 'blackberry', 'raspberry'];
 
 let htmlList = document.createElement('ul');
-htmlList.addClass('fruits-list');
+htmlList.classList.add('fruits-list');
 let htmlBody = document.getElementsByTagName('body');
 htmlBody[0].appendChild(htmlList);
 
