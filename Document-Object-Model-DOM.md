@@ -15,7 +15,7 @@ let htmlList = document.createElement('ul');
 let htmlBody = document.getElementsByTagName('body');
 htmlBody[0].appendChild(htmlList);
 
-let htmlListInBody = document.getElementByTagName('ul');
+let htmlListInBody = document.getElementsByTagName('ul');
 console.log(htmlListInBody[0]);
 
 for(let i = 0; i < fruits.length; i++) {
