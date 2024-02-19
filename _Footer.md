@@ -15,6 +15,7 @@
 [Javascript](https://github.com/sabrinabm94/javascript/wiki/Javascript)
 [Tipos primitivos](https://github.com/sabrinabm94/javascript/wiki/Tipos-primitivos)
 [Função x método](https://github.com/sabrinabm94/javascript/wiki/Função-x-método/)
+[Escopo](https://github.com/sabrinabm94/javascript/wiki/Escopo)
 [Loops para listas](https://github.com/sabrinabm94/javascript/wiki/Loops-para-listas)
 [Loops para objetos](https://github.com/sabrinabm94/javascript/wiki/Loops-para-objetos)
 [This](https://github.com/sabrinabm94/javascript/wiki/This)
