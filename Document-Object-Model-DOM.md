@@ -21,7 +21,7 @@ console.log(htmlListInBody[0]);
 
 for(let i = 0; i < fruits.length; i++) {
 let htmlListItem = document.createElement('li');
-let htmlListItemText = document.creatTextNode(fruits[i]);
+let htmlListItemText = document.createTextNode(fruits[i]);
 htmlListItem.appendChild(htmlListItemText);
 htmlListInBody.appendChild(htmlListItem);
 }
