@@ -23,7 +23,7 @@ for(let i = 0; i < fruits.length; i++) {
 let htmlListItem = document.createElement('li');
 let htmlListItemText = document.creatTextNode(fruits[i]);
 htmlListItem.appendChild(htmlListItemText);
-htmlListInBody[0].appendChild(htmlListItem);
+htmlListInBody.appendChild(htmlListItem);
 }
 
 ```
