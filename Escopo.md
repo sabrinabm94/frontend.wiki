@@ -8,19 +8,20 @@ let name = 'Sabrina';
 function notAGlobalScope() {
 // escopo específico
 let nickname = 'Brina';
-let name = 'Sara';
+let newName = 'Sara';
 
-console.log(name); //Sara
+console.log('notAGlobalScope: ' + newName); // Sara
+console.log('notAGlobalScope: ' + nickname); // Brina
 
-name = 'Rebeka';
-console.log(name); //Rebeka
+name = 'Rebeka'; // A variável global não pode ser alterada dentro do escopo
+console.log('notAGlobalScope: ' + name); // Sabrina
 }
 
-console.log(name); //Sabrina
+console.log('Global name: ' +  name); // Sabrina
 
 notAGlobalScope();
-console.log(nickname); //Undefined
-console.log(name); //Rebeka
+console.log('Global nickname: ' +  nickname); // Not defined
+console.log('Global name: ' +  name); // Sabrina
 ```
 
 # Específico
