@@ -12,10 +12,11 @@ No exemplo abaixo, vamos adicionar uma lista de frutas a uma tela html.
 let fruits = ['redberry', 'blueberry', 'blackberry', 'raspberry'];
 
 let htmlList = document.createElement('ul');
+htmlList.addClass('fruits-list');
 let htmlBody = document.getElementsByTagName('body');
 htmlBody[0].appendChild(htmlList);
 
-let htmlListInBody = document.getElementsByTagName('ul');
+let htmlListInBody = document.getElementsByClassName('fruits-list');
 console.log(htmlListInBody[0]);
 
 for(let i = 0; i < fruits.length; i++) {
