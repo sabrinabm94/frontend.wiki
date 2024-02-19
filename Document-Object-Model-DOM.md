@@ -13,7 +13,7 @@ let fruits = ['redberry', 'blueberry', 'blackberry', 'raspberry'];
 
 let htmlList = document.createElement('ul');
 let htmlBody = document.getElementsByTagName('body');
-body[0].appendChild(htmlList);
+htmlBody[0].appendChild(htmlList);
 
 let htmlListInBody = document.getElementByTagName('ul');
 console.log(htmlListInBody[0]);
