@@ -12,6 +12,7 @@ No exemplo abaixo, vamos adicionar uma lista de frutas a uma tela html.
 let fruits = ['redberry', 'blueberry', 'blackberry', 'raspberry'];
 
 let htmlList = document.createElement('ul');
+let htmlBody = document.getElementsByTagName('body');
 body[0].appendChild(htmlList);
 
 let htmlListInBody = document.getElementByTagName('ul');
