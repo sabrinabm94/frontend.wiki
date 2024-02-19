@@ -14,14 +14,14 @@ console.log('notAGlobalScope newName: ' + newName); // Sara
 console.log('notAGlobalScope nickname: ' + nickname); // Brina
 
 name = 'Rebeka'; // A variável global pode ser alterada em qualquer parte do código
-console.log('notAGlobalScope name: ' + name); // Sabrina
+console.log('notAGlobalScope name: ' + name); // Rebeka
 }
 
 console.log('Global name: ' +  name); // Sabrina
 
 notAGlobalScope();
+console.log('Global name: ' +  name); // Rebeka
 console.log('Global nickname: ' +  nickname); // Not defined
-console.log('Global name: ' +  name); // Sabrina
 ```
 
 # Específico
