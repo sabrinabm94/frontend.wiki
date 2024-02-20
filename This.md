@@ -5,8 +5,10 @@ O valor do this é determinado pelo contexto onde a função é chamada
 ```jsx
 // this no contexto local se refere ao Window
 document.write(this);  //[object Window]
+```
 
 ## Local
+```jsx
 // this dentro de um objeto se refere a instância daquele objeto
 var object = {
     func: function() {
