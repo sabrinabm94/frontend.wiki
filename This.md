@@ -1,11 +1,13 @@
 # This
 O valor do this é determinado pelo contexto onde a função é chamada
 
+## Global
 ```jsx
-// this num arquivo global se refere ao Window
+// this no contexto local se refere ao Window
 document.write(this);  //[object Window]
 
-// this dentro de um objeto se refere ao objeto
+## Local
+// this dentro de um objeto se refere a instância daquele objeto
 var object = {
     func: function() {
         return this;  //[object Object]
