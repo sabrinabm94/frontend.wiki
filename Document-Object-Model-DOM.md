@@ -9,17 +9,17 @@ Antes de manipular elementos, é necessário os obter buscando no dom, e as form
 ```js
 // busca por tag
 <h1>Título</h1>
-let title = document.getElementsByTagName('h1')[0];
+let title = document.getElementsByTagName('h1')[0]; //retorna a lista de elementos com essa tag
 
 // busca por id
 <ul id="list">
-<li classe="list-first-item">Item um</li>
-<li>Item 2</li>
+<li classe="list-item">Item um</li>
+<li classe="list-item">Item 2</li>
 </ul>
-let list = document.getElementsById('list')[0];
+let list = document.getElementsById('list'); //retorna o elemento único com esse id
 
 //busca por classe
-let listItem = document.getElementsById('list-first-item')[0];
+let listItems = document.getElementsByClassName('list-item'); //retorna a lista de elementos com essa classe
 ```
 
 ## Manipulação
