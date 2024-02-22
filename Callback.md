@@ -43,12 +43,12 @@ clearTimeout(timeout); //o clear vai executar antes dos 2s do timeout, impedindo
 Executa uma função sempre após um intervalo definido em milissegundos.
 
 ```js
-let breakInterval = 0;
+let breakInterval = 1;
 
 let interval = setInterval(function() {
-console.log('passou ' + breakInterval+1 + 's');
+console.log('passou ' + breakInterval + 's');
 
-if(breakInterval > 3) {
+if(breakInterval > 4) {
 clearInterval(interval);
 }
 breakInterval++;
