@@ -2,7 +2,7 @@
 Permite executar uma função depois de uma ação, importante para entender o conceito de assincrono no js.
 É utilizado para fazer encadeamento de ações no código, onde uma só pode iniciar quando outra for finalizada.
 
-``js
+```js
 function print(number) {
 console.log("The number is " + number);
 }
@@ -17,4 +17,4 @@ cb(a * b); //aqui o print ocorreria somente após o cálculo ter sido finalizado
 
 firstOperation(1, 1);
 secondOperation(2, 2, print);
-``
+```
