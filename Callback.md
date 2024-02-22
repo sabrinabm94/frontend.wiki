@@ -8,11 +8,11 @@ console.log("The number is " + number);
 }
 
 function firstOperation(a, b) {
-print(a + b); //caso a operação demorasse, iria ocorrer a função print da mesma forma
+print(a + b); //caso a operação demorasse, iria ocorrer a função print da mesma forma (sincrona)
 }
 
 function secondOperation(a, b, cb) {
-cb(a * b); //aqui o print ocorreria somente após o cálculo ter sido finalizado
+cb(a * b); //aqui o print ocorreria somente após o cálculo ter sido finalizado (assincrona)
 }
 
 firstOperation(1, 1);
