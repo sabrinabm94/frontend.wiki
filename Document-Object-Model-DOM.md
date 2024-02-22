@@ -9,12 +9,12 @@ Antes de manipular elementos, é necessário os obter buscando no dom, e as form
 ```js
 // busca por tag
 <h1>Título</h1>
-let title = document.getElementsByTagName('h1')[0]; //retorna a lista de elementos com essa tag
+let title = document.getElementsByTagName('h1')[0]; //retorna a lista de elementos com essa tag, por isso usamos o indice 
 
 // busca por id
 <ul id="list">
 <li classe="list-item">Item um</li>
-<li classe="list-item">Item 2</li>
+<li classe="list-item">Item dois</li>
 </ul>
 let list = document.getElementsById('list'); //retorna o elemento único com esse id
 
