@@ -36,7 +36,7 @@ console.log('após o timeout');
 Executa uma função sempre após um intervalo definido em milissegundos.
 
 ```js
-setInterval(function()) {
+setInterval(function() {
 console.log('passou 1s');
-}
+}, 1000); //1s em milissegundos
 ```
