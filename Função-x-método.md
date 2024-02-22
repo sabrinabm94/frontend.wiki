@@ -33,5 +33,5 @@ console.log(person.greet());
 
 
 
-# Complemento
+# Referências
 [Function vs Method in JavaScript? 🤔](https://medium.com/@jsomineni/function-vs-method-in-javascript-1d92b3d4eae4)
