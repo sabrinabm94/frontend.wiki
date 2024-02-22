@@ -20,6 +20,10 @@ let list = document.getElementsById('list'); //retorna o elemento único com ess
 
 //busca por classe
 let listItems = document.getElementsByClassName('list-item'); //retorna a lista de elementos com essa classe
+
+//Forma mais indicado de selecionar elementos
+document.querySelectorAll(".list-item"); //retorna a lista de elementos com essa classe
+document.querySelector("#list"); //retorna o elemento único com esse id
 ```
 
 ## Manipulação
