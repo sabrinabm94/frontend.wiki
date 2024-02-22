@@ -35,7 +35,7 @@ console.log('após o timeout');
 breakTimer = true;
 
 if(breakTimer === true) {
-clearTimeout(timer);
+clearTimeout(timer); //o clear vai executar antes dos 2s do timeout, impedindo sua execução.
 }
 ```
 
