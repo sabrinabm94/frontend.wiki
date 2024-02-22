@@ -22,6 +22,7 @@
 
 ### Intermediário
 [Callback](https://github.com/sabrinabm94/javascript/wiki/Callback)
+[Eventos](https://github.com/sabrinabm94/javascript/wiki/Eventos)
 [Programação funcional](https://github.com/sabrinabm94/javascript/wiki/Programa%C3%A7%C3%A3o-funcional)
 [Promises x Observables](https://github.com/sabrinabm94/javascript/wiki/Promises-x-Observables)
 [Currying](https://github.com/sabrinabm94/javascript/wiki/Currying)
