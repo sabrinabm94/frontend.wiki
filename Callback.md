@@ -20,11 +20,23 @@ secondOperation(2, 2, print);
 ```
 
 ## Timeout
+Executa uma função após x milissegundos definidos.
+
 ```js
 console.log('antes do timeout');
 
 setTimeout(function() { //uma função que é passada para outra como parametro é considerada uma callback
 console.log('após os 2s do timeout');
-}, 2000); //2s em milisegundos
+}, 2000); //2s em milissegundos
+
 console.log('após o timeout');
+```
+
+## Interval
+Executa uma função sempre após um intervalo definido em milissegundos.
+
+```js
+setInterval(function()) {
+console.log('passou 1s');
+}
 ```
