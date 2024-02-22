@@ -24,12 +24,19 @@ Executa uma função após x milissegundos definidos.
 
 ```js
 console.log('antes do timeout');
+let breakTimer = false;
 
-setTimeout(function() { //uma função que é passada para outra como parametro é considerada uma callback
+let timer = setTimeout(function() { //uma função que é passada para outra como parametro é considerada uma callback
 console.log('após os 2s do timeout');
 }, 2000); //2s em milissegundos
 
 console.log('após o timeout');
+
+breakTimer = true;
+
+if(breakTimer === true) {
+clearTimeout(timer);
+}
 ```
 
 ## Interval
@@ -37,6 +44,7 @@ Executa uma função sempre após um intervalo definido em milissegundos.
 
 ```js
 let breakInterval = 0;
+
 setInterval(function() {
 console.log('passou 1s');
 
