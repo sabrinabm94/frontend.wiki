@@ -46,7 +46,7 @@ Executa uma função sempre após um intervalo definido em milissegundos.
 let breakInterval = 0;
 
 let interval = setInterval(function() {
-console.log('passou ' + breakInterval + 1 + 's');
+console.log('passou ' + breakInterval+1 + 's');
 
 if(breakInterval > 3) {
 clearInterval(interval);
