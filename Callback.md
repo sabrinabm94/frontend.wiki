@@ -18,3 +18,13 @@ cb(a * b); //aqui o print ocorreria somente após o cálculo ter sido finalizado
 firstOperation(1, 1);
 secondOperation(2, 2, print);
 ```
+
+## Timeout
+```js
+console.log('antes do timeout');
+
+setTimeout(function() { //uma função que é passada para outra como parametro é considerada uma callback
+console.log('após os 2s do timeout');
+}, 2000); //2s em milisegundos
+console.log('após o timeout');
+```
