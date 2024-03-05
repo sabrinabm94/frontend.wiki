@@ -18,7 +18,7 @@ console.log("Carregou o arquivo js");
 
 ```js
 let button = document.querySelector(".btn");
-console.log("button");
+console.log(button);
 
 button.addEventListener("click", function() {
 console.log("clicou");
@@ -26,4 +26,11 @@ this.style.color = "red"; //o elemento clicado terá texto vermelho
 });
 ```
 
+### Double click
+É acionado quando um elemento com esse evento mapeado é clicado duas vezes seguidamente.
+
+```js
+button.addEventListener("dbclick", function() {
+console.log("clicou duplamente");
+});
 
