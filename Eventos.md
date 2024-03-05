@@ -34,3 +34,29 @@ button.addEventListener("dbclick", function() {
 console.log("clicou duplamente");
 });
 
+## Mouse
+Eventos associados a movimentação do mouse.
+
+### Over
+```js
+let title = document.querySelector("h1");
+console.log(title);
+
+title.addEventListener("mouseover", function() {
+console.log("passou");
+this.style.color = "yellow"; //o elemento clicado terá texto amarelo
+});
+```
+
+### Out
+```js
+let title = document.querySelector("h1");
+console.log(title);
+
+title.addEventListener("mouseout", function() {
+console.log("saiu");
+this.style.color = "black"; //o elemento clicado terá texto preto
+});
+```
+
+
