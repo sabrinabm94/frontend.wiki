@@ -33,6 +33,7 @@ this.style.color = "red"; //o elemento clicado terá texto vermelho
 button.addEventListener("dbclick", function() {
 console.log("clicou duplamente");
 });
+````
 
 ## Mouse
 Eventos associados a movimentação do mouse.
@@ -46,7 +47,7 @@ title.addEventListener("mouseover", function() {
 console.log("passou");
 this.style.color = "yellow"; //o elemento clicado terá texto amarelo
 });
-```
+``
 
 ### Out
 ```js
