@@ -27,7 +27,7 @@
 [Promises x Observables](https://github.com/sabrinabm94/javascript/wiki/Promises-x-Observables)
 [Currying](https://github.com/sabrinabm94/javascript/wiki/Currying)
 [Compose](https://github.com/sabrinabm94/javascript/wiki/Compose)
-[Json])(https://github.com/sabrinabm94/javascript/wiki/Json)
+[Json](https://github.com/sabrinabm94/javascript/wiki/Json)
 
 ### Avançado
 [Expressões](https://github.com/sabrinabm94/javascript/wiki/Express%C3%B5es)
