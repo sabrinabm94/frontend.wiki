@@ -60,4 +60,37 @@ this.style.color = "black"; //o elemento clicado terá texto preto
 });
 ```
 
+## Key
+É acionado caso a tecla mapeada sofra alguma alteração.
+
+### Down
+É disparado quando a tecla mapeada é pressionada.
+
+```js
+document.addEventListener("keydown", function(e) {
+let key = event.key;
+console.log("tecla " + key + " pressionada"); //executa enquanto a tecla tiver sido pressionada ou estiver sendo pressionada
+
+if(key === "Enter") {
+console.log("pressionou enter");
+}
+});
+```
+
+### Up
+É disparado quando a tecla mapeada é solta.
+```js
+document.addEventListener("keyup", function(e) {
+let key = event.key;
+console.log("tecla " + key + " solta");
+
+if(key === "Enter") {
+console.log("enter solto");
+}
+});
+```
+
+
+
+
 
