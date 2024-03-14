@@ -198,22 +198,33 @@ p2.catch(err => console.error(err))
 
 `Promise.race` é útil quando você deseja lidar com a resposta da primeira operação assíncrona a ser concluída, seja ela um sucesso ou uma falha.
 
-### Observable
+É uma técnica de compartilhamento de dados, podendo ser considerado uma evolução de uma promise.
 
-Observable é uma técnica de compartilhamento de dados que pode ser considerada uma evolução das Promises. Enquanto as Promises podem resolver apenas um valor ou um erro, os Observables podem emitir múltiplos valores ao longo do tempo. Eles são úteis para representar fluxos de dados assíncronos que podem mudar ao longo do tempo. Aqui está um exemplo:
+Suas vantagens comparadas aos promises podem ser vistas abaixo:
+
+| Observables | Promises |
+| --- | --- |
+| Emit multiple values over a period of time. | Emit a single value at a time. |
+| Are lazy: they’re not executed until we subscribe to them using the subscribe() method. | Are not lazy: execute immediately after creation. |
+| Have subscriptions that are cancellable using the unsubscribe() method, which stops the listener from receiving further values. | Are not cancellable. |
+| Provide the map for forEach, filter, reduce, retry, and retryWhen operators. | Don’t provide any operations. |
+| Deliver errors to the subscribers. | Push errors to the child promises. |
+
+As observables tem 3 callbacks, complete, next e error.
 
 ```jsx
-const observable = new Observable(observer => {
+oneFunction = new Observable((observer) => {
     observer.next('1');
     observer.next('2');
-    observer.error('ERRO!');
+		observer.error('ERRO!');
   });
 
-observable.subscribe();
-observable.unsubscribe(); // Lembre-se de sempre cancelar a assinatura do observable após o uso para evitar problemas de desempenho, por exemplo, quando o componente ou serviço é destruído.
+this.oneFunction.subscribe();
+this.oneFunction.unsubscribe(); //lembre-se de sempre unsubscribe o observable após ser utilizado, para evitar problemas de performance, por exemplo, ao ser destruido o componente ou serviço.
 ```
 
-Os Observables têm três callbacks principais: `complete`, `next` e `error`. Eles oferecem uma maneira poderosa de lidar com fluxos de dados em tempo real em aplicações web.
+Deve ser passado o observer como objeto para poder utilizar os callbacks do observable, para ser instanciado e executado, o observable precisa user o método subscribe.
+
 
 
 ## Complementos
