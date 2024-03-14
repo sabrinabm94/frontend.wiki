@@ -198,19 +198,20 @@ p2.catch(err => console.error(err))
 
 `Promise.race` é útil quando você deseja lidar com a resposta da primeira operação assíncrona a ser concluída, seja ela um sucesso ou uma falha.
 
-É uma técnica de compartilhamento de dados, podendo ser considerado uma evolução de uma promise.
-
-Suas vantagens comparadas aos promises podem ser vistas abaixo:
+## Observable
+Observable é uma técnica utilizada para compartilhar dados, podendo ser vista como uma evolução das promises. Para entender melhor essa evolução, vamos compará-las e destacar algumas vantagens dos observables sobre as promises:
 
 | Observables | Promises |
 | --- | --- |
-| Emit multiple values over a period of time. | Emit a single value at a time. |
-| Are lazy: they’re not executed until we subscribe to them using the subscribe() method. | Are not lazy: execute immediately after creation. |
-| Have subscriptions that are cancellable using the unsubscribe() method, which stops the listener from receiving further values. | Are not cancellable. |
-| Provide the map for forEach, filter, reduce, retry, and retryWhen operators. | Don’t provide any operations. |
-| Deliver errors to the subscribers. | Push errors to the child promises. |
+| Emitem múltiplos valores ao longo do tempo. | Emitem apenas um valor por vez. |
+| São preguiçosos: não são executados até nos inscrevermos neles usando o método `subscribe()`. | Não são preguiçosos: executam imediatamente após a criação. |
+| Permitem assinaturas canceláveis usando o método `unsubscribe()`, que interrompe a recepção de novos valores pelo ouvinte. | Não são canceláveis. |
+| Fornecem operações como map, forEach, filter, reduce, retry e retryWhen. | Não fornecem essas operações. |
+| Enviam erros para os assinantes. | Empurram erros para as promises filhas. |
 
-As observables tem 3 callbacks, complete, next e error.
+Os observables têm três callbacks principais: `complete`, `next` e `error`. Isso significa que podemos realizar ações quando o fluxo de dados é concluído, quando um novo valor é emitido ou quando ocorre um erro.
+
+Aqui está um exemplo de como utilizar observables em JavaScript:
 
 ```jsx
 oneFunction = new Observable((observer) => {
@@ -220,11 +221,12 @@ oneFunction = new Observable((observer) => {
   });
 
 this.oneFunction.subscribe();
-this.oneFunction.unsubscribe(); //lembre-se de sempre unsubscribe o observable após ser utilizado, para evitar problemas de performance, por exemplo, ao ser destruido o componente ou serviço.
+this.oneFunction.unsubscribe(); // Lembre-se sempre de cancelar a inscrição no observable após o uso, para evitar problemas de desempenho, por exemplo, ao destruir o componente ou serviço.
 ```
 
-Deve ser passado o observer como objeto para poder utilizar os callbacks do observable, para ser instanciado e executado, o observable precisa user o método subscribe.
+Neste exemplo, criamos um observable chamado `oneFunction`. Dentro dele, emitimos dois valores usando `observer.next('1')` e `observer.next('2')`. Em seguida, geramos um erro usando `observer.error('ERRO!')`. Depois, nos inscrevemos no observable usando `this.oneFunction.subscribe()`. Por fim, cancelamos a inscrição no observable usando `this.oneFunction.unsubscribe()`.
 
+Os observables oferecem uma maneira poderosa de lidar com fluxos de dados em tempo real em aplicações web, proporcionando uma maior flexibilidade e controle sobre os dados que estamos manipulando.
 
 
 ## Complementos
