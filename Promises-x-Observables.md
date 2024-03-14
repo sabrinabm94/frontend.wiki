@@ -2,35 +2,70 @@
 
 É uma função pausada a ser realizada uma requisição, e que só será continuada quando essa requisição feita for finalizada.
 
-```jsx
-const fs = require('fs')
+```js
+function syncFunction(string) {
+  return string;
+}
 
-const texto = fs.readFileSync('./arquivo.txt')
+const result = syncFunction('Hello world!');
+console.log(result); // Returno: Hello world!
+```
+Neste exemplo, a função syncFunction é síncrona e retorna um texto passado como argumento. Na chamada da função é feita passada o texto 'Olá mundo!' como argumento, e o resultado é armazenado na variável resultado, que é então impressa no console.
+
+
+## Funções assíncronas - async functions
+
+## Callbacks
+É uma forma de realizar funções paralelas, para isso passamos callbacks para a função para que uma ação seja executada somente após a finalização da requisição, enquanto seguimos com outras ações da função.
+
+```js
+async function asyncFunction(string) {
+  // Simulando um tempo de espera de 1 segundo
+  await new Promise(resolve => setTimeout(resolve, 1000));
+  return string;
+}
+
+// Chamada da função assíncrona
+asyncFunction('Hello world!').then(result => {
+  console.log(result); // Saída após aproximadamente 1 segundo: Hello world!
+});
+```
+Neste exemplo, a função asyncFunction é assíncrona e retorna o texto 'Olá mundo!'. Utilizamos async antes da palavra-chave function para definir a função como assíncrona. Dentro da função, utilizamos await antes de uma Promise que resolve após 1 segundo, simulando uma operação assíncrona, como uma requisição de rede ou operação de arquivo. Em seguida, retornamos o texto após o tempo de espera.
+
+Na chamada da função, utilizamos .then() para lidar com a Promise retornada pela função assíncrona. Quando a Promise é resolvida, o resultado é impresso no console.
+
+### Callback hell
+O callback hell é um encadeamento de callbacks para funções assíncronas, onde quanto mais são alinhados, mais confuso fica o código. 
+
+```js
+// Função assíncrona que retorna um texto após um certo tempo
+function asyncFunctionHell(callback) {
+  // Simulando um tempo de espera de 1 segundo
+  setTimeout(() => {
+    callback('Hello');
+    setTimeout(() => {
+      callback('world');
+setTimeout(() => {
+      callback('!');
+    }, 1000);
+    }, 1000);
+  }, 1000);
+}
+
+// Chamada da função com callback hell
+asyncFunctionHell(firstText => {
+  console.log(firstText); // Saída após aproximadamente 1 segundo: Hello
+  asyncFunctionHell(secondText => {
+    console.log(secondText); // Saída após aproximadamente 2 segundos: world
+  });
+asyncFunctionHell(thirdText => {
+    console.log(thirdText); // Saída após aproximadamente 3 segundos: !
+  });
+});
 ```
 
-## Assíncrono - async
-
-É uma forma de realizar funções paralelas, para isso passamos callbacks para a função para que x ação seja executada somente após a finalização da requisição, enquanto seguimos com outras ações da função.
-
-```jsx
-const fs = require('fs')
-
-fs.readFile('./arquivo.txt', (err, dados) => {
-  if (err) throw new Error(err)
-  fs.writeFile('./outroarquivo.txt', dados, (err) => {
-    if (err) throw new Error(err)
-    outraFuncaoAssincrona((err, dados) => {
-      const x = dados.split(',')
-      const y = x.map((e) => e.toUpperCase())
-      maisUmaFuncaoAssincrona(y, (err, resultado) => {
-        // continua
-      })
-    })
-  })
-})
-```
-
-Entanto vemos acima um exemplo de callback hell, que é um encadeamento de callbacks para funções assíncronas, e para evitar essas situações usamos as promises.
+Neste exemplo, a função `asyncFunctionHell` utiliza tres callbacks aninhados para lidar com a execução assíncrona. Quando a primeira parte do texto é retornada após 1 segundo, a segunda parte é retornada após mais 1 segundo e a terceira em mais um segundo, totalizando 3 seguros de execução do encadeamento, criando uma estrutura de callback hell. 
+Isso torna o código mais difícil de ler e manter à medida que mais operações assíncronas são adicionadas e para evitar essas situações usamos as promises.
 
 ## Promises
 
@@ -42,37 +77,13 @@ Podemos considerar sua definição como uma promessa de que a requisição vai s
 
 Há várias formas de criar uma promise, com o new Promise, como o exemplo abaixo:
 
-```jsx
-const fs = require('fs')
-const { promisify } = require('util')
-const readFilePromise = promisify(fs.readFile)
-const writeFilePromise = promisify(fs.writeFile)
+```js
 
-function outraFuncaoAssincrona (parametro) {
-  return new Promise((resolve, reject) => {
-    resolve(parametro.split(','))
-  })
-}
-
-function maisUmaFuncaoAssincrona (parametro) {
-  return new Promise((resolve, reject) => {
-    // continua
-  })
-}
-
-readFilePromise('./arquivo.txt')
-  .then((err, dados) => {
-    writeFilePromise('./outroarquivo.txt', dados)
-    return dados
-  })
-  .then(outraFuncaoAssincrona)
-  .then(maisUmaFuncaoAssincrona)
-  .catch(console.error)
 ```
 
 E como a promise trabalha de forma assíncrona, o resto do código vai continuar a ser executado enquanto ela busca seu retorno.
 
-### Função assíncrona
+### Async
 
 Outra forma de utilizar as promises é definindo uma função como assíncrona, como em qualquer um dos exemplos abaixo, onde a palavra async indica a promise:
 
@@ -90,7 +101,7 @@ const myConstFunction = async function() {
 }
 ```
 
-**Await**
+### Await
 
 Também é possível utilizar a promise dentro de uma função async para remover sua característica assíncrona utilizando o await, demonstrado no exemplo abaixo:
 
