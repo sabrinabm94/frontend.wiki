@@ -97,56 +97,46 @@ Neste exemplo, `asyncFunctionNew` retorna uma Promise que é resolvida com o tex
 O `await` é uma palavra-chave usada dentro de funções `async` em JavaScript para aguardar a conclusão de uma operação assíncrona. Quando utilizada com uma Promise, ela pausa a execução do código até que a Promise seja resolvida, permitindo que você trabalhe com o resultado como se fosse síncrono. Aqui está um exemplo:
 
 ```jsx
-/**
- * Esperamos a requisição de um pokemon com
- * Id 1 terminar.
- */
-const pokemon = await fetch('https://pokeapi.co/api/v2/pokemon/1')
-  /**
-   * Dizemos que esperamos que o resultado
-   * seja um JSON.
-   */
-  .then(res => res.json());
+const jolteon = await fetch('https://pokeapi.co/api/v2/pokemon/135')
+  .then(response => response.json());
 
-/**
- * Podemos utilizar os dados da Promise logo em seguida
- */
-console.log(pokemon.name);
+console.log(jolteon.name);
 ```
 
 O `await` é útil para garantir que certas operações sejam executadas de forma sequencial, evitando o paralelismo e tornando o código mais fácil de entender.
 
-### Fetch
-
-O `fetch` é uma função incorporada do JavaScript usada para fazer requisições HTTP para servidores web. Ela retorna uma Promise que resolve a resposta da requisição HTTP. Aqui está um exemplo de como usá-lo:
+Claro! Vou adicionar blocos de `try` e `catch` para demonstrar como lidar com erros ao usar o `fetch`:
 
 ```jsx
-/**
- * Criamos uma constante que seu valor
- * está ligado a uma função fetch que
- * nesse exemplo é uma busca na pokeapi
- */
-const buscarPokemon = fetch('https://pokeapi.co/api/v2/pokemon/1/');
+try {
+  const firstPokemon = fetch('https://pokeapi.co/api/v2/pokemon/1/');
 
-buscarPokemon
-  .then(res => {
-    /**
-     * Sabendo que o retorno dessa função
-     * é um JSON, após terminar a execução
-     * da promise, transformamos o resultado em JSON 
-     */
-    return res.json();
-  })
-  .then(res => {
-    /**
-     * Logamos a resposta em formato
-     * JSON vindo da promise
-     */
-    console.log(res);
-  });
+  firstPokemon
+    .then(response => {
+      // Verifica se a resposta não é bem-sucedida
+      if (!response.ok) {
+        throw new Error('Erro ao carregar os dados do Pokémon');
+      }
+      return response.json();
+    })
+    .then(response => {
+      console.log(response);
+    })
+    .catch(error => {
+      console.error('Ocorreu um erro:', error);
+    });
+} catch (error) {
+  console.error('Ocorreu um erro ao executar a requisição:', error);
+}
 ```
 
-O `fetch` é uma maneira moderna e poderosa de fazer requisições HTTP em JavaScript, e é amplamente utilizado em aplicações web para interagir com APIs de servidores.
+Neste código:
+
+- O bloco `try` envolve todo o código que faz a requisição usando o `fetch`.
+- Dentro do primeiro `.then()`, verificamos se a resposta não é bem-sucedida usando `response.ok`. Se não for, lançamos um erro com `throw new Error('Mensagem de erro')`.
+- O `.catch()` no final captura qualquer erro que ocorra durante o processo de requisição ou manipulação dos dados.
+
+Este código garante que quaisquer erros durante a requisição ou manipulação dos dados serão capturados e tratados adequadamente, tornando a aplicação mais robusta e resistente a falhas.
 
 ### Promise.all
 
