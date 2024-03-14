@@ -105,7 +105,9 @@ console.log(jolteon.name);
 
 O `await` é útil para garantir que certas operações sejam executadas de forma sequencial, evitando o paralelismo e tornando o código mais fácil de entender.
 
-Claro! Vou adicionar blocos de `try` e `catch` para demonstrar como lidar com erros ao usar o `fetch`:
+### Fetch
+
+O `fetch` é uma função incorporada do JavaScript usada para fazer requisições HTTP para servidores web. Ela retorna uma Promise que resolve a resposta da requisição HTTP. Aqui está um exemplo de como usá-lo:
 
 ```jsx
 try {
