@@ -228,6 +228,21 @@ Neste exemplo, criamos um observable chamado `oneFunction`. Dentro dele, emitimo
 
 Os observables oferecem uma maneira poderosa de lidar com fluxos de dados em tempo real em aplicações web, proporcionando uma maior flexibilidade e controle sobre os dados que estamos manipulando.
 
+## Então, qual é a melhor forma de lidar com funções assíncronas no javascript?
+Ao escolher a melhor abordagem para lidar com funções assíncronas no JavaScript moderno, é preciso levar em consideração tanto a performance quanto os princípios de código claro (clear code) e boas práticas de desenvolvimento. 
+Embora todas as opções apresentadas aqui tenham seu lugar e uso adequado, é importante destacar que as promises, especialmente em conjunto com o `await` e o `fetch`, tendem a ser a escolha mais eficiente e legível na maioria dos casos.
+
+As promises oferecem um modelo mais organizado e flexível para lidar com operações assíncronas, permitindo encadear várias chamadas de forma clara e concisa. O `await` complementa as promises, tornando o código ainda mais legível ao aguardar a conclusão de uma operação assíncrona antes de prosseguir.
+
+O `fetch`, por sua vez, é uma abordagem moderna e poderosa para fazer requisições HTTP em JavaScript, integrando-se perfeitamente com as promises e oferecendo uma maneira simples e intuitiva de interagir com APIs de servidores.
+
+Quando se trata de executar várias operações assíncronas simultaneamente, o `Promise.all` é uma escolha eficiente, aguardando a conclusão de todas as promises antes de prosseguir. Se precisarmos lidar com o resultado de várias operações assíncronas, independentemente de serem bem-sucedidas ou falharem, o `Promise.allSettled` é a opção adequada.
+
+Por fim, o `Observable`, embora ofereça recursos avançados para lidar com fluxos de dados em tempo real, pode ser uma escolha mais complexa e geralmente é reservado para casos específicos em que precisamos lidar com dados que mudam ao longo do tempo de forma contínua. 
+Um exemplo de aplicação web que se beneficiaria mais do uso do `Observable` do que de uma `Promise` seria um aplicativo de monitoramento de sensores em tempo real, como um painel de controle para monitorar a temperatura em vários locais. Nesse caso, os dados dos sensores estão em constante fluxo e precisam ser atualizados em tempo real na interface do usuário. Utilizar `Observable` permitiria lidar de forma mais eficiente com esses fluxos contínuos de dados, garantindo uma experiência de usuário mais responsiva e em tempo real. 
+Além disso, os `Observables` oferecem operadores poderosos, como `map`, `filter` e `reduce`, que podem ser úteis para transformar e manipular esses fluxos de dados dinâmicos de maneira concisa e eficiente.
+
+Em resumo, ao escolher a melhor abordagem para funções assíncronas em JavaScript, é importante considerar a clareza do código, a eficiência de desempenho e a adequação ao contexto específico de cada aplicação. As promises, o `await`, o `fetch` e os métodos de Promise são geralmente as escolhas mais recomendadas para garantir um código claro, legível e eficiente.
 
 ## Complementos
 
