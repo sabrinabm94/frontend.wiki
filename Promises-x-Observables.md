@@ -78,26 +78,43 @@ Podemos considerar sua definição como uma promessa de que a requisição vai s
 Há várias formas de criar uma promise, com o new Promise, como o exemplo abaixo:
 
 ```js
+// Função assíncrona que retorna um texto
+function asyncFunctionNew(text) {
+  return new Promise((resolve, reject) => {
+    resolve(text);
+  });
+}
 
+// Chamada da função com Promise
+asyncFunctionNew('Hello')
+  .then(firstText => {
+    console.log(firstText); // Saída: Hello
+    // Retorna a segunda parte
+    return asyncFunctionNew('world!');
+  })
+  .then(secondText => {
+    console.log(secondText); // Saída: world!
+  });
 ```
 
-E como a promise trabalha de forma assíncrona, o resto do código vai continuar a ser executado enquanto ela busca seu retorno.
+Ao utilizar Promises, o código se torna mais legível e fácil de manter em comparação com o callback hell. Isso ocorre porque as Promises permitem encadear operações assíncronas de forma clara e concisa, evitando a necessidade de aninhar callbacks um dentro do outro. Isso melhora a compreensão do fluxo do programa e facilita a identificação de erros e problemas de lógica.
+
 
 ### Async
 
 Outra forma de utilizar as promises é definindo uma função como assíncrona, como em qualquer um dos exemplos abaixo, onde a palavra async indica a promise:
 
 ```jsx
-async function myFunction() {
-  return 'Olá, mundo!';
+async function asyncFunction() {
+  return 'Hello world!';
 }
 
-const myConstArrowFunction = async () => {
-  return 'Olá, mundo!';
+const constAsyncArrowFunction = async () => {
+  return 'Hello world!';
 }
 
-const myConstFunction = async function() {
-  return 'Olá, mundo!';
+const constAsyncFunction = async function() {
+  return 'Hello world!';
 }
 ```
 
