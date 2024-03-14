@@ -1,4 +1,4 @@
-## Sincrono
+## Sincrono - sync
 
 É uma função pausada a ser realizada uma requisição, e que só será continuada quando essa requisição feita for finalizada.
 
@@ -8,7 +8,7 @@ const fs = require('fs')
 const texto = fs.readFileSync('./arquivo.txt')
 ```
 
-## Assíncrono
+## Assíncrono - async
 
 É uma forma de realizar funções paralelas, para isso passamos callbacks para a função para que x ação seja executada somente após a finalização da requisição, enquanto seguimos com outras ações da função.
 
