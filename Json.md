@@ -47,8 +47,31 @@ Vemos que aqui a diferença da sintaxe do Json e da sintaxe de um objeto é que 
 
 ```js
 jsonWorkers = JSON.stringify(workers); //com esse código, conseguimos converter o objeto workers para uma string formatada como um json válido e salvar esse objeto convertido dentro da variável jsonWorkers.
+```
 
-
-
+E como resultado teriamos o retorno abaixo:
+```json
+[
+  {
+    "name": "Sabrina",
+    "age": 30,
+    "profission": {
+      "name": "Developer",
+      "graduate": true,
+      "name of graduation": "Software Engineering"
+    },
+    "hobbies": ["read", "run"]
+  },
+  {
+    "name": "Sara",
+    "age": 19,
+    "profission": {
+      "name": "Designer",
+      "graduate": true,
+      "name of graduation": "Design"
+    },
+    "hobbies": ["play videgames", "play violin"]
+  }
+]
 ```
 
