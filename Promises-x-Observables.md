@@ -1,6 +1,6 @@
-## Sincrono - sync
+## Síncrono - sync
 
-É uma função pausada a ser realizada uma requisição, e que só será continuada quando essa requisição feita for finalizada.
+O termo "síncrono" refere-se a uma função que pausa a execução para realizar uma tarefa, continuando apenas após a conclusão dessa tarefa. Por exemplo:
 
 ```js
 function syncFunction(string) {
@@ -8,15 +8,14 @@ function syncFunction(string) {
 }
 
 const result = syncFunction('Hello world!');
-console.log(result); // Returno: Hello world!
+console.log(result); // Retorna: Hello world!
 ```
-Neste exemplo, a função syncFunction é síncrona e retorna um texto passado como argumento. Na chamada da função é feita passada o texto 'Olá mundo!' como argumento, e o resultado é armazenado na variável resultado, que é então impressa no console.
 
+Neste exemplo simples, a função `syncFunction` é síncrona, o que significa que ela executa imediatamente e retorna o texto passado como argumento. Aqui, o texto 'Olá mundo!' é passado como argumento, e o resultado é impresso no console.
 
 ## Funções assíncronas - async functions
 
-## Callbacks
-É uma forma de realizar funções paralelas, para isso passamos callbacks para a função para que uma ação seja executada somente após a finalização da requisição, enquanto seguimos com outras ações da função.
+As funções assíncronas são aquelas que não bloqueiam a execução do código enquanto esperam por uma tarefa ser concluída. Em vez disso, elas continuam a executar outras operações enquanto aguardam o resultado da tarefa assíncrona. Veja um exemplo:
 
 ```js
 async function asyncFunction(string) {
@@ -30,12 +29,12 @@ asyncFunction('Hello world!').then(result => {
   console.log(result); // Saída após aproximadamente 1 segundo: Hello world!
 });
 ```
-Neste exemplo, a função asyncFunction é assíncrona e retorna o texto 'Olá mundo!'. Utilizamos async antes da palavra-chave function para definir a função como assíncrona. Dentro da função, utilizamos await antes de uma Promise que resolve após 1 segundo, simulando uma operação assíncrona, como uma requisição de rede ou operação de arquivo. Em seguida, retornamos o texto após o tempo de espera.
 
-Na chamada da função, utilizamos .then() para lidar com a Promise retornada pela função assíncrona. Quando a Promise é resolvida, o resultado é impresso no console.
+Neste exemplo, a função `asyncFunction` é assíncrona. Ela aguarda um segundo (simulado com `setTimeout`) antes de retornar o texto 'Olá mundo!'. A palavra-chave `async` antes da definição da função indica que ela é assíncrona. A chamada da função é feita usando `.then()` para lidar com o resultado após a espera.
 
-### Callback hell
-O callback hell é um encadeamento de callbacks para funções assíncronas, onde quanto mais são alinhados, mais confuso fica o código. 
+### Callbacks
+
+Callbacks são funções que são passadas como argumentos para outras funções e executadas após a conclusão de uma determinada operação. Elas são comumente usadas em JavaScript para lidar com operações assíncronas. Aqui está um exemplo:
 
 ```js
 // Função assíncrona que retorna um texto após um certo tempo
@@ -45,9 +44,9 @@ function asyncFunctionHell(callback) {
     callback('Hello');
     setTimeout(() => {
       callback('world');
-setTimeout(() => {
-      callback('!');
-    }, 1000);
+      setTimeout(() => {
+        callback('!');
+      }, 1000);
     }, 1000);
   }, 1000);
 }
@@ -69,13 +68,7 @@ Isso torna o código mais difícil de ler e manter à medida que mais operaçõe
 
 ## Promises
 
-É um padrão de desenvolvimento que representa a conclusão de funções assíncronas, que se tornou nativa no JS após o ES6, substituindo os callbacks.
-
-Podemos considerar sua definição como uma promessa de que a requisição vai ser realizada, com sucesso ou não.
-
-### New promise
-
-Há várias formas de criar uma promise, com o new Promise, como o exemplo abaixo:
+Promises são objetos que representam o resultado de uma operação assíncrona. Elas podem estar em um dos três estados: pendente, realizada (resolved) ou rejeitada (rejected). As Promises são úteis para lidar com código assíncrono de forma mais organizada. Veja um exemplo:
 
 ```js
 // Função assíncrona que retorna um texto
@@ -97,30 +90,11 @@ asyncFunctionNew('Hello')
   });
 ```
 
-Ao utilizar Promises, o código se torna mais legível e fácil de manter em comparação com o callback hell. Isso ocorre porque as Promises permitem encadear operações assíncronas de forma clara e concisa, evitando a necessidade de aninhar callbacks um dentro do outro. Isso melhora a compreensão do fluxo do programa e facilita a identificação de erros e problemas de lógica.
-
-
-### Async
-
-Outra forma de utilizar as promises é definindo uma função como assíncrona, como em qualquer um dos exemplos abaixo, onde a palavra async indica a promise:
-
-```jsx
-async function asyncFunction() {
-  return 'Hello world!';
-}
-
-const constAsyncArrowFunction = async () => {
-  return 'Hello world!';
-}
-
-const constAsyncFunction = async function() {
-  return 'Hello world!';
-}
-```
+Neste exemplo, `asyncFunctionNew` retorna uma Promise que é resolvida com o texto 'Hello'. Usamos `.then()` para lidar com o resultado da Promise e encadear operações assíncronas de forma clara e concisa. Isso evita o "callback hell" e torna o código mais legível.
 
 ### Await
 
-Também é possível utilizar a promise dentro de uma função async para remover sua característica assíncrona utilizando o await, demonstrado no exemplo abaixo:
+O `await` é uma palavra-chave usada dentro de funções `async` em JavaScript para aguardar a conclusão de uma operação assíncrona. Quando utilizada com uma Promise, ela pausa a execução do código até que a Promise seja resolvida, permitindo que você trabalhe com o resultado como se fosse síncrono. Aqui está um exemplo:
 
 ```jsx
 /**
@@ -129,22 +103,22 @@ Também é possível utilizar a promise dentro de uma função async para remove
  */
 const pokemon = await fetch('https://pokeapi.co/api/v2/pokemon/1')
   /**
-   * Dizemos que esperamos que o resultamos
-   * que esperamos é um JSON.
+   * Dizemos que esperamos que o resultado
+   * seja um JSON.
    */
   .then(res => res.json());
 
 /**
- * Conseguimos utilizar os dados da promise logo em seguida
+ * Podemos utilizar os dados da Promise logo em seguida
  */
 console.log(pokemon.name);
 ```
 
-É uma forma de fazer uma promise esperar pela execução de outra para então continuar, evitando o paralelismo (de ambas as promises serem executadas em conjunto).
+O `await` é útil para garantir que certas operações sejam executadas de forma sequencial, evitando o paralelismo e tornando o código mais fácil de entender.
 
 ### Fetch
 
-O fetch permite você executar ações baseadas no protocolo HTTP para fazer requisições, sendo a resposta do Fetch uma promise, sendo necessário indicar que você deseja o json (ou xml) do corpo da resposta para filtrar o conteúdo do retorno.
+O `fetch` é uma função incorporada do JavaScript usada para fazer requisições HTTP para servidores web. Ela retorna uma Promise que resolve a resposta da requisição HTTP. Aqui está um exemplo de como usá-lo:
 
 ```jsx
 /**
@@ -152,51 +126,31 @@ O fetch permite você executar ações baseadas no protocolo HTTP para fazer req
  * está ligado a uma função fetch que
  * nesse exemplo é uma busca na pokeapi
  */
-const buscarPokemon = fetch('https://pokeapi.co/api/v2/pomemon/1/');
+const buscarPokemon = fetch('https://pokeapi.co/api/v2/pokemon/1/');
 
 buscarPokemon
   .then(res => {
     /**
      * Sabendo que o retorno dessa função
-     * é um JSON, eu digo, após terminar a
-     * execução da promise, transforme o
-     * seu resultado em um JSON 
+     * é um JSON, após terminar a execução
+     * da promise, transformamos o resultado em JSON 
      */
     return res.json();
   })
   .then(res => {
     /**
-     * Apenas logando a resposta em formato
+     * Logamos a resposta em formato
      * JSON vindo da promise
      */
     console.log(res);
   });
 ```
 
-Com o uso das promises definimos ações futuras para funções que serão executadas no futuro para cada um de seus *Pending, Fulfilled, Rejected e Settled.*
-![Promises(1)](https://github.com/sabrinabm94/javascript/assets/17547039/7e450500-29bc-4c5d-bd69-f7cf157eb36e)
-
-
-O Encadeamento das promises por ser feito por meio do then e catch.
-
-O ES9 trouxe o finally que será executado independente da promise ser resolvida ou rejeitada.
-
-```jsx
-const p = new Promise((resolve, reject) => {
-  if (Math.random() > 0.5) resolve('yay')
-  reject('no')
-})
-
-p.then(console.log)
-.catch(console.error)
-.finally(() => console.log('Eu sempre sou executado')
-```
+O `fetch` é uma maneira moderna e poderosa de fazer requisições HTTP em JavaScript, e é amplamente utilizado em aplicações web para interagir com APIs de servidores.
 
 ### Promise.all
 
-É utilizado para executar uma série de promises e aguardar que todas tenham o seu retorno para então continuar a execução, usado pegar informações de várias apis que não são relacionadas. 
-
-Recebendo um array de promises e executando todas elas, caso todas tenham sucesso o método all terá sucesso, caso uma tenha falha, o método retornará um erro.
+`Promise.all` é um método usado para executar várias Promises em paralelo e aguardar que todas elas sejam resolvidas. Ele recebe um array de Promises como argumento e retorna uma nova Promise que é resolvida quando todas as Promises do array forem resolvidas, ou rejeitada se uma das Promises for rejeitada. Aqui está um exemplo:
 
 ```jsx
 Promise.all([
@@ -209,9 +163,11 @@ Promise.all([
 .catch(err => console.error(err))
 ```
 
+O `Promise.all` é útil quando você precisa executar várias operações assíncronas simultaneamente e só deseja continuar quando todas forem concluídas com sucesso.
+
 ### Promise.allSettled
 
-Chegou com o ES8, para executar um array de promises paralelas mas que retornasse o resultado de todas elas e não somente ou erro ou os sucessos, e sim ambos.
+`Promise.allSettled` é semelhante ao `Promise.all`, mas em vez de interromper se uma Promise for rejeitada, ele aguarda que todas as Promises sejam concluídas, independentemente de terem sido resolvidas ou rejeitadas. Aqui está um exemplo:
 
 ```jsx
 const promises = [ fetch('index.html'), fetch('https://does-not-exist/') ];
@@ -225,9 +181,11 @@ const successfulPromises = results.filter(p => p.status === 'fulfilled');
 ]
 ```
 
+`Promise.allSettled` é útil quando você precisa executar várias operações assíncronas e deseja lidar com o resultado de todas, independentemente de serem bem-sucedidas ou falharem.
+
 ### Promise.race
 
-Recebe um array de promises e executa todos o mesmo tempo, a primeira destas que tiver retorno, será o retorno do método.
+`Promise.race` é um método usado para executar várias Promises em paralelo e aguardar a primeira delas ser resolvida ou rejeitada. Ele recebe um array de Promises como argumento e retorna uma nova Promise que é resolvida ou rejeitada assim que uma das Promises do array for resolvida ou rejeitada. Aqui está um exemplo:
 
 ```jsx
 const p1 = Promise.race([
@@ -246,35 +204,24 @@ p2.then(result => console.log(result))
 p2.catch(err => console.error(err))
 ```
 
-## Observable
+`Promise.race` é útil quando você deseja lidar com a resposta da primeira operação assíncrona a ser concluída, seja ela um sucesso ou uma falha.
 
-É uma técnica de compartilhamento de dados, podendo ser considerado uma evolução de uma promise.
+### Observable
 
-Suas vantagens comparadas aos promises podem ser vistas abaixo:
-
-| Observables | Promises |
-| --- | --- |
-| Emit multiple values over a period of time. | Emit a single value at a time. |
-| Are lazy: they’re not executed until we subscribe to them using the subscribe() method. | Are not lazy: execute immediately after creation. |
-| Have subscriptions that are cancellable using the unsubscribe() method, which stops the listener from receiving further values. | Are not cancellable. |
-| Provide the map for forEach, filter, reduce, retry, and retryWhen operators. | Don’t provide any operations. |
-| Deliver errors to the subscribers. | Push errors to the child promises. |
-
-As observables tem 3 callbacks, complete, next e error.
+Observable é uma técnica de compartilhamento de dados que pode ser considerada uma evolução das Promises. Enquanto as Promises podem resolver apenas um valor ou um erro, os Observables podem emitir múltiplos valores ao longo do tempo. Eles são úteis para representar fluxos de dados assíncronos que podem mudar ao longo do tempo. Aqui está um exemplo:
 
 ```jsx
-oneFunction = new Observable((observer) => {
+const observable = new Observable(observer => {
     observer.next('1');
     observer.next('2');
-		observer.error('ERRO!');
+    observer.error('ERRO!');
   });
 
-this.oneFunction.subscribe();
-this.oneFunction.unsubscribe(); //lembre-se de sempre unsubscribe o observable após ser utilizado, para evitar problemas de performance, por exemplo, ao ser destruido o componente ou serviço.
+observable.subscribe();
+observable.unsubscribe(); // Lembre-se de sempre cancelar a assinatura do observable após o uso para evitar problemas de desempenho, por exemplo, quando o componente ou serviço é destruído.
 ```
 
-Deve ser passado o observer como objeto para poder utilizar os callbacks do observable, para ser instanciado e executado, o observable precisa user o método subscribe.
-
+Os Observables têm três callbacks principais: `complete`, `next` e `error`. Eles oferecem uma maneira poderosa de lidar com fluxos de dados em tempo real em aplicações web.
 
 
 ## Complementos
