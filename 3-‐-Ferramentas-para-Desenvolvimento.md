@@ -30,13 +30,27 @@ Para abrir as ferramentas de desenvolvedor do navegador e inspecionar elementos 
 Depois de abrir as ferramentas de desenvolvedor, você verá uma janela dividida em várias seções por abas. 
 
 ### Conhecendo mais sobre as ferramentas de desenvolvedor
+![Usando a aba Elements das ferramentas de desenvolvedor](https://github.com/sabrinabm94/javascript/assets/17547039/44ea9606-1e0d-4056-8423-9dc3c0ca124c)
 
 A aba "**Elements**" é uma das mais utilizadas, pois permite visualizar a estrutura HTML da página em tempo real. Com ela, é possível inspecionar cada elemento na hierarquia do DOM (Modelo de Objeto do Documento), visualizar e editar seus atributos, conteúdo e estilos aplicados. 
 
+<img width="1021" alt="Usando a aba Console das ferramentas de desenvolvedor" src="https://github.com/sabrinabm94/javascript/assets/17547039/99467f5d-d0c3-462d-b6a4-f84531796bd1">
+
+
 Outra aba importante é o **Console**, onde os desenvolvedores podem visualizar mensagens de depuração, erros e saídas de código JavaScript em tempo real. O console também oferece uma interface interativa para execução de comandos JavaScript diretamente no contexto da página, o que pode ser útil para testes rápidos e depuração de código.
 
+
 Além disso, as ferramentas de desenvolvedor dos navegadores permitem visualizar e editar **estilos CSS** aplicados aos elementos HTML. 
-Através da aba "**Styles**" ou "**Computed**", os desenvolvedores podem inspecionar e modificar propriedades CSS, como cor, tamanho, posicionamento e muito mais. 
+
+
+Através da aba "**Styles**" e "**Computed**", os desenvolvedores podem identificar estilos aplicados na tag HTML selecionada e modificar propriedades CSS, como cor, tamanho, posicionamento e muito mais. 
+
+<img width="1435" alt="Usando a aba Styles das ferramentas de desenvolvedor" src="https://github.com/sabrinabm94/javascript/assets/17547039/ddabf5c4-462b-4a61-841f-e6d2f9c1e1bc">
+
+<img width="1426" alt="Usando a aba Styles - Computed das ferramentas de desenvolvedor" src="https://github.com/sabrinabm94/javascript/assets/17547039/ec7ba3bd-f226-4ffa-b376-142f683d7696">
+
+
+
 Isso facilita a depuração de problemas de layout e o ajuste fino da aparência visual da página.
 
 
