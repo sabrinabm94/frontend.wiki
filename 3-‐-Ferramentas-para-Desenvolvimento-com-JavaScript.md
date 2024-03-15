@@ -26,7 +26,18 @@ Para abrir as ferramentas de desenvolvedor do navegador e inspecionar elementos 
 
 ![Abrindo ferramentas de desenvolvedor do navegador pelo menu](https://github.com/sabrinabm94/javascript/assets/17547039/9cbd54ea-0e24-4a13-8ffe-15885eec8956)
 
-Depois de abrir as ferramentas de desenvolvedor, você verá uma janela dividida em várias seções. Clique na guia "Elementos" para visualizar a estrutura HTML da página. Você pode navegar pelo código HTML, selecionar elementos específicos na página e visualizar e modificar seus estilos e atributos. Isso é útil para entender como a página está estruturada e como os elementos estão estilizados.
+Depois de abrir as ferramentas de desenvolvedor, você verá uma janela dividida em várias seções por abas. 
+
+### Conhecendo mais sobre as ferramentas de desenvolvedor
+
+A aba "**Elements**" é uma das mais utilizadas, pois permite visualizar a estrutura HTML da página em tempo real. Com ela, é possível inspecionar cada elemento na hierarquia do DOM (Modelo de Objeto do Documento), visualizar e editar seus atributos, conteúdo e estilos aplicados. 
+
+Outra aba importante é o **console**, onde os desenvolvedores podem visualizar mensagens de depuração, erros e saídas de código JavaScript em tempo real. O console também oferece uma interface interativa para execução de comandos JavaScript diretamente no contexto da página, o que pode ser útil para testes rápidos e depuração de código.
+
+Além disso, as ferramentas de desenvolvedor dos navegadores permitem visualizar e editar **estilos CSS** aplicados aos elementos HTML. 
+Através da aba "**Styles**" ou "**Computed**", os desenvolvedores podem inspecionar e modificar propriedades CSS, como cor, tamanho, posicionamento e muito mais. 
+Isso facilita a depuração de problemas de layout e o ajuste fino da aparência visual da página.
+
 
 ### A importância das Ferramentas de Desenvolvedor
 
