@@ -23,7 +23,7 @@ A função do arquivo HTML acima é mostrar um título `<h1>` com o texto "Títu
 Na imagem, podemos ver tanto o navegador interpretando o arquivo HTML quanto a sua estrutura exposta na aba `Elementos` das **ferramentas de desenvolvedor** do navegador.
 
 
-### Por que o HTML é importante para aprender sobre Javascript?
+## Por que o HTML é importante para aprender sobre Javascript?
 
 O HTML desempenha um papel fundamental no contexto do JavaScript, pois oferece a estrutura necessária para a incorporação e execução de scripts JavaScript nos navegadores da web. Ao utilizar o HTML como base, é possível integrar scripts JavaScript em uma página web e interagir de forma dinâmica com o conteúdo. Isso possibilita a modificação do conteúdo, resposta a eventos do usuário e atualização em tempo real, proporcionando uma experiência dinâmica e fluida.
 
