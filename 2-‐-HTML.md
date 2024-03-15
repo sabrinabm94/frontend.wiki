@@ -61,4 +61,4 @@ Ao explorar a aba `Elements` das **ferramentas de desenvolvedor** do navegador, 
 
 O HTML desempenha um papel fundamental no contexto do JavaScript, pois oferece a estrutura necessária para a incorporação e execução de scripts JavaScript nos navegadores da web. Ao utilizar o HTML como base, é possível integrar scripts JavaScript em uma página web e interagir de forma dinâmica com o conteúdo. Isso possibilita a modificação do conteúdo, resposta a eventos do usuário e atualização em tempo real, proporcionando uma experiência dinâmica e fluida.
 
-Essa interação entre HTML, JavaScript e o navegador é crucial para criar experiências interativas e dinâmicas na web, permitindo aos desenvolvedores criar aplicativos web sofisticados e envolventes para os usuários.
+Essa interação entre HTML, JavaScript e o navegador é crucial para criar experiências interativas e dinâmicas na web, permitindo aos desenvolvedores criar aplicativos web sofisticados e envolventes para os usuários. Mais sobre o HTML será abordado nos próximos capítulos.
