@@ -28,7 +28,7 @@ Para abrir as ferramentas de desenvolvedor do navegador e inspecionar elementos 
 
 Depois de abrir as ferramentas de desenvolvedor, você verá uma janela dividida em várias seções. Clique na guia "Elementos" para visualizar a estrutura HTML da página. Você pode navegar pelo código HTML, selecionar elementos específicos na página e visualizar e modificar seus estilos e atributos. Isso é útil para entender como a página está estruturada e como os elementos estão estilizados.
 
-## A importância das Ferramentas de Desenvolvedor
+### A importância das Ferramentas de Desenvolvedor
 
 As ferramentas de desenvolvedor são essenciais para os desenvolvedores, pois oferecem uma maneira eficiente de inspecionar, depurar e otimizar o código de uma página web. Permitindo uma visão detalhada e interativa do código HTML, CSS e JavaScript, essas ferramentas ajudam os desenvolvedores a entenderem melhor como suas páginas são construídas e a solucionarem problemas rapidamente.
 
