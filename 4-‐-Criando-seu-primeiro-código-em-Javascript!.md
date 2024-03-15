@@ -12,6 +12,7 @@ Nesse arquivo, você escreverá seu código JavaScript. Por exemplo, você pode 
 alert("Olá, mundo!");
 ```
 
+Nesta imagem, você pode ver como o arquivo ficou no meu editor de código:
 ![Conteúdo do arquivo meuScript.js](https://github.com/sabrinabm94/javascript/assets/17547039/ef2c95fe-978b-4114-8132-df0560fcea63)
 
 
