@@ -1,8 +1,9 @@
 # Como Rodar um Script de JavaScript?
 
 Para rodar um script JavaScript, primeiro, você precisa criar um arquivo contendo o código JavaScript desejado. Em seguida, é necessário ter um arquivo HTML para incluir o script JavaScript e visualizar o resultado no navegador. Depois de criar esses arquivos, você pode abrir o arquivo HTML em seu navegador favorito para executar o script JavaScript e interagir com ele.
+Mais fique tranquilo, que vou explicar tudo isso em 3 passos simples.
 
-## Criando um arquivo JavaScript:
+## 1 - Criando um arquivo JavaScript:
 
 Primeiro, você precisa ter um arquivo contendo o código JavaScript que deseja executar. Você pode criar um novo arquivo de texto simples usando o Bloco de Notas ou qualquer editor de texto que preferir. 
 
@@ -16,7 +17,7 @@ Nesta imagem, você pode ver como o arquivo ficou no meu editor de código:
 ![Conteúdo do arquivo meuScript.js](https://github.com/sabrinabm94/javascript/assets/17547039/ef2c95fe-978b-4114-8132-df0560fcea63)
 
 
-## Criando um arquivo HTML:
+## 2 - Criando um arquivo HTML:
 
 Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaScript e visualizar o resultado no navegador. Você também pode fazer isso usando um editor de texto simples. Crie um novo arquivo chamado `index.html` e adicione o seguinte código:
 
@@ -38,7 +39,7 @@ Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaSc
 No campo `src` da tag `<script>`, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. 
 Como tanto o arquivo index.html quanto o meuScript.js estão localizados no mesmo diretório, somente é necessário indicar o nome do arquivo javascript no `src`, juntamente com sua extensão `.js`.
 
-## Abrindo o arquivo HTML no navegador:
+## 3 - Abrindo o arquivo HTML no navegador:
 
 Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu navegador favorito. Para isso, vá até a pasta onde você salvou o arquivo, clique com o botão direito no arquivo `index.html` e selecione a opção "Abrir com" e, em seguida, escolha o navegador que deseja usar. 
 
