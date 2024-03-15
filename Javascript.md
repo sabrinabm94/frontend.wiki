@@ -58,7 +58,7 @@ Nesse arquivo, você escreverá seu código JavaScript. Por exemplo, você pode 
 alert("Olá, mundo!");
 ```
 
-<img width="683" alt="Captura de Tela 2024-03-15 às 11 37 00" src="https://github.com/sabrinabm94/javascript/assets/17547039/2b1e3e58-b7bd-400e-a207-3523109872b1">
+![Captura de Tela 2024-03-15 às 11 37 00](https://github.com/sabrinabm94/javascript/assets/17547039/ef2c95fe-978b-4114-8132-df0560fcea63)
 
 
 ### Criando um arquivo HTML:
@@ -80,7 +80,7 @@ Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaSc
 </html>
 ```
 
-no campo src da tag script, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. Como tanto o index.html quanto o meuScript.js estão localizados no mesmo diretório para pares, somente é necessário indicar o nome do arquivo javascript no src, juntamente com sua extensão .js.
+No campo src da tag script, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. Como tanto o index.html quanto o meuScript.js estão localizados no mesmo diretório para pares, somente é necessário indicar o nome do arquivo javascript no src, juntamente com sua extensão .js.
 
 ### Abrindo o arquivo HTML no navegador:
 
@@ -91,7 +91,7 @@ Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu naveg
 
 O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele.
 
-<img width="1004" alt="Captura de Tela 2024-03-15 às 11 42 56" src="https://github.com/sabrinabm94/javascript/assets/17547039/e5eea4b3-0ddb-4284-be14-f921b200bead">
+![image](https://github.com/sabrinabm94/javascript/assets/17547039/e8a165b6-83e7-415f-8ad1-9caea8990e59)
 
 
 ### Interagindo com o JavaScript no navegador:
@@ -120,6 +120,7 @@ JavaScript possibilita tornar as páginas da web mais dinâmicas e interativas, 
 Hoje, o JavaScript é conhecido como a "linguagem da internet", devido à sua abrangência na web atualmente. É a linguagem essencial para interatividade em páginas web, permitindo a criação de experiências dinâmicas e responsivas para os usuários. Seu amplo suporte em diferentes navegadores e plataformas faz dela uma escolha preferida para desenvolvimento web.
 
 Embora bibliotecas e frameworks JavaScript, como React, Angular e Vue.js, simplifiquem o desenvolvimento web, é crucial entender os fundamentos da linguagem antes de utilizá-las. Compreender os conceitos básicos, como variáveis, loops, funções e manipulação de eventos, permite aos desenvolvedores criar código mais eficiente, manutenível e escalável. Portanto, aprender JavaScript antes de se aprofundar em bibliotecas e frameworks é fundamental para construir uma base sólida e compreender plenamente o ecossistema JavaScript.
+
 
 # Referências
 https://www.youtube.com/watch?v=TkD0QMyBa28&list=PLnDvRpP8BneysKU8KivhnrVaKpILD3gZ6
