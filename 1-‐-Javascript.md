@@ -44,6 +44,33 @@ console.log(Numero); // Erro: Uncaught ReferenceError: Numero is not defined
 // Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'numero' e não 'Numero'
 ```
 
+# Html
+O HTML, sigla para HyperText Markup Language, é uma linguagem de marcação fundamental para a criação de páginas web. Ele descreve a estrutura básica de uma página, definindo elementos como cabeçalhos, parágrafos, links, imagens e outros componentes. Veja abaixo um exemplo de arquivo HTML:
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de arquivo HTML</title>
+</head>
+<body>
+    <h1>Título de exemplo em arquivo HTML</h1>
+</body>
+</html>
+```
+
+A função do arquivo HTML acima é mostrar um título `<h1>` com o texto "Título de exemplo em arquivo HTML" como na imagem a seguir.
+
+![Exemplo de arquivo HTML com título](https://github.com/sabrinabm94/javascript/assets/17547039/e879cd89-6e71-4c08-9226-9e7246469b85)
+
+
+
+O HTML é essencial para trabalhar com scripts JavaScript, pois fornece a estrutura na qual esses scripts podem ser incorporados e executados nos navegadores da web. Por meio do HTML, é possível incluir scripts JavaScript em uma página web e interagir dinamicamente com o conteúdo, modificando-o, respondendo a eventos do usuário e atualizando-o em tempo real. 
+
+Essa interação entre HTML, JavaScript e o navegador é crucial para criar experiências interativas e dinâmicas na web, permitindo aos desenvolvedores criar aplicativos web sofisticados e envolventes para os usuários.
+
 ## Como Rodar um Script de JavaScript?
 
 Para rodar um script JavaScript, primeiro, você precisa criar um arquivo contendo o código JavaScript desejado. Em seguida, é necessário ter um arquivo HTML para incluir o script JavaScript e visualizar o resultado no navegador. Depois de criar esses arquivos, você pode abrir o arquivo HTML em seu navegador favorito para executar o script JavaScript e interagir com ele.
