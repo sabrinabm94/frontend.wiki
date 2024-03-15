@@ -11,14 +11,14 @@ O HTML, abreviação de HyperText Markup Language, é uma linguagem de marcaçã
     <title>Exemplo de arquivo HTML</title>
 </head>
 <body>
-    <h1>Título de exemplo em arquivo HTML</h1>
+    <h1 style="color:red;">Título de exemplo em arquivo HTML</h1>
 </body>
 </html>
 ```
 
-A função do arquivo HTML acima é mostrar um título `<h1>` com o texto "Título de exemplo em arquivo HTML".
+A função do arquivo HTML acima é mostrar um título `<h1>` com o texto "Título de exemplo em arquivo HTML" e adicionei um estilo para esse título, `color: red;` para o deixar na cor vermelha.
 
-![Exemplo de arquivo HTML com título](https://github.com/sabrinabm94/javascript/assets/17547039/e879cd89-6e71-4c08-9226-9e7246469b85)
+![Exemplo de arquivo HTML com título vermelho](https://github.com/sabrinabm94/javascript/assets/17547039/2ba626a2-5f39-458c-89f6-467bee631f57)
 
 Na imagem, podemos ver tanto o navegador interpretando o arquivo HTML quanto a sua estrutura exposta na aba `Elements` das **ferramentas de desenvolvedor** do navegador.
 
