@@ -51,11 +51,11 @@ Para facilitar o entendimento da interação do HTML com o JavaScript, apresenta
 </html>
 ```
 
-Este exemplo mostra um título `<h1>` com o texto "Título de exemplo em arquivo HTML" e adiciona um estilo para tornar o título vermelho.
+Este exemplo mostra um título `<h1>` com o texto "Título de exemplo em arquivo HTML" e adiciona um estilo para tornar o título vermelho, e na imagem abaixo podemos ver o resultado da leitura desse arquivo HTML pelo navegador.
 
 ![Exemplo de arquivo HTML com título vermelho](https://github.com/sabrinabm94/javascript/assets/17547039/2ba626a2-5f39-458c-89f6-467bee631f57)
 
-Ao explorar a aba `Elements` das **ferramentas de desenvolvedor** do navegador, é possível visualizar a estrutura do HTML.
+Ao explorar a aba `Elements` das **ferramentas de desenvolvedor** do navegador, é possível visualizar a estrutura do HTML que criamos no arquivo, além da versão apresentada pelo navegador.
 
 ## Por que o HTML é importante para aprender sobre JavaScript?
 
