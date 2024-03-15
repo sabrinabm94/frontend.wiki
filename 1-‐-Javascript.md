@@ -122,7 +122,3 @@ JavaScript possibilita tornar as páginas da web mais dinâmicas e interativas, 
 Hoje, o JavaScript é conhecido como a "linguagem da internet", devido à sua abrangência na web atualmente. É a linguagem essencial para interatividade em páginas web, permitindo a criação de experiências dinâmicas e responsivas para os usuários. Seu amplo suporte em diferentes navegadores e plataformas faz dela uma escolha preferida para desenvolvimento web.
 
 Embora bibliotecas e frameworks JavaScript, como React, Angular e Vue.js, simplifiquem o desenvolvimento web, é crucial entender os fundamentos da linguagem antes de utilizá-las. Compreender os conceitos básicos, como variáveis, loops, funções e manipulação de eventos, permite aos desenvolvedores criar código mais eficiente, manutenível e escalável. Portanto, aprender JavaScript antes de se aprofundar em bibliotecas e frameworks é fundamental para construir uma base sólida e compreender plenamente o ecossistema JavaScript.
-
-
-# Referências
-https://www.youtube.com/watch?v=TkD0QMyBa28&list=PLnDvRpP8BneysKU8KivhnrVaKpILD3gZ6
