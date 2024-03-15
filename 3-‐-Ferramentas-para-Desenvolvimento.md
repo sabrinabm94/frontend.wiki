@@ -20,8 +20,7 @@ Para abrir as ferramentas de desenvolvedor do navegador e inspecionar elementos 
 - **Acessando as ferramentas de desenvolvedor com o botão direito do mouse**:
   Clique com o botão direito do mouse na página web e selecione a opção "Inspecionar" no menu suspenso. Ou pressione `Ctrl + Shift + I` (Windows/Linux) ou `Cmd + Option + I` (Mac) para abrir as ferramentas de desenvolvedor.
 
-<img width="948" alt="Abrindo ferramentas de desenvolvedor do navegador pelo mouse" src="https://github.com/sabrinabm94/javascript/assets/17547039/466e532f-5195-40d6-99b1-34e6f72c4ceb">
-
+<img width="1430" alt="Captura de Tela 2024-03-15 às 18 25 24" src="https://github.com/sabrinabm94/javascript/assets/17547039/7c2aa171-416e-4c92-94a4-1178f5653c4b">
 
 - **Acessando as ferramentas de desenvolvedor pelo menu**:
   Você também pode acessar as ferramentas de desenvolvedor indo para o menu do Chrome (três pontos verticais no canto superior direito) -> "Mais ferramentas" -> "Ferramentas do desenvolvedor".
