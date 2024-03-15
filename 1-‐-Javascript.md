@@ -58,7 +58,7 @@ Nesse arquivo, você escreverá seu código JavaScript. Por exemplo, você pode 
 alert("Olá, mundo!");
 ```
 
-![Captura de Tela 2024-03-15 às 11 37 00](https://github.com/sabrinabm94/javascript/assets/17547039/ef2c95fe-978b-4114-8132-df0560fcea63)
+![Conteúdo do arquivo meuScript.js](https://github.com/sabrinabm94/javascript/assets/17547039/ef2c95fe-978b-4114-8132-df0560fcea63)
 
 
 ### Criando um arquivo HTML:
@@ -87,12 +87,12 @@ Como tanto o arquivo index.html quanto o meuScript.js estão localizados no mesm
 
 Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu navegador favorito. Para isso, vá até a pasta onde você salvou o arquivo, clique com o botão direito no arquivo `index.html` e selecione a opção "Abrir com" e, em seguida, escolha o navegador que deseja usar. 
 
-<img width="761" alt="Captura de Tela 2024-03-15 às 11 42 33" src="https://github.com/sabrinabm94/javascript/assets/17547039/30757a8d-6df8-49e1-a96a-462c05795fca">
+<img width="761" alt="Abrindo arquivo index.html no navegador" src="https://github.com/sabrinabm94/javascript/assets/17547039/30757a8d-6df8-49e1-a96a-462c05795fca">
 
 
 O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele.
 
-![image](https://github.com/sabrinabm94/javascript/assets/17547039/e8a165b6-83e7-415f-8ad1-9caea8990e59)
+![Resultado do index.html no navegador](https://github.com/sabrinabm94/javascript/assets/17547039/e8a165b6-83e7-415f-8ad1-9caea8990e59)
 
 
 ### Interagindo com o JavaScript no navegador:
