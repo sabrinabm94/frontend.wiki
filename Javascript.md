@@ -1,6 +1,8 @@
 # O que é o Javascript?
 O JavaScript, originalmente denominado EcmaScript, é uma linguagem de programação de alto nível que desempenha um papel fundamental na criação de páginas web, juntamente com HTML e CSS. Seu nome correto é EcmaScript, derivado do nome da organização internacional Ecma International, que define os padrões para a linguagem. 
+
 Essa linguagem possui tipagem dinâmica e fraca, o que significa que as variáveis podem mudar de tipo durante a execução do programa e não requerem uma tipagem estrita. 
+
 Além disso, é sensível a maiúsculas e minúsculas e o uso de ponto e vírgula no final das linhas é opcional.
 O js, como é apelidado, é considerada uma linguagem multiparadigma, suportando diferentes estilos de programação, incluindo orientação a objetos, imperativo e funcional. 
 
