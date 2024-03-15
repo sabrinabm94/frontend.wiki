@@ -4,8 +4,9 @@ Os editores de código desempenham um papel fundamental no processo de desenvolv
 
 ### Visual Studio Code (VS Code)
 O Visual Studio Code é um editor de código leve e altamente personalizável, amplamente utilizado por desenvolvedores de JavaScript. Oferece suporte robusto para JavaScript e uma ampla gama de extensões que podem melhorar a produtividade do desenvolvedor.
+Você pode baixar o Visual Studio Code gratuitamente através do [site oficial](https://code.visualstudio.com/download), onde estão disponíveis versões para Windows, macOS e Linux.
 
-É o editor de código que uso e que vocês vão ver nas imagens de exemplo deste livro, mas fique a vontade para testar outras opções como o Sublime Text, Atom e WebStorm. Cada um desses editores oferece recursos avançados de edição, personalização e integração com ferramentas de desenvolvimento que podem atender às diferentes necessidades e preferências dos desenvolvedores, fique a vontade para encontrar o editor de código que se encaixe melhor com você.
+Esse é o editor de código que uso e que vocês vão ver nas imagens de exemplo deste livro, mas fique a vontade para testar outras opções como o Sublime Text, Atom e WebStorm. Cada um desses editores oferece recursos avançados de edição, personalização e integração com ferramentas de desenvolvimento que podem atender às diferentes necessidades e preferências dos desenvolvedores, fique a vontade para encontrar o editor de código que se encaixe melhor com você.
 
 
 ## Ferramentas de desenvolvedor dos navegadores
