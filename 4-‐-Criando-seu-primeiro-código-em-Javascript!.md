@@ -1,8 +1,8 @@
-## Como Rodar um Script de JavaScript?
+# Como Rodar um Script de JavaScript?
 
 Para rodar um script JavaScript, primeiro, você precisa criar um arquivo contendo o código JavaScript desejado. Em seguida, é necessário ter um arquivo HTML para incluir o script JavaScript e visualizar o resultado no navegador. Depois de criar esses arquivos, você pode abrir o arquivo HTML em seu navegador favorito para executar o script JavaScript e interagir com ele.
 
-### Criando um arquivo JavaScript:
+## Criando um arquivo JavaScript:
 
 Primeiro, você precisa ter um arquivo contendo o código JavaScript que deseja executar. Você pode criar um novo arquivo de texto simples usando o Bloco de Notas ou qualquer editor de texto que preferir. 
 
@@ -15,7 +15,7 @@ alert("Olá, mundo!");
 ![Conteúdo do arquivo meuScript.js](https://github.com/sabrinabm94/javascript/assets/17547039/ef2c95fe-978b-4114-8132-df0560fcea63)
 
 
-### Criando um arquivo HTML:
+## Criando um arquivo HTML:
 
 Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaScript e visualizar o resultado no navegador. Você também pode fazer isso usando um editor de texto simples. Crie um novo arquivo chamado `index.html` e adicione o seguinte código:
 
@@ -37,7 +37,7 @@ Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaSc
 No campo `src` da tag `<script>`, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. 
 Como tanto o arquivo index.html quanto o meuScript.js estão localizados no mesmo diretório, somente é necessário indicar o nome do arquivo javascript no `src`, juntamente com sua extensão `.js`.
 
-### Abrindo o arquivo HTML no navegador:
+## Abrindo o arquivo HTML no navegador:
 
 Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu navegador favorito. Para isso, vá até a pasta onde você salvou o arquivo, clique com o botão direito no arquivo `index.html` e selecione a opção "Abrir com" e, em seguida, escolha o navegador que deseja usar. 
 
@@ -49,7 +49,7 @@ O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele
 ![Resultado do index.html no navegador](https://github.com/sabrinabm94/javascript/assets/17547039/e8a165b6-83e7-415f-8ad1-9caea8990e59)
 
 
-### Interagindo com o JavaScript no navegador:
+## Interagindo com o JavaScript no navegador:
 
 Uma vez que o navegador executa o script JavaScript, você verá o resultado da execução. No nosso exemplo simples, você verá uma caixa de diálogo com a mensagem "Olá, mundo!". Isso acontece porque o código JavaScript instrui o navegador a exibir essa mensagem usando o comando `alert()`. Essa é apenas uma das muitas maneiras pelas quais o JavaScript pode interagir com o navegador. Ele pode ser usado para manipular elementos HTML, responder a eventos do usuário, fazer requisições para servidores web, entre outras coisas.
 
