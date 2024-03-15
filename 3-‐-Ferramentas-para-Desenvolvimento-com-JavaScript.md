@@ -1,0 +1,39 @@
+# Ferramentas para Desenvolvimento com JavaScript
+## Editores de código
+Os editores de código desempenham um papel fundamental no processo de desenvolvimento de software em JavaScript. Eles oferecem um ambiente de trabalho onde os desenvolvedores podem escrever, editar e depurar seu código de forma eficiente.
+
+### Visual Studio Code (VS Code)
+O Visual Studio Code é um editor de código leve e altamente personalizável, amplamente utilizado por desenvolvedores de JavaScript. Oferece suporte robusto para JavaScript e uma ampla gama de extensões que podem melhorar a produtividade do desenvolvedor.
+
+É o editor de código que uso e que vocês vão ver nas imagens de exemplo deste livro, mas fique a vontade para testar outras opções como o Sublime Text, Atom e WebStorm. Cada um desses editores oferece recursos avançados de edição, personalização e integração com ferramentas de desenvolvimento que podem atender às diferentes necessidades e preferências dos desenvolvedores, fique a vontade para encontrar o editor de código que se encaixe melhor com você.
+
+
+## Ferramentas de desenvolvedor dos navegadores
+
+As ferramentas de desenvolvedor são essenciais para os desenvolvedores, pois oferecem uma maneira conveniente de inspecionar, depurar e otimizar o código HTML, CSS e JavaScript de uma página web. Com essas ferramentas, os desenvolvedores podem visualizar a estrutura da página, identificar e corrigir erros de código, testar o desempenho da página, analisar solicitações de rede e muito mais.
+
+Além disso, as ferramentas de desenvolvedor permitem que os desenvolvedores simulem diferentes dispositivos e ambientes de usuário, garantindo que suas aplicações sejam compatíveis e ofereçam uma experiência consistente em uma variedade de plataformas e dispositivos.
+
+Para abrir as ferramentas de desenvolvedor do navegador e inspecionar elementos HTML, é necessário seguir alguns passos, podendo variar de navegador para navegador. No Google Chrome, por exemplo, você pode utilizar as ferramentas de desenvolvedor seguindo os passos abaixo:
+
+- **Acessando as ferramentas de desenvolvedor com o botão direito do mouse**:
+  Clique com o botão direito do mouse na página web e selecione a opção "Inspecionar" no menu suspenso. Ou pressione `Ctrl + Shift + I` (Windows/Linux) ou `Cmd + Option + I` (Mac) para abrir as ferramentas de desenvolvedor.
+
+![Abrindo ferramentas de desenvolvedor do navegador pelo mouse](https://github.com/sabrinabm94/javascript/assets/17547039/331853e9-c77e-4579-a30c-94c18593799c)
+
+- **Acessando as ferramentas de desenvolvedor pelo menu**:
+  Você também pode acessar as ferramentas de desenvolvedor indo para o menu do Chrome (três pontos verticais no canto superior direito) -> "Mais ferramentas" -> "Ferramentas do desenvolvedor".
+
+![Abrindo ferramentas de desenvolvedor do navegador pelo menu](https://github.com/sabrinabm94/javascript/assets/17547039/9cbd54ea-0e24-4a13-8ffe-15885eec8956)
+
+Depois de abrir as ferramentas de desenvolvedor, você verá uma janela dividida em várias seções. Clique na guia "Elementos" para visualizar a estrutura HTML da página. Você pode navegar pelo código HTML, selecionar elementos específicos na página e visualizar e modificar seus estilos e atributos. Isso é útil para entender como a página está estruturada e como os elementos estão estilizados.
+
+## A importância das Ferramentas de Desenvolvedor
+
+As ferramentas de desenvolvedor são essenciais para os desenvolvedores, pois oferecem uma maneira eficiente de inspecionar, depurar e otimizar o código de uma página web. Permitindo uma visão detalhada e interativa do código HTML, CSS e JavaScript, essas ferramentas ajudam os desenvolvedores a entenderem melhor como suas páginas são construídas e a solucionarem problemas rapidamente.
+
+Ao inspecionar elementos HTML, os desenvolvedores podem identificar facilmente erros no código, entender a estrutura da página e ajustar o layout conforme necessário. Isso facilita o desenvolvimento de páginas web responsivas e compatíveis com uma variedade de dispositivos e navegadores.
+
+Por meio das ferramentas de desenvolvedor, os desenvolvedores podem também otimizar o desempenho da página, identificando áreas que podem ser melhoradas em termos de velocidade de carregamento e uso de recursos. Isso contribui para uma experiência de usuário mais rápida e fluida, melhorando a satisfação do usuário e a eficácia da página, entanto, esses recursos mais avançados trarei em um próximo livro.
+
+Além dos editores de código e as ferramentas de desenvolvedor, temos outras ferramentas que fazem parte do desenvolvimento com Javascript, como o npm (Node Package Manager), Webpack e Babel, mas estas são ferramentas mais complexas que serão abortadas na próxima edição deste livro onde é necessário ter maior conhecimento da linguagem para fazer o melhor uso destas ferramentas.
