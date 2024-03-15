@@ -20,7 +20,7 @@ A função do arquivo HTML acima é mostrar um título `<h1>` com o texto "Títu
 
 ![Exemplo de arquivo HTML com título](https://github.com/sabrinabm94/javascript/assets/17547039/e879cd89-6e71-4c08-9226-9e7246469b85)
 
-Na imagem, podemos ver tanto o navegador interpretando o arquivo HTML quanto a sua estrutura exposta na aba `Elementos` das **ferramentas de desenvolvedor** do navegador.
+Na imagem, podemos ver tanto o navegador interpretando o arquivo HTML quanto a sua estrutura exposta na aba `Elements` das **ferramentas de desenvolvedor** do navegador.
 
 
 ## Por que o HTML é importante para aprender sobre Javascript?
