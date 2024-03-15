@@ -50,11 +50,16 @@ Para rodar um script JavaScript, primeiro, você precisa criar um arquivo conten
 
 ### Criando um arquivo JavaScript:
 
-Primeiro, você precisa ter um arquivo contendo o código JavaScript que deseja executar. Você pode criar um novo arquivo de texto simples usando o Bloco de Notas ou qualquer editor de texto que preferir. Nesse arquivo, você escreverá seu código JavaScript. Por exemplo, você pode criar um arquivo chamado `meuScript.js` e escrever algumas instruções simples, como:
+Primeiro, você precisa ter um arquivo contendo o código JavaScript que deseja executar. Você pode criar um novo arquivo de texto simples usando o Bloco de Notas ou qualquer editor de texto que preferir. 
+
+Nesse arquivo, você escreverá seu código JavaScript. Por exemplo, você pode criar um arquivo chamado `meuScript.js` e escrever algumas instruções simples, como:
 
 ```javascript
 alert("Olá, mundo!");
 ```
+
+<img width="683" alt="Captura de Tela 2024-03-15 às 11 37 00" src="https://github.com/sabrinabm94/javascript/assets/17547039/2b1e3e58-b7bd-400e-a207-3523109872b1">
+
 
 ### Criando um arquivo HTML:
 
@@ -75,15 +80,32 @@ Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaSc
 </html>
 ```
 
+no campo src da tag script, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. Como tanto o index.html quanto o meuScript.js estão localizados no mesmo diretório para pares, somente é necessário indicar o nome do arquivo javascript no src, juntamente com sua extensão .js.
+
 ### Abrindo o arquivo HTML no navegador:
 
-Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu navegador favorito. Para isso, vá até a pasta onde você salvou o arquivo, clique com o botão direito no arquivo `index.html` e selecione a opção "Abrir com" e, em seguida, escolha o navegador que deseja usar. O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele.
+Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu navegador favorito. Para isso, vá até a pasta onde você salvou o arquivo, clique com o botão direito no arquivo `index.html` e selecione a opção "Abrir com" e, em seguida, escolha o navegador que deseja usar. 
+
+<img width="761" alt="Captura de Tela 2024-03-15 às 11 42 33" src="https://github.com/sabrinabm94/javascript/assets/17547039/30757a8d-6df8-49e1-a96a-462c05795fca">
+
+
+O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele.
+
+<img width="1004" alt="Captura de Tela 2024-03-15 às 11 42 56" src="https://github.com/sabrinabm94/javascript/assets/17547039/e5eea4b3-0ddb-4284-be14-f921b200bead">
+
 
 ### Interagindo com o JavaScript no navegador:
 
 Uma vez que o navegador executa o script JavaScript, você verá o resultado da execução. No nosso exemplo simples, você verá uma caixa de diálogo com a mensagem "Olá, mundo!". Isso acontece porque o código JavaScript instrui o navegador a exibir essa mensagem usando o comando `alert()`. Essa é apenas uma das muitas maneiras pelas quais o JavaScript pode interagir com o navegador. Ele pode ser usado para manipular elementos HTML, responder a eventos do usuário, fazer requisições para servidores web, entre outras coisas.
 
 Experimente criar seus próprios scripts e entender um pouco mais da interação do JavaScript com o navegador!
+
+**Dica**
+Utilize o editor de código **Visual Studio Code** para facilitar a escrita dos seus arquivos JavaScript. 
+
+O VS Code é um editor de código-fonte desenvolvido pela Microsoft, amplamente utilizado pela sua simplicidade, eficiência e vasta gama de extensões. Ele oferece recursos poderosos, como realce de sintaxe, autocompletar, depuração integrada e controle de versão, que tornam a programação mais produtiva e agradável. 
+
+Ao longo deste livro, exploraremos mais sobre o VS Code e como aproveitar ao máximo suas funcionalidades para desenvolver aplicativos JavaScript de forma eficiente.
 
 ## Importância do JavaScript para a Web
 
