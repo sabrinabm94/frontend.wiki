@@ -80,7 +80,8 @@ Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaSc
 </html>
 ```
 
-No campo src da tag script, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. Como tanto o index.html quanto o meuScript.js estão localizados no mesmo diretório para pares, somente é necessário indicar o nome do arquivo javascript no src, juntamente com sua extensão .js.
+No campo `src` da tag `<script>`, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. 
+Como tanto o arquivo index.html quanto o meuScript.js estão localizados no mesmo diretório, somente é necessário indicar o nome do arquivo javascript no `src`, juntamente com sua extensão `.js`.
 
 ### Abrindo o arquivo HTML no navegador:
 
@@ -101,9 +102,10 @@ Uma vez que o navegador executa o script JavaScript, você verá o resultado da 
 Experimente criar seus próprios scripts e entender um pouco mais da interação do JavaScript com o navegador!
 
 **Dica**
+
 Utilize o editor de código **Visual Studio Code** para facilitar a escrita dos seus arquivos JavaScript. 
 
-O VS Code é um editor de código-fonte desenvolvido pela Microsoft, amplamente utilizado pela sua simplicidade, eficiência e vasta gama de extensões. Ele oferece recursos poderosos, como realce de sintaxe, autocompletar, depuração integrada e controle de versão, que tornam a programação mais produtiva e agradável. 
+O **VS Code** é um editor de código-fonte desenvolvido pela Microsoft, amplamente utilizado pela sua simplicidade, eficiência e vasta gama de extensões. Ele oferece recursos poderosos, como realce de sintaxe, autocompletar, depuração integrada e controle de versão, que tornam a programação mais produtiva e agradável. 
 
 Ao longo deste livro, exploraremos mais sobre o VS Code e como aproveitar ao máximo suas funcionalidades para desenvolver aplicativos JavaScript de forma eficiente.
 
