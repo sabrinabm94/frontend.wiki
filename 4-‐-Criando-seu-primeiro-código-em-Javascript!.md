@@ -1,7 +1,8 @@
 # Como Rodar um Script de JavaScript?
 
 Para rodar um script JavaScript, primeiro, você precisa criar um arquivo contendo o código JavaScript desejado. Em seguida, é necessário ter um arquivo HTML para incluir o script JavaScript e visualizar o resultado no navegador. Depois de criar esses arquivos, você pode abrir o arquivo HTML em seu navegador favorito para executar o script JavaScript e interagir com ele.
-Mais fique tranquilo, que vou explicar tudo isso em 3 passos simples.
+
+Mas fique tranquilo, que vou explicar tudo isso em três passos simples.
 
 ## 1 - Criando um arquivo JavaScript:
 
