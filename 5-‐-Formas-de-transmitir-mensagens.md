@@ -20,8 +20,8 @@ let mensagem = "Esta é uma mensagem de log.";
 console.log(mensagem); //Imprimirá a mensagem "Esta é uma mensagem de log." no console do navegador.
 ```
 E o resultado no console do navegador fica o seguinte:
-![Resultado do console.log no navegador)](https://github.com/sabrinabm94/javascript/assets/17547039/8ab541bc-6416-40d2-a77c-5a94048692e7)
 
+![image (3)](https://github.com/sabrinabm94/javascript/assets/17547039/2a40b6cb-6a7e-4c15-bd33-e6e291385343)
 
 Das formas aqui descritas, é o mais utilizado para depurar código, exibindo valores de variáveis, mensagens de status ou qualquer outra informação útil durante o desenvolvimento. É uma ferramenta valiosa para entender o fluxo de execução do código e identificar possíveis problemas.
 
