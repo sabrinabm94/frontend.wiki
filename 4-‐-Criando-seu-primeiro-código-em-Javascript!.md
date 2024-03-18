@@ -60,7 +60,7 @@ Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu naveg
 
 O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele.
 
-![Resultado do index.html no navegador](https://github.com/sabrinabm94/javascript/assets/17547039/e8a165b6-83e7-415f-8ad1-9caea8990e59)
+<img width="949" alt="Resultado do index.html no navegador" src="https://github.com/sabrinabm94/javascript/assets/17547039/76b004c7-1b0c-47f6-8d05-0b678d8d3476">
 
 Uma vez que o navegador executa o script JavaScript, você verá o resultado da execução. No nosso exemplo simples, você verá uma caixa de diálogo com a mensagem "Olá, mundo!". Isso acontece porque o código JavaScript instrui o navegador a exibir essa mensagem usando o comando `alert()`. 
 
