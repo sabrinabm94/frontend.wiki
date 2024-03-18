@@ -46,8 +46,9 @@ Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaSc
 No campo `src` da tag `<script>`, adicionamos o caminho aonde está localizado o script de js criado em sua máquina. 
 Como tanto o arquivo index.html quanto o meuScript.js estão localizados no mesmo diretório, somente é necessário indicar o nome do arquivo javascript no `src`, juntamente com sua extensão `.js`.
 
-Um ponto crucial é utilizar o `defer` na chamada dos arquivos JS, pois o `defer` permite que o navegador carregue o script em segundo plano, sem bloquear o processamento do HTML. Isso resulta em uma experiência mais rápida para o usuário, pois o conteúdo da página é exibido mais rapidamente, e o script é executado apenas após o HTML ser totalmente processado, diminuindo aquela sensação da página estar carregando.
+Um ponto crucial é utilizar o `defer` na chamada dos arquivos JS, pois o `defer` permite que o navegador carregue o script em segundo plano, sem bloquear o processamento do HTML. 
 
+Isso resulta em uma experiência mais rápida para o usuário, pois o conteúdo da página é exibido mais rapidamente, e o script é executado apenas após o HTML ser totalmente processado, diminuindo aquela sensação da página estar carregando.
 
 
 ## 3 - Abrindo o arquivo HTML no navegador:
