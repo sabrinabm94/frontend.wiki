@@ -1,6 +1,6 @@
 # JavaScript: A Linguagem da Web Moderna
 
-JavaScript, originalmente denominado EcmaScript, é uma linguagem de programação de alto nível que desempenha um papel fundamental na criação de páginas web, juntamente com HTML e CSS. Seu nome correto é EcmaScript, derivado do nome da organização internacional Ecma International, que define os padrões para a linguagem.
+JavaScript, originalmente denominado **EcmaScript**, é uma linguagem de programação de alto nível que desempenha um papel fundamental na criação de páginas web, juntamente com HTML e CSS. Seu nome correto é EcmaScript, derivado do nome da organização internacional Ecma International, que define os padrões para a linguagem.
 
 ## Por que JavaScript é tão popular?
 
