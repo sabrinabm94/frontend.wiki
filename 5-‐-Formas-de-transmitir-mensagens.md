@@ -1,5 +1,5 @@
 # Formas de transmitir mensagens
-No JavaScript, existem várias formas de transmitir mensagens e erros durante a execução de um programa. Algumas das mais comuns são através do `alert`, `console.log`, `console.error` e `throw`.
+No JavaScript, existem várias formas de transmitir mensagens e erros durante a execução de um programa. Algumas das mais comuns são através do `alert`, `console.log`, `console.warn`, `console.error` e `throw`.
 
 ## Alert
 O alert é uma função que exibe uma caixa de diálogo na tela do navegador com uma mensagem específica. 
