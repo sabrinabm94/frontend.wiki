@@ -21,9 +21,19 @@ console.log(mensagem); //Imprimirá a mensagem "Esta é uma mensagem de log." no
 ```
 Das formas aqui descritas, é o mais utilizado para depurar código, exibindo valores de variáveis, mensagens de status ou qualquer outra informação útil durante o desenvolvimento. É uma ferramenta valiosa para entender o fluxo de execução do código e identificar possíveis problemas.
 
+### Warn
+O `console.error` é semelhante ao `console.log`, mas é usado especificamente para mensagens de aviso. 
+
+```javascript
+const age = 15;
+if (age < 18) {
+  console.warn("Atenção: O usuário é menor de idade. Alguns recursos podem estar indisponíveis."); //É acionado se a idade do usuário for menor que 18 anos, alertando os desenvolvedores sobre a condição de menoridade do usuário e que alguns recursos podem estar indisponíveis para ele.
+}
+```
+
 
 ### Error
-O console.error é semelhante ao console.log, mas é usado especificamente para mensagens de erro. 
+O `console.error` é semelhante ao `console.log` e o `console.warn`, mas é usado especificamente para mensagens de erro. 
 Isso é útil para destacar problemas ou falhas no código.
 
 ```javascript
