@@ -22,7 +22,7 @@ console.log(mensagem); //Imprimirá a mensagem "Esta é uma mensagem de log." no
 Das formas aqui descritas, é o mais utilizado para depurar código, exibindo valores de variáveis, mensagens de status ou qualquer outra informação útil durante o desenvolvimento. É uma ferramenta valiosa para entender o fluxo de execução do código e identificar possíveis problemas.
 
 ### Warn
-O `console.error` é semelhante ao `console.log`, mas é usado especificamente para mensagens de aviso. 
+O `console.warn` é semelhante ao `console.log`, mas é usado especificamente para mensagens de aviso. 
 
 ```javascript
 const age = 15;
