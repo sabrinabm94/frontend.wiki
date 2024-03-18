@@ -25,23 +25,23 @@ JavaScript possui tipagem dinâmica e fraca, o que significa que as variáveis p
 ```javascript
 // Exemplo da característica de tipagem fraca e dinâmica do JavaScript
 let variable = 10; // Inicialmente, 'variable' é o número inteiro 10
-console.log(variable); // Saída: 10
+console.log(variable); // 10
 
-variable = "texto"; // Agora, 'variable' se tornou uma string
-console.log(variable); // Saída: texto
+variable = "Um texto"; // Agora, 'variable' se tornou uma string
+console.log(variable); // Um texto
 
 // Exemplo de case sensitive
-let texto = "Olá mundo!";
-console.log(texto); // Saída: Olá mundo!
+let text = "Olá mundo!";
+console.log(text); // Olá mundo!
 
 // Variáveis são sensíveis a maiúsculas e minúsculas
-console.log(Texto); // Erro: Uncaught ReferenceError: Texto is not defined
-// Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'texto' e não 'Texto'
+console.log(Text); // Erro: Uncaught ReferenceError: Text is not defined
+// Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'text' e não 'Text'
 
 // Exemplo de erro de case sensitive
-let numero = 42;
-console.log(Numero); // Erro: Uncaught ReferenceError: Numero is not defined
-// Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'numero' e não 'Numero'
+let number = 42;
+console.log(Number); // Erro: Uncaught ReferenceError: Number is not defined
+// Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'number' e não 'Number'
 ```
 
 
