@@ -1,6 +1,6 @@
 # HTML
 
-O HTML, abreviação de HyperText Markup Language, é uma linguagem de marcação fundamental para a criação de páginas web. Ele descreve a estrutura básica de uma página, definindo elementos como cabeçalhos, parágrafos, links, imagens e outros componentes.
+O HTML, abreviação de **HyperText Markup Language**, é uma linguagem de marcação fundamental para a criação de páginas web. Ele descreve a estrutura básica de uma página, definindo elementos como cabeçalhos, parágrafos, links, imagens e outros componentes.
 
 No HTML, diversas tags são essenciais para estruturar e formatar conteúdo em uma página web. Entre as mais utilizadas, destacam-se a `<div>`, que é uma divisão genérica usada para agrupar elementos e aplicar estilos; a `<p>`, que define um parágrafo de texto; a `<a>`, que cria um link para outras páginas ou recursos; a `<img>`, responsável por exibir imagens na página; e a `<ul>` e `<ol>`, que criam listas não ordenadas e ordenadas, respectivamente. Por exemplo:
 
