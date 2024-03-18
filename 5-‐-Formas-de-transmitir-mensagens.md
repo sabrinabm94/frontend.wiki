@@ -2,12 +2,11 @@
 No JavaScript, existem várias formas de transmitir mensagens e erros durante a execução de um programa. Algumas das mais comuns são através do `alert`, `console.log`, `console.warn`, `console.error` e `throw`.
 
 ## Alert
-O alert é uma função que exibe uma caixa de diálogo na tela do navegador com uma mensagem específica. 
+Como vimos com o exemplo do nosso primeiro código em Javascript no capítulo anterior, o alert é uma função que exibe uma caixa de diálogo na tela do navegador com uma mensagem específica. 
 
 ```javascript
 alert("Olá, mundo!"); //Exibirá uma caixa de diálogo com a mensagem "Olá, mundo!".
 ````
-Como vimos no exemplo do capítulo anterior.
 
 É útil quando você precisa chamar a atenção do usuário de forma imediata, como para exibir mensagens de boas-vindas, notificações importantes ou solicitar uma ação específica do usuário. No entanto, seu uso excessivo pode ser intrusivo e perturbar a experiência do usuário.
 
