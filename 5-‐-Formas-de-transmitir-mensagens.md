@@ -7,6 +7,7 @@ O alert é uma função que exibe uma caixa de diálogo na tela do navegador com
 ```javascript
 alert("Olá, mundo!"); //Exibirá uma caixa de diálogo com a mensagem "Olá, mundo!".
 ````
+Como vimos no exemplo do capítulo anterior.
 
 É útil quando você precisa chamar a atenção do usuário de forma imediata, como para exibir mensagens de boas-vindas, notificações importantes ou solicitar uma ação específica do usuário. No entanto, seu uso excessivo pode ser intrusivo e perturbar a experiência do usuário.
 
@@ -19,6 +20,10 @@ Ele é frequentemente usado para depuração e exibição de valores de variáve
 let mensagem = "Esta é uma mensagem de log.";
 console.log(mensagem); //Imprimirá a mensagem "Esta é uma mensagem de log." no console do navegador.
 ```
+E o resultado no console do navegador fica o seguinte:
+![Resultado do console.log no navegador)](https://github.com/sabrinabm94/javascript/assets/17547039/8ab541bc-6416-40d2-a77c-5a94048692e7)
+
+
 Das formas aqui descritas, é o mais utilizado para depurar código, exibindo valores de variáveis, mensagens de status ou qualquer outra informação útil durante o desenvolvimento. É uma ferramenta valiosa para entender o fluxo de execução do código e identificar possíveis problemas.
 
 ### Warn
