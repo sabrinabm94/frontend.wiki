@@ -20,6 +20,7 @@ Nesta imagem, você pode ver como o arquivo ficou no meu editor de código:
 ### O que é o alert?
 O `alert` no JavaScript é uma função embutida que exibe uma caixa de diálogo na tela do navegador, geralmente usada para exibir uma mensagem simples para o usuário. Essa mensagem pode ser um aviso, uma informação importante ou qualquer outra coisa que você queira comunicar. 
 O usuário precisa clicar em "OK" para fechar a caixa de diálogo. É uma maneira simples de interagir com o usuário e fornecer feedback em tempo real em um site ou aplicativo web.
+
 Vamos utilizar o `alert` no nosso exemplo pois fica mais fácil identificar se nosso script funcionou.
 
 
