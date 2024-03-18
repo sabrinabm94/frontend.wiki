@@ -21,7 +21,7 @@ console.log(mensagem); //Imprimirá a mensagem "Esta é uma mensagem de log." no
 ```
 E o resultado no console do navegador fica o seguinte:
 
-![image (3)](https://github.com/sabrinabm94/javascript/assets/17547039/2a40b6cb-6a7e-4c15-bd33-e6e291385343)
+![Resultado do console.log](https://github.com/sabrinabm94/javascript/assets/17547039/2a40b6cb-6a7e-4c15-bd33-e6e291385343)
 
 Das formas aqui descritas, é o mais utilizado para depurar código, exibindo valores de variáveis, mensagens de status ou qualquer outra informação útil durante o desenvolvimento. É uma ferramenta valiosa para entender o fluxo de execução do código e identificar possíveis problemas.
 
@@ -34,9 +34,10 @@ if (age < 18) {
   console.warn("Atenção: O usuário é menor de idade. Alguns recursos podem estar indisponíveis."); //É acionado se a idade do usuário for menor que 18 anos, alertando os desenvolvedores sobre a condição de menoridade do usuário e que alguns recursos podem estar indisponíveis para ele.
 }
 ```
+E o resultado no console do navegador fica o seguinte:
+![Resultado do console.warn](https://github.com/sabrinabm94/javascript/assets/17547039/afa60f13-a8be-474d-aebf-f8e7bc214830)
 
 É utilizado para registrar avisos no console do navegador durante a execução de um programa JavaScript. Ele é especialmente útil para alertar os desenvolvedores sobre situações potencialmente problemáticas que podem não ser erros graves, mas ainda assim exigem atenção.
-
 
 ### Error
 O `console.error` é semelhante ao `console.log` e o `console.warn`, mas é usado especificamente para mensagens de erro. 
@@ -45,6 +46,9 @@ Isso é útil para destacar problemas ou falhas no código.
 ```javascript
 console.error("Ocorreu um erro durante a execução do programa."); //Isso exibirá uma mensagem de erro no console do navegador.
 ```
+
+E o resultado no console do navegador fica o seguinte:
+![Resultado do console.error](https://github.com/sabrinabm94/javascript/assets/17547039/7329b8e9-7429-4e15-b1c2-67cdcffb81e3)
 
 É menos utilizado que o `console.log` mas importante para destacar erros críticos no código. Quando ocorre um erro não esperado, o `console.error` fornece uma maneira de registrar informações detalhadas sobre o erro no console do navegador, facilitando a identificação e resolução de problemas.
 
@@ -57,6 +61,11 @@ if (x > 5) {
     throw new Error("O valor de x não pode ser maior que 5."); //Lançará um erro com a mensagem "O valor de x não pode ser maior que 5." se o valor de x for maior que 5.
 }
 ```
+
+E o resultado no console do navegador fica o seguinte:
+![Resultado do throw](https://github.com/sabrinabm94/javascript/assets/17547039/2b2fbfb5-6bc1-45a2-a01a-22b35e31dcd3)
+
+
 
 É usado para lançar manualmente erros no JavaScript, interrompendo a execução normal do programa. Isso é útil quando você detecta uma condição de erro que requer uma ação específica ou quando deseja propagar um erro para ser tratado em um contexto superior. É comumente usado em situações em que o código não pode continuar executando devido a uma condição inesperada e o código deverá ter interrompido pela falta de alguma informação, por exemplo.
 
