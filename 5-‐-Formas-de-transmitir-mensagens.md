@@ -31,6 +31,8 @@ if (age < 18) {
 }
 ```
 
+É utilizado para registrar avisos no console do navegador durante a execução de um programa JavaScript. Ele é especialmente útil para alertar os desenvolvedores sobre situações potencialmente problemáticas que podem não ser erros graves, mas ainda assim exigem atenção.
+
 
 ### Error
 O `console.error` é semelhante ao `console.log` e o `console.warn`, mas é usado especificamente para mensagens de erro. 
