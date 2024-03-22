@@ -17,18 +17,24 @@ const PI = 3.14; // Declaração de uma constante 'PI' com o valor 3.14 usando '
 Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis, mas têm escopos e comportamentos ligeiramente diferentes.
 
 **`var`**:
-   - **Escopo de Função**: Variáveis declaradas com `var` têm escopo de função ou escopo global, o que significa que podem ser acessadas em qualquer lugar dentro da função em que foram declaradas ou no escopo global.
+   - **Escopo de Função**: Variáveis declaradas com `var` têm escopo de função ou escopo global, o que significa que podem ser acessadas em qualquer lugar dentro da função em que foram declaradas ou no escopo global, caso tenham sido declaradas dessa forma.
 
    - **Hoisting**: Variáveis declaradas com `var` são "hoisted" (içadas) para o topo do seu escopo, o que significa que podem ser acessadas antes mesmo de serem declaradas. OBS: veremos mais sobre o `hoisted` nos próximos capítulos.
 
-   - **Reatribuição e Re-declaração**: Variáveis `var` podem ser reatribuídas e redeclaradas dentro do mesmo escopo.
+   - **Reatribuição e Re-declaração**: Variáveis `var` podem ser reatribuídas e redeclaradas dentro do mesmo escopo podendo ter alterações dinâmicas de valores e tipos.
    
    ```javascript
+   var y = 1;
    function varSample() {
        if (true) {
            var x = 10;
        }
-       console.log(x); // 10
+       x = x + y;
+       console.log(x); // 11
+       console.log(y); // 1
+
+      var x = 3;
+      console.log(x) // 3;
    }
    varSample();
    ```
@@ -46,6 +52,7 @@ Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis,
            let y = 20;
            console.log(y); // 20
        }
+
        console.log(y); // ReferenceError: y is not defined
    }
    letSample();
@@ -65,11 +72,15 @@ Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis,
        const z = 30;
        console.log(z); // 30
        z = 40; // TypeError: Assignment to constant variable
+       const z = 0; // Identifier 'z' has already been declared
    }
    constSample();
    ```
 
-Em resumo, enquanto `var` tem escopo de função, `let` e `const` têm escopo de bloco. `var` permite redeclaração e reatribuição, `let` permite reatribuição, mas não redeclaração, e `const` não permite nem reatribuição nem redeclaração. Recomenda-se o uso de `const` sempre que possível, pois isso torna o código mais seguro e legível, reservando `let` para casos em que a reatribuição é necessária e evitando o uso de `var` devido aos seus comportamentos menos previsíveis.
+Em resumo, enquanto `var` tem escopo de função, `let` e `const` têm escopo de bloco. 
+`var` permite redeclaração e reatribuição, `let` permite reatribuição, mas não redeclaração, e `const` não permite nem reatribuição nem redeclaração. 
+
+Recomenda-se o uso de `const` sempre que possível, pois isso torna o código mais seguro e legível, reservando `let` para casos em que a reatribuição é necessária e evitando o uso de `var` devido aos seus comportamentos menos previsíveis.
 
 
 ## Tipos de Variáveis
