@@ -156,7 +156,7 @@ if (hasCoffee && isRaining) {
 }
 ```
 
-4. Array (Matriz)
+*** 4. Array (Matriz)
 Armazena coleções ordenadas de valores, acessíveis por meio de índices. É possível adicionar, remover ou alterar seus valores selecionando pelo índice (posição) que o valor desejado se encontra na lista, o índice começa pela posição 0.
 
 ```javascript
@@ -218,7 +218,7 @@ console.log(matrix[1][1]);  // Saída: 10 (novo valor do elemento no índice [1]
 
 Neste exemplo, matrix é uma matriz 3x3, onde cada linha representa um array de 3 números inteiros. Os elementos da matriz podem ser acessados usando notação de colchetes, indicando primeiro o índice da linha e depois o índice da coluna. Além disso, podemos modificar os valores dos elementos da matriz atribuindo novos valores a eles.
 
-5. Object (Objeto)
+*** 5. Object (Objeto)
 Armazena coleções de pares chave-valor, representando propriedades e seus valores. É usada para fazer representações de objetos reais e suas propriedades e ações. Também é possível atrelar um objeto ao outro, como fizemos com o carro e o proprietário, no exemplo abaixo.
 
 ```js
