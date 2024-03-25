@@ -164,13 +164,13 @@ Armazena coleções ordenadas de valores, acessíveis por meio de índices. É p
 let numbers = [1, 2, 3, 4, 5];
 
 // Declarando um array de strings
-let fruits = ['Apple', 'Banana', 'Orange', 'Grape', 'Mango'];
+let fruits = ['Maça', 'Banana', 'Laranja', 'Uva', 'Manga'];
 
 // Declarando um array de booleanos
 let booleans = [true, false, true, false];
 
 // Declarando um array de diferentes tipos de dados
-let mixed = [1, 'Hello', true, null, undefined];
+let mixed = [1, 'oi', true, null, undefined];
 
 // Acessando elementos do array
 console.log('First number:', numbers[0]); // Saída: 1
@@ -179,7 +179,7 @@ console.log('Third boolean:', booleans[2]); // Saída: true
 
 // Adicionando elementos ao array
 numbers.push(6);
-fruits.unshift('Lemon');
+fruits.unshift('Limão');
 booleans.push(true);
 
 // Removendo elementos do array
@@ -189,14 +189,15 @@ let removedBoolean = booleans.pop();
 
 // Exibindo o array atualizado e os elementos removidos
 console.log('Numbers:', numbers); // Saída: [1, 2, 3, 4, 5, 6]
-console.log('Fruits:', fruits); // Saída: ['Banana', 'Orange', 'Grape', 'Mango', 'Lemon']
+console.log('Fruits:', fruits); // Saída: ['Banana', 'Laranja', 'Uva', 'Manga', 'Limão']
 console.log('Booleans:', booleans); // Saída: [true, false, true]
 
 console.log('Removed number:', removedNumber); // Saída: 6
-console.log('Removed fruit:', removedFruit); // Saída: Apple
+console.log('Removed fruit:', removedFruit); // Saída: Maçã
 console.log('Removed boolean:', removedBoolean); // Saída: true
-Já quando temos múltiplas listas associadas, podemos ter uma matriz, que armazena valores em linhas e colunas, permitindo o armazenamento e manipulação de conjuntos de dados multidimensionais.
 ```
+
+Já quando temos múltiplas listas associadas, podemos ter uma `matriz`, que armazena valores em linhas e colunas, permitindo o armazenamento e manipulação de conjuntos de dados multidimensionais.
 
 ```js
 // Definindo uma matriz 3x3
@@ -216,7 +217,7 @@ matrix[1][1] = 10;  // Alterando o valor do elemento no índice [1][1] para 10
 console.log(matrix[1][1]);  // Saída: 10 (novo valor do elemento no índice [1][1])
 ```
 
-Neste exemplo, matrix é uma matriz 3x3, onde cada linha representa um array de 3 números inteiros. Os elementos da matriz podem ser acessados usando notação de colchetes, indicando primeiro o índice da linha e depois o índice da coluna. Além disso, podemos modificar os valores dos elementos da matriz atribuindo novos valores a eles.
+Neste exemplo, matrix é uma `matriz 3x3`, onde cada linha representa um array de 3 números inteiros. Os elementos da matriz podem ser acessados usando notação de colchetes, indicando primeiro o índice da linha e depois o índice da coluna. Além disso, podemos modificar os valores dos elementos da matriz atribuindo novos valores a eles.
 
 *** 5. Object (Objeto)
 Armazena coleções de pares chave-valor, representando propriedades e seus valores. É usada para fazer representações de objetos reais e suas propriedades e ações. Também é possível atrelar um objeto ao outro, como fizemos com o carro e o proprietário, no exemplo abaixo.
@@ -281,18 +282,18 @@ Além disso, em algumas situações, podemos querer definir explicitamente uma v
 
 
 *** 7. **Null**
-Em JavaScript, null é um valor especial que representa a ausência intencional de um valor ou a falta de um valor. Ele é frequentemente usado para indicar que uma variável não possui um valor atribuído.
+Em JavaScript, `null` é um valor especial que representa a ausência intencional de um valor ou a falta de um valor. Ele é frequentemente usado para indicar que uma variável não possui um valor atribuído.
 
 ```js
 // Definindo uma variável para armazenar um nome
-let name = "John";
+let name = "João";
 
 // Atribuindo null para indicar que o valor de nome não está disponível
 name = null;
 
 // Verificando se o valor de name é null e exibindo uma mensagem apropriada
 if (name === null) {
-    console.log("O nome não foi informado.");
+    console.log("O nome não foi informado"); // Saída: O nome não foi informado
 } else {
     console.log("Nome:", name);
 }
@@ -300,15 +301,15 @@ if (name === null) {
 // Criando uma função que recebe um argumento e verifica se é null
 function verifyNull(value) {
     if (value === null) {
-        console.log("É null");
+        console.log("É null"); 
     } else {
-        console.log("Não é null, seu valor é ", value);
+        console.log("Não é null, seu valor é ", value); 
     }
 }
 
 // Chamando a função com null e com um valor definido
-verifyNull(null);
-verifyNull("tenho um valor do tipo string");
+verifyNull(null); Saída: É null
+verifyNull("tenho um valor do tipo string"); Saída: Não é null, seu valor é tenho um valor do tipo string
 
 // Usando null em um objeto para indicar a ausência de uma propriedade
 let person = {
@@ -319,7 +320,7 @@ let person = {
 
 // Verificando se o endereço da pessoa é null e exibindo uma mensagem apropriada
 if (person.address === null) {
-    console.log("O endereço não está disponível.");
+    console.log("O endereço não está disponível."); Saída: O endereço não está disponível
 } else {
     console.log("Endereço:", person.address);
 }
