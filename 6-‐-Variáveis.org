@@ -255,7 +255,7 @@ car.start(); // Saída: Ligando carro...
 car.drive(60); // Saída: Dirigindo á 60 km/h
 ```
 
-*** 6. **Undefined**
+*** 6. Undefined
 O uso de `undefined` em JavaScript geralmente ocorre quando uma variável foi declarada, mas ainda não foi atribuído um valor a ela. 
 Isso pode acontecer quando uma variável é inicializada sem um valor ou quando uma função retorna sem especificar um valor de retorno. 
 O `undefined` indica que uma variável existe, mas não possui um valor definido.
@@ -281,7 +281,7 @@ Isso pode ser útil para realizar verificações de validade ou para inicializar
 Além disso, em algumas situações, podemos querer definir explicitamente uma variável como `undefined` para indicar que ela está vazia ou que seu valor deve ser redefinido posteriormente no código.
 
 
-*** 7. **Null**
+*** 7. Null
 Em JavaScript, `null` é um valor especial que representa a ausência intencional de um valor ou a falta de um valor. Ele é frequentemente usado para indicar que uma variável não possui um valor atribuído.
 
 ```js
