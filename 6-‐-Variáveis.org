@@ -134,7 +134,7 @@ console.log('Nome completo:', fullName); // Saída: Nome completo: João Doe
 console.log('Saudação:', greeting); // Saída: Bem-vindo de volta, João
 console.log('Primeiro caractere:', firstCharacter); // Saída: O
 console.log('Último caractere:', lastCharacter); // Saída: !
-````
+```
 
 *** 3. Boolean (Booleano)
 Armazena valores verdadeiros ou falsos, muito utilizado para controle de condições e situações.
