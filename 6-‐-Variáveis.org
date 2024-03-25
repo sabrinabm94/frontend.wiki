@@ -2,11 +2,11 @@ Aqui está o texto formatado com marcação Markdown em língua portuguesa:
 
 ---
 
-# Variáveis
+#Variáveis
 
 No JavaScript, variáveis são elementos fundamentais para armazenar e manipular dados durante a execução de um programa. Elas são usadas para armazenar valores que podem ser posteriormente acessados e modificados ao longo do tempo.
 
-## Declaração de Variáveis
+##Declaração de Variáveis
 
 Em JavaScript, variáveis são declaradas utilizando as palavras-chave `var`, `let` ou `const`, seguidas pelo nome da variável.
 
@@ -16,7 +16,7 @@ let name = "João"; // Declaração de uma variável 'name' com o valor "João" 
 const PI = 3.14; // Declaração de uma constante 'PI' com o valor 3.14 usando 'const'
 ```
 
-### Diferenças entre as formas de declarar variáveis
+###Diferenças entre as formas de declarar variáveis
 
 Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis, mas têm escopos e comportamentos ligeiramente diferentes.
 
@@ -78,7 +78,7 @@ Em resumo, enquanto `var` tem escopo de função, `let` e `const` têm escopo de
 
 Recomenda-se o uso de `const` sempre que possível, pois isso torna o código mais seguro e legível, reservando `let` para casos em que a reatribuição é necessária e evitando o uso de `var` devido aos seus comportamentos menos previsíveis.
 
-## Tipos de Variáveis
+##Tipos de Variáveis
 
 JavaScript é uma linguagem de tipagem dinâmica, o que significa que o tipo de uma variável é determinado automaticamente com base no valor atribuído a ela. Abaixo estão os principais tipos de variáveis em JavaScript:
 
