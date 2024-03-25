@@ -13,7 +13,8 @@ let name = "João"; // Declaração de uma variável 'name' com o valor "João" 
 const PI = 3.14; // Declaração de uma constante 'PI' com o valor 3.14 usando 'const'
 ```
 
-### Diferenças entre as formas de declarar variáveis
+## Diferenças entre as formas de declarar variáveis
+
 Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis, mas têm escopos e comportamentos ligeiramente diferentes.
 
 **`var`**:
