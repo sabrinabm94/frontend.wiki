@@ -23,7 +23,7 @@ O método `toFixed()` é utilizado para arredondar algum valor numérico para n�
 
 ```javascript
 let num = 10.5678;
-let rounded = num.toFixed(2);
+let rounded = num.toFixed(2); //retornará o número com 2 casas decimais (após o ponto)
 // Saída: 10.57
 ```
 
@@ -32,7 +32,7 @@ O método Math.abs() retorna o valor absoluto de um número, ou seja, o número 
 
 ```javascript
 let num = -10;
-let absolute = Math.abs(num);
+let absolute = Math.abs(num); //retornará o valor sem o sinal
 // Saída: 10
 ```
 
@@ -42,21 +42,21 @@ O método `Math.round()` arredonda um número para o inteiro mais próximo, `Mat
 - **Math.round():** Arredonda um número para o inteiro mais próximo. 
   ```javascript
   let num = 10.4;
-  let rounded = Math.round(num);
+  let rounded = Math.round(num); //arredonda para o inteiro mais próximo
   // Saída: 10
   ```
 
 - **Math.floor():** Arredonda um número para baixo para o inteiro mais próximo.
   ```javascript
   let num = 10.9;
-  let rounded = Math.floor(num);
+  let rounded = Math.floor(num); //arredonda para o inteiro próximo para baixo
   // Saída: 10
   ```
 
 - **Math.ceil():** Arredonda um número para cima para o inteiro mais próximo. 
   ```javascript
   let num = 10.1;
-  let rounded = Math.ceil(num);
+  let rounded = Math.ceil(num); //arredonda para o inteiro mais próximo para cima
   // Saída: 11
   ```
 
@@ -65,13 +65,13 @@ Os métodos `Math.max()` e `Math.min()` retornam, respectivamente, o maior e o m
 
 - **Math.max():** Retorna o maior número de uma lista de valores.
   ```javascript
-  let max = Math.max(10, 20, 30);
+  let max = Math.max(10, 20, 30); //retorna o maior valor
   // Saída: 30
   ```
 
 - **Math.min():** Retorna o menor número de uma lista de valores.
   ```javascript
-  let min = Math.min(10, 20, 30);
+  let min = Math.min(10, 20, 30); //retorna o menor valor
   // Saída: 10
   ```
 
