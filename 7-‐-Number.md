@@ -82,52 +82,39 @@ Entre as operações que podem ser feitas, temos adição, subtração, multipli
 
 ```javascript
 // Adição
-let som = 5 + 3;
+let sum = 5 + 3;
 console.log(sum); // Saída: 8
 
 // Subtração
-let diferenca = 10 - 4;
-console.log(diferenca); // Isso irá imprimir 6 no console
+let subt = 10 - 4;
+console.log(subt); // Saída: 6
 
 // Multiplicação
-let produto = 6 * 7;
-console.log(produto); // Isso irá imprimir 42 no console
+let mult = 6 * 7;
+console.log(multi); // Saída: 42
 
 // Divisão
-let quociente = 20 / 4;
-console.log(quociente); // Isso irá imprimir 5 no console
+let div = 20 / 4;
+console.log(div); // Saída: 5
 ```
 
-Além das operações básicas, o JavaScript também suporta outras operações matemáticas mais avançadas, como exponenciação e resto da divisão. Por exemplo:
+Além das operações básicas, o JavaScript também suporta outras operações matemáticas mais avançadas, como exponenciação e resto da divisão.
 
 ```javascript
 // Exponenciação
-let potencia = 2 ** 3;
-console.log(potencia); // Isso irá imprimir 8 no console
+let expo = 2 ** 3;
+console.log(expo); // Saída: 8
 
 // Resto da divisão
-let resto = 10 % 3;
-console.log(resto); // Isso irá imprimir 1 no console
+let rest = 10 % 3;
+console.log(rest); // Saída: 1
 ```
-
-Você também pode realizar operações matemáticas com variáveis.
-
+// Raiz quadrada
 ```javascript
-let x = 5;
-let y = 3;
-
-let resultado = x + y;
-console.log(resultado); // Isso irá imprimir 8 no console
-```
-
-Além disso, o JavaScript possui funções embutidas que podem ser usadas para realizar operações matemáticas mais complexas. Por exemplo, a função `Math.sqrt()` pode ser usada para calcular a raiz quadrada de um número:
-
-```javascript
-let numero = 25;
-let raizQuadrada = Math.sqrt(numero);
-console.log(raizQuadrada); // Isso irá imprimir 5 no console
+let number = 25;
+let squareRoot = Math.sqrt(number);
+console.log(squareRoot); // Saída: 5
 ```
 
 Estas são apenas algumas das muitas funções disponíveis em JavaScript para manipular variáveis do tipo number. 
-Compreender essas funções e saber quando usá-las pode tornar seu código mais eficiente e legível. 
 Experimente-as e explore outras para aprimorar suas habilidades de programação em JavaScript!
