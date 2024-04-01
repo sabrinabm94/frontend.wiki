@@ -1,4 +1,4 @@
-# Métodos auxiliares para o string
+# Métodos auxiliares para string
 
 ## 1. **`length`**
 O método `length` retorna o número de caracteres em uma string.
