@@ -36,34 +36,29 @@ console.log(numbers); // Saída: [2, 3]
 
 O método `unshift()` adiciona um ou mais elementos ao início de um array e retorna o novo comprimento do array.
 
-Exemplo:
 ```javascript
-const numeros = [2, 3];
-numeros.unshift(1);
-console.log(numeros); // Saída: [1, 2, 3]
+const numbers = [2, 3];
+numbers.unshift(1);
+console.log(numbers); // Saída: [1, 2, 3]
 ```
 
 ## 5. `splice()`
-
 O método `splice()` altera o conteúdo de um array, adicionando novos elementos enquanto remove elementos antigos.
 
-Exemplo:
 ```javascript
-const numeros = [1, 2, 3, 4, 5];
-numeros.splice(2, 2, 'a', 'b');
-console.log(numeros); // Saída: [1, 2, "a", "b", 5]
+const numbers = [1, 2, 3, 4, 5];
+numbers.splice(2, 2, 'a', 'b');
+console.log(numbers); // Saída: [1, 2, "a", "b", 5]
 ```
 
 ## 6. `concat()`
-
 O método `concat()` combina dois ou mais arrays, retornando um novo array sem modificar os arrays originais.
 
-Exemplo:
 ```javascript
-const numeros1 = [1, 2];
-const numeros2 = [3, 4];
-const numerosConcatenados = numeros1.concat(numeros2);
-console.log(numerosConcatenados); // Saída: [1, 2, 3, 4]
+const numberOne = [1, 2];
+const numberTwo = [3, 4];
+const numbersTogether = numberOne.concat(numberTwo);
+console.log(numbersTogether); // Saída: [1, 2, 3, 4]
 ```
 
-Estes são apenas alguns exemplos dos muitos métodos disponíveis para manipulação de arrays em JavaScript. Ao entender e utilizar esses métodos auxiliares, você poderá realizar uma variedade de tarefas de maneira eficiente e precisa em seus projetos JavaScript. Continue explorando e praticando para aprimorar suas habilidades de programação e aproveitar ao máximo o potencial dessa linguagem poderosa!
+Ao entender e utilizar esses métodos auxiliares, você poderá realizar uma variedade de tarefas de maneira de forma rápida e precisa em seus projetos JavaScript. 
