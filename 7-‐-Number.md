@@ -1,5 +1,4 @@
 # Métodos auxiliares para number
-Conheça os principais métodos para utilizar com variáveis do tipo number.
 
 ## 1. **parseInt() e parseFloat()**
 O método `parseInt()` converte uma string em um número inteiro, enquanto o método `parseFloat()` converte uma string em um número decimal. Ambas as funções tentarão analisar uma string e retornarão um número correspondente, ignorando caracteres não numéricos.
