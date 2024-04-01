@@ -1,4 +1,4 @@
-# Métodos auxiliares para o tipo boolean
+# Métodos auxiliares para boolean
 
 ## 1. `toString()`
 O método `toString()` converte um valor booleano em uma string representando `true` ou `false`.
