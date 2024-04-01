@@ -59,7 +59,7 @@ const objectOne = { a: 1 };
 const objectTwo = { b: 2 };
 
 Object.assign(destination, objectOne, objectTwo);
-// agora destino será igual a { a: 1, b: 2 }
+// agora destination será igual a { a: 1, b: 2 }
 ```
 
 Com `Object.assign()`, podemos mesclar propriedades de vários objetos em um único objeto.
