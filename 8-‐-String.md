@@ -1,4 +1,9 @@
-# Métodos auxiliares para string
+# Métodos auxiliares para strings
+Ao trabalhar com strings em JavaScript, nos deparamos com a necessidade de realizar uma variedade de operações, desde determinar o comprimento de uma string até manipular seu conteúdo de diferentes maneiras. 
+Com o método length podemos contar o número de caracteres em uma string, enquanto toLowerCase() e toUpperCase() facilitam a conversão entre letras minúsculas e maiúsculas. Com charAt(), podemos acessar caracteres específicos por sua posição na string, enquanto indexOf() e lastIndexOf() nos ajudam a encontrar a posição de substrings dentro da string. 
+O método slice() nos permite extrair partes específicas da string sem modificar a original, e split() divide a string em um array com base em um delimitador. Por fim, replace() nos permite substituir partes da string por outras. 
+Abaixo, detalharei mais sobre cada um desses métodos para que tenham em mãos uma ampla gama ferramentas para manipulações de strings de em seus projetos JavaScript.
+
 
 ## 1. **`length`**
 O método `length` retorna o número de caracteres em uma string.
@@ -31,7 +36,7 @@ Estes métodos retornam o índice da primeira ocorrência (ou última ocorrênci
 ```javascript
 const string = "O JavaScript é incrível!";
 console.log(string.indexOf("JavaScript")); // Saída: 2
-console.log(string.lastIndexOf("incrível")); // Saída: 14
+console.log(string.lastIndexOf("incrível")); // Saída: 15
 ```
 
 ## 5. **`slice()`**
@@ -48,7 +53,7 @@ Este método divide uma string em um array de substrings com base em um delimita
 ```javascript
 const string = "Olá, mundo!";
 const words = string.split(" ");
-console.log(palavras); // Saída: ["Olá,", "mundo!"]
+console.log(words); // Saída: ["Olá,", "mundo!"]
 ```
 
 ## 7. **`replace()`**
