@@ -1,6 +1,5 @@
 # Métodos auxiliares para number
-Neste capítulo, exploraremos uma série de métodos auxiliares fundamentais para manipular variáveis do tipo número em JavaScript. Desde a conversão de strings em números inteiros ou decimais com `parseInt()` e `parseFloat()`, até operações avançadas de arredondamento com `toFixed()`, `Math.abs()`, e métodos de arredondamento `Math.round()`, `Math.floor()` e `Math.ceil()`, abordaremos uma ampla gama de funcionalidades úteis. 
-Além disso, discutiremos métodos para encontrar o máximo e o mínimo em um conjunto de números usando `Math.max()` e `Math.min()`. Ao final, exploraremos as operações matemáticas básicas e avançadas suportadas pelo JavaScript. 
+Neste capítulo, exploraremos uma série de métodos auxiliares fundamentais para manipular variáveis do tipo número em JavaScript. 
 Ao compreender e dominar esses recursos, você poderá realizar uma variedade de tarefas numéricas com facilidade e precisão em seus projetos JavaScript. Vamos começar a explorar esses métodos essenciais para trabalhar com números no JavaScript!
 
 ## 1. **parseInt() e parseFloat()**
