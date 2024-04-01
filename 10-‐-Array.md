@@ -1,6 +1,5 @@
 # Métodos auxiliares para array
-Ao trabalhar com arrays em JavaScript, frequentemente nos deparamos com a necessidade de realizar operações como adicionar, remover e modificar elementos. Felizmente, JavaScript oferece uma variedade de métodos auxiliares que facilitam essas tarefas, tornando o código mais conciso e legível. 
-Neste capítulo, exploraremos alguns dos principais métodos auxiliares para arrays, como `push()`, `pop()`, `shift()`, `unshift()`, `splice()` e `concat()`, fornecendo exemplos claros e explicativos de como utilizá-los efetivamente em seus projetos JavaScript. Compreender esses métodos é fundamental para melhorar sua produtividade e habilidades de programação em JavaScript. 
+Ao trabalhar com arrays em JavaScript, frequentemente nos deparamos com a necessidade de realizar operações como adicionar, remover e modificar elementos. Neste capítulo, exploraremos alguns dos principais métodos auxiliares para arrays, como `push()`, `pop()`, `shift()`, `unshift()`, `splice()` e `concat()`, fornecendo exemplos claros e explicativos de como utilizá-los efetivamente em seus projetos JavaScript. Compreender esses métodos é fundamental para melhorar sua produtividade e habilidades de programação em JavaScript. 
 
 ## 1. `push()`
 O método `push()` adiciona um ou mais elementos ao final de um array e retorna o novo comprimento do array.
