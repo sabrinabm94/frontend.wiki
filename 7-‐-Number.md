@@ -1,33 +1,35 @@
-# Métodos auxiliares para number
+# Métodos auxiliares para números
 
 ## 1. **parseInt() e parseFloat()**
 O método `parseInt()` converte uma string em um número inteiro, enquanto o método `parseFloat()` converte uma string em um número decimal. Ambas as funções tentarão analisar uma string e retornarão um número correspondente, ignorando caracteres não numéricos.
 
 - **parseInt():** Converte uma string em um número inteiro. 
+
   ```javascript
   let num = parseInt("10"); //converte a string "10" para o número inteiro 10.
   // Saída: 10
   ```
 
-- **parseFloat():** Converte uma string em um número decimal. Por exemplo:
+- **parseFloat():** Converte uma string em um número decimal.
+
   ```javascript
-  let num = parseFloat("10.5"); //converte a string "10.5" para o número décimal 10.5.
+  let num = parseFloat("10.5"); //converte a string "10.5" para o número decimal 10.5.
   // Saída: 10.5
   ```
 
 Ambas as funções tentarão analisar uma string e retornarão um número correspondente. Se a string começar com um número, será extraído o máximo possível de dígitos válidos e o restante será ignorado.
 
 ## 2. **toFixed()**
-O método `toFixed()` é utilizado para arredondar algum valor numérico para número específico de casas decimais e retornar uma string representando o número arredondado.
+O método `toFixed()` é utilizado para arredondar algum valor numérico para um número específico de casas decimais e retornar uma string representando o número arredondado.
 
 ```javascript
 let num = 10.5678;
 let rounded = num.toFixed(2); //retornará o número com 2 casas decimais (após o ponto)
-// Saída: 10.57
+// Saída: "10.57"
 ```
 
 ## 3. **Math.abs()**
-O método Math.abs() retorna o valor absoluto de um número, ou seja, o número sem sinal.
+O método `Math.abs()` retorna o valor absoluto de um número, ou seja, o número sem sinal.
 
 ```javascript
 let num = -10;
@@ -39,6 +41,7 @@ let absolute = Math.abs(num); //retornará o valor sem o sinal
 O método `Math.round()` arredonda um número para o inteiro mais próximo, `Math.floor()` arredonda um número para baixo para o inteiro mais próximo, enquanto `Math.ceil()` arredonda um número para cima para o inteiro mais próximo.
 
 - **Math.round():** Arredonda um número para o inteiro mais próximo. 
+
   ```javascript
   let num = 10.4;
   let rounded = Math.round(num); //arredonda para o inteiro mais próximo
@@ -46,6 +49,7 @@ O método `Math.round()` arredonda um número para o inteiro mais próximo, `Mat
   ```
 
 - **Math.floor():** Arredonda um número para baixo para o inteiro mais próximo.
+
   ```javascript
   let num = 10.9;
   let rounded = Math.floor(num); //arredonda para o inteiro próximo para baixo
@@ -53,6 +57,7 @@ O método `Math.round()` arredonda um número para o inteiro mais próximo, `Mat
   ```
 
 - **Math.ceil():** Arredonda um número para cima para o inteiro mais próximo. 
+
   ```javascript
   let num = 10.1;
   let rounded = Math.ceil(num); //arredonda para o inteiro mais próximo para cima
@@ -63,21 +68,21 @@ O método `Math.round()` arredonda um número para o inteiro mais próximo, `Mat
 Os métodos `Math.max()` e `Math.min()` retornam, respectivamente, o maior e o menor número de uma lista de argumentos numéricos passados para eles.
 
 - **Math.max():** Retorna o maior número de uma lista de valores.
+
   ```javascript
   let max = Math.max(10, 20, 30); //retorna o maior valor
   // Saída: 30
   ```
 
 - **Math.min():** Retorna o menor número de uma lista de valores.
+
   ```javascript
   let min = Math.min(10, 20, 30); //retorna o menor valor
   // Saída: 10
   ```
 
 ## Operações numéricas 
-O javascript permite que você faça operações matemáticas diretamente no navegador, sem a necessidade de um servidor.
-
-Entre as operações que podem ser feitas, temos adição, subtração, multiplicação e divisão.
+JavaScript permite que você faça operações matemáticas diretamente no navegador, sem a necessidade de um servidor. Entre as operações que podem ser feitas, temos adição, subtração, multiplicação e divisão.
 
 ```javascript
 // Adição
@@ -85,19 +90,19 @@ let sum = 5 + 3;
 console.log(sum); // Saída: 8
 
 // Subtração
-let subt = 10 - 4;
-console.log(subt); // Saída: 6
+let sub = 10 - 4;
+console.log(sub); // Saída: 6
 
 // Multiplicação
 let mult = 6 * 7;
-console.log(multi); // Saída: 42
+console.log(mult); // Saída: 42
 
 // Divisão
 let div = 20 / 4;
 console.log(div); // Saída: 5
 ```
 
-Além das operações básicas, o JavaScript também suporta outras operações matemáticas mais avançadas, como exponenciação e resto da divisão.
+Além das operações básicas, JavaScript também suporta outras operações matemáticas mais avançadas, como exponenciação e resto da divisão.
 
 ```javascript
 // Exponenciação
@@ -108,12 +113,5 @@ console.log(expo); // Saída: 8
 let rest = 10 % 3;
 console.log(rest); // Saída: 1
 ```
-// Raiz quadrada
-```javascript
-let number = 25;
-let squareRoot = Math.sqrt(number);
-console.log(squareRoot); // Saída: 5
-```
 
-Neste capítulo você viu algumas das principais funções disponíveis em JavaScript para manipular variáveis do tipo number. 
-Experimente-as e explore outras para aprimorar suas habilidades de programação em JavaScript!
+Neste capítulo, você viu alguns dos principais métodos e operações disponíveis em JavaScript para manipular variáveis do tipo number. Experimente-os e explore outros para aprimorar suas habilidades de programação em JavaScript!
