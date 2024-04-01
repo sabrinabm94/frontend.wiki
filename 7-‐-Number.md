@@ -115,5 +115,5 @@ let squareRoot = Math.sqrt(number);
 console.log(squareRoot); // Saída: 5
 ```
 
-Estas são apenas algumas das muitas funções disponíveis em JavaScript para manipular variáveis do tipo number. 
+Neste capítulo você viu algumas das principais funções disponíveis em JavaScript para manipular variáveis do tipo number. 
 Experimente-as e explore outras para aprimorar suas habilidades de programação em JavaScript!
