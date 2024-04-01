@@ -1,6 +1,6 @@
 # Métodos auxiliares para boolean
 Ao trabalhar com valores booleanos em JavaScript, muitas vezes nos deparamos com a necessidade de realizar operações de conversão, manipulação e avaliação desses valores de forma eficiente. Felizmente, JavaScript oferece uma variedade de métodos e operadores que facilitam essas tarefas, permitindo-nos converter, extrair valores primitivos, e operar com booleanos de maneira simples e direta. 
-Neste capítulo, vamos explorar alguns dos principais métodos auxiliares, como toString(), valueOf(), Boolean(), e operadores lógicos como &&, || e !, além de discutir suas funcionalidades e fornecer exemplos claros de como utilizá-los em seus projetos JavaScript. 
+
 
 ## 1. `toString()`
 O método `toString()` converte um valor booleano em uma string representando `true` ou `false`.
