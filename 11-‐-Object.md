@@ -1,6 +1,6 @@
 # Métodos auxiliares para Object
 
-Quando estamos programando em JavaScript e lidando com variáveis do tipo object, é fundamental compreender as diversas funções disponíveis para manipular esses objetos de forma eficiente. Aqui vamos explorar algumas das principais funções para usar com variáveis do tipo object, explicando-as de maneira objetiva.
+Quando estamos programando em JavaScript e lidando com variáveis do tipo object, é fundamental compreender as diversas funções disponíveis para manipular esses objetos de forma eficiente. Neste capítulo vamos explorar algumas das principais funções para usar com variáveis do tipo object, explicando-as de maneira objetiva.
 
 ## 1. **Object.keys()**
 Esta função retorna um array contendo os nomes das propriedades de um objeto. 
