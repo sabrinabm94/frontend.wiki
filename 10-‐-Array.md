@@ -3,7 +3,6 @@
 ## 1. `push()`
 O método `push()` adiciona um ou mais elementos ao final de um array e retorna o novo comprimento do array.
 
-Exemplo:
 ```javascript
 const numbers = [1, 2, 3];
 numbers.push(4);
@@ -13,27 +12,24 @@ console.log(numbers); // Saída: [1, 2, 3, 4]
 ## 2. `pop()`
 O método `pop()` remove o último elemento de um array e retorna esse elemento.
 
-Exemplo:
 ```javascript
 const numbers = [1, 2, 3, 4];
 const lastNumber = numbers.pop();
 console.log(lastNumber); // Saída: 4
-console.log(numbers; // Saída: [1, 2, 3]
+console.log(numbers); // Saída: [1, 2, 3]
 ```
 
 ## 3. `shift()`
 O método `shift()` remove o primeiro elemento de um array e retorna esse elemento.
 
-Exemplo:
 ```javascript
 const numbers = [1, 2, 3];
 const firstNumber = numbers.shift();
-console.log(fistNumber); // Saída: 1
+console.log(firstNumber); // Saída: 1
 console.log(numbers); // Saída: [2, 3]
 ```
 
 ## 4. `unshift()`
-
 O método `unshift()` adiciona um ou mais elementos ao início de um array e retorna o novo comprimento do array.
 
 ```javascript
@@ -61,4 +57,4 @@ const numbersTogether = numberOne.concat(numberTwo);
 console.log(numbersTogether); // Saída: [1, 2, 3, 4]
 ```
 
-Ao entender e utilizar esses métodos auxiliares, você poderá realizar uma variedade de tarefas de maneira de forma rápida e precisa em seus projetos JavaScript. 
+Ao entender e utilizar esses métodos auxiliares, você poderá realizar uma variedade de tarefas de maneira rápida e precisa em seus projetos JavaScript.
