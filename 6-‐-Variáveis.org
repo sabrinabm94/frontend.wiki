@@ -222,7 +222,7 @@ Neste exemplo, matrix é uma `matriz 3x3`, onde cada linha representa um array d
 *** 5. Object (Objeto)
 Armazena coleções de pares chave-valor, representando propriedades e seus valores. É usada para fazer representações de objetos reais e suas propriedades e ações. Também é possível atrelar um objeto ao outro, como fizemos com o carro e o proprietário, no exemplo abaixo.
 
-```js
+```javascript
 // Declarando um objeto representando um carro
 let car = {
     brand: 'Toyota',
@@ -232,7 +232,7 @@ let car = {
     isAutomatic: true,
     features: ['Ar condicionado', 'ABS'],
     owner: {
-        name: 'John Doe',
+        name: 'Paulo Henrique',
         age: 35,
     },
     start: function() {
@@ -248,7 +248,27 @@ console.log('Marca:', car.brand); // Saída: Toyota
 console.log('Cor:', car['color']); // Saída: Azul
 
 // Acessando propriedades aninhadas
-console.log('Proprietário:', car.owner.name); // Saída: John Doe
+console.log('Proprietário:', car.owner.name); // Saída: Paulo Henrique
+
+// Modificando propriedades do objeto
+car.year = 2021;
+console.log('Ano atualizado:', car.year); // Saída: 2021
+
+// Adicionando novas propriedades
+car.price = 25000;
+console.log('Preço:', car.price); // Saída: 25000
+
+// Removendo propriedades
+delete car.color;
+console.log('Cor removida:', car.color); // Saída: undefined
+
+// Verificando se uma propriedade existe
+console.log('Propriedade "color" existe:', 'color' in car); // Saída: false
+
+// Iterando sobre as propriedades do objeto
+for (let prop in car) {
+    console.log(prop + ':', car[prop]);
+}
 
 // Chamando métodos do objeto
 car.start(); // Saída: Ligando carro...
