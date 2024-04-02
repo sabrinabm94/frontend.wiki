@@ -12,8 +12,9 @@ const joao = {
   city: 'São Paulo'
 };
 
-const chaves = Object.keys(joao);
-// chaves será igual a ['name', 'age', 'city']
+const objectKeys = Object.keys(joao);
+console.log(objectKeys);
+// Saída: ['name', 'age', 'city']
 ```
 
 Com `Object.keys()`, podemos facilmente obter todas as chaves (nomes de propriedades) de um objeto.
