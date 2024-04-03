@@ -1,5 +1,4 @@
-# Capítulo 5: Dominando o DOM em JavaScript
-
+# DOM - Document Object Model
 Neste capítulo, vamos explorar o Document Object Model (DOM) em JavaScript, um dos conceitos fundamentais para a criação de páginas web dinâmicas e interativas. Ao final deste capítulo, você terá uma compreensão básica do DOM e será capaz de manipular elementos HTML em suas páginas web utilizando JavaScript, mesmo que seja um iniciante em programação.
 
 ## 5.1. O que é o DOM?
