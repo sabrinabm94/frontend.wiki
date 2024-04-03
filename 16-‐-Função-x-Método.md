@@ -23,7 +23,7 @@ let person = {
     return "Olá, " + this.firstName + " " + this.lastName;
   }
 };
-console.log(person.greet()); Saída: Olá, Nerissa Spellman!
+console.log(person.greet()); Saída: "Olá, Nerissa Spellman!"
 ```
 
 Neste exemplo, o objeto `person` possui um método `greet` que retorna uma saudação personalizada com o nome e sobrenome armazenados no objeto.
