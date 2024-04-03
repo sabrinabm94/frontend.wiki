@@ -1,5 +1,3 @@
-# Conclusão: O Caminho Inicial na Jornada do JavaScript
-
 Caro leitor,
 
 Chegamos ao final desta jornada empolgante pelo mundo do JavaScript para iniciantes. Esperamos que este ebook tenha sido uma fonte valiosa de conhecimento e inspiração para você começar sua jornada como desenvolvedor web.
