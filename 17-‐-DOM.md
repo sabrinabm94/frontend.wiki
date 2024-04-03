@@ -1,55 +1,132 @@
-# DOM (Document Object Model)
-O DOM (Document Object Model) é uma representação em árvore de um arquivo HTML, onde cada nó da árvore representa um objeto do documento. Ele fornece uma interface de programação para o HTML, permitindo manipular dinamicamente os elementos da página.
+# Capítulo 5: Dominando o DOM em JavaScript
 
-Por meio do DOM, temos métodos para acessar e manipular a estrutura de elementos de um arquivo HTML, bem como para associar eventos JavaScript a esses elementos para interação do usuário.
+Neste capítulo, vamos explorar o Document Object Model (DOM) em JavaScript, um dos conceitos fundamentais para a criação de páginas web dinâmicas e interativas. Ao final deste capítulo, você terá uma compreensão básica do DOM e será capaz de manipular elementos HTML em suas páginas web utilizando JavaScript, mesmo que seja um iniciante em programação.
 
-![DOM](https://github.com/sabrinabm94/javascript/assets/17547039/ea0a0bc7-df18-42ea-8970-acb995047b4b)
+## 5.1. O que é o DOM?
 
-## Acesso aos Elementos
-Antes de manipular os elementos, é necessário obtê-los através do DOM. As formas mais comuns de fazer isso são por tag, id e classe.
+O DOM, ou Modelo de Objeto de Documento, é uma representação em árvore dos elementos HTML de uma página web. Cada elemento HTML na página é representado como um nó no DOM, e esses nós podem ser manipulados usando JavaScript para alterar dinamicamente o conteúdo, a estrutura e o estilo da página.
 
-```javascript
-// Busca por tag
-let title = document.getElementsByTagName('h1')[0]; // Retorna o primeiro elemento h1 encontrado
+## 5.2. Hierarquia do DOM
 
-// Busca por id
-let list = document.getElementById('list'); // Retorna o elemento com o id especificado
+No DOM, os elementos HTML são organizados em uma estrutura hierárquica, onde cada elemento é um nó na árvore do DOM. O nó raiz é o próprio documento HTML, e os nós filhos são os elementos HTML contidos dentro do documento.
 
-// Busca por classe
-let listItems = document.getElementsByClassName('list-item'); // Retorna uma lista de elementos com a classe especificada
-
-// Forma mais recomendada de selecionar elementos
-document.querySelectorAll(".list-item"); // Retorna uma lista de elementos com a classe especificada
-document.querySelector("#list"); // Retorna o elemento com o id especificado
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exemplo de DOM</title>
+</head>
+<body>
+    <div id="container">
+        <h1>Título</h1>
+        <p>Parágrafo</p>
+    </div>
+</body>
+</html>
 ```
 
-## Manipulação dos Elementos
+No exemplo acima, o nó raiz é o elemento `<html>`, e seus nós filhos são `<head>` e `<body>`. O nó `<body>` possui dois nós filhos, `<div id="container">` e `<h1>`.
 
-É possível adicionar, remover e alterar elementos HTML por meio da manipulação do DOM.
+## 5.3. Seleção de elementos
 
-No exemplo a seguir, vamos adicionar uma lista de frutas a uma página HTML:
+Para selecionar elementos do DOM em JavaScript, podemos usar métodos como `getElementById`, `getElementsByClassName`, `getElementsByTagName`, `querySelector` e `querySelectorAll`.
 
 ```javascript
-let fruits = ['redberry', 'blueberry', 'blackberry', 'raspberry'];
+// Selecionar elemento por ID
+let container = document.getElementById("container");
 
-// Criando a lista ul
-let htmlList = document.createElement('ul');
-htmlList.classList.add('fruits-list');
-let htmlBody = document.getElementsByTagName('body')[0];
-htmlBody.appendChild(htmlList);
+// Selecionar elementos por classe
+let paragraphs = document.getElementsByClassName("paragraph");
 
-// Selecionando a lista ul recém-criada
-let htmlListInBody = document.getElementsByClassName('fruits-list')[0];
+// Selecionar elementos por tag
+let headings = document.getElementsByTagName("h1");
 
-// Adicionando os itens da lista de frutas
-for(let i = 0; i < fruits.length; i++) {
-    let htmlListItem = document.createElement('li');
-    let htmlListItemText = document.createTextNode(fruits[i]);
-    htmlListItem.appendChild(htmlListItemText);
-    htmlListInBody.appendChild(htmlListItem);
-}
+// Selecionar elementos usando seletores CSS
+let firstParagraph = document.querySelector("p");
+let allParagraphs = document.querySelectorAll("p");
 ```
 
-## Atualização Automática do DOM
+## 5.4. Manipulação de elementos
 
-Qualquer alteração feita no HTML refletirá automaticamente no DOM, pois a estrutura de nós correspondente ao HTML será atualizada dinamicamente. Isso garante que a página permaneça sincronizada com as mudanças no conteúdo ou na estrutura do documento HTML.
+Podemos adicionar, remover e modificar elementos no DOM usando JavaScript.
+
+```javascript
+// Criar um novo elemento
+let newParagraph = document.createElement("p");
+newParagraph.textContent = "Novo parágrafo";
+
+// Adicionar o novo elemento ao DOM
+container.appendChild(newParagraph);
+
+// Remover um elemento existente
+container.removeChild(newParagraph);
+
+// Modificar o conteúdo de um elemento existente
+firstParagraph.textContent = "Parágrafo modificado";
+```
+
+## 5.5. Eventos
+
+Os eventos permitem que você crie interatividade em suas páginas web, respondendo a ações do usuário, como cliques, mouseovers e teclas pressionadas.
+
+```javascript
+// Adicionar um evento de clique a um botão
+button.addEventListener("click", function() {
+    console.log("Botão clicado!");
+});
+
+// Adicionar um evento de mouseover a uma imagem
+image.addEventListener("mouseover", function() {
+    console.log("Mouse sobre a imagem!");
+});
+```
+
+## 5.6. Estilos CSS
+
+Podemos alterar os estilos CSS dos elementos do DOM usando JavaScript para criar efeitos visuais dinâmicos em nossas páginas web.
+
+```javascript
+// Alterar a cor de fundo de um elemento
+container.style.backgroundColor = "lightblue";
+
+// Alterar a largura de um elemento
+newParagraph.style.width = "200px";
+
+// Ocultar um elemento
+firstParagraph.style.display = "none";
+```
+
+## 5.7. Exemplo prático
+
+Vamos criar um exemplo prático de manipulação do DOM para adicionar um novo item a uma lista quando um botão for clicado.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manipulação do DOM</title>
+</head>
+<body>
+    <ul id="lista">
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+    <button id="botao">Adicionar Item</button>
+
+    <script>
+        let button = document.getElementById("botao");
+        let list = document.getElementById("lista");
+
+        button.addEventListener("click", function() {
+            let newItem = document.createElement("li");
+            newItem.textContent = "Novo item";
+            list.appendChild(newItem);
+        });
+    </script>
+</body>
+</html>
+```
+
+Este é apenas um exemplo simples, mas ilustra como podemos usar JavaScript para manipular o DOM e criar interatividade em nossas páginas web.
+
+O DOM é uma parte fundamental do desenvolvimento web com JavaScript, e dominá-lo permitirá que você crie páginas web dinâmicas e interativas. Continuar explorando e praticando os conceitos apresentados neste capítulo será fundamental para o seu crescimento como desenvolvedor web.
