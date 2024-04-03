@@ -4,7 +4,7 @@ Neste capítulo, vamos explorar o Document Object Model (DOM) em JavaScript, um 
 
 ## 5.1. O que é o DOM?
 
-O DOM, ou Modelo de Objeto de Documento, é uma representação em árvore dos elementos HTML de uma página web. Cada elemento HTML na página é representado como um nó no DOM, e esses nós podem ser manipulados usando JavaScript para alterar dinamicamente o conteúdo, a estrutura e o estilo da página.
+O DOM, ou Modelo de Objeto de Documento, é uma estrutura em árvore que representa todos os elementos HTML de uma página web. Cada elemento HTML na página é visto como um nó no DOM, proporcionando uma maneira de acessar e manipular dinamicamente o conteúdo, a estrutura e o estilo da página usando JavaScript. Em outras palavras, o DOM fornece uma interface de programação para o HTML, permitindo que desenvolvedores web criem interatividade e dinamismo em suas páginas através da manipulação dos elementos HTML utilizando JavaScript.
 
 ## 5.2. Hierarquia do DOM
 
@@ -126,7 +126,5 @@ Vamos criar um exemplo prático de manipulação do DOM para adicionar um novo i
 </body>
 </html>
 ```
-
-Este é apenas um exemplo simples, mas ilustra como podemos usar JavaScript para manipular o DOM e criar interatividade em nossas páginas web.
 
 O DOM é uma parte fundamental do desenvolvimento web com JavaScript, e dominá-lo permitirá que você crie páginas web dinâmicas e interativas. Continuar explorando e praticando os conceitos apresentados neste capítulo será fundamental para o seu crescimento como desenvolvedor web.
