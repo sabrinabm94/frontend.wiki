@@ -2,7 +2,7 @@
 
 Agora chegou o momento de explorarmos uma variedade de métodos auxiliares fundamentais para manipular variáveis do tipo número em JavaScript. Esses métodos são essenciais para realizar uma ampla gama de tarefas numéricas com facilidade e precisão em seus projetos JavaScript. Vamos conhecer os principais métodos que o JavaScript oferece para trabalhar com variáveis do tipo número.
 
-## 1. **parseInt() e parseFloat()**
+## 6.1.1. **parseInt() e parseFloat()**
 
 O método `parseInt()` converte uma string em um número inteiro, enquanto o método `parseFloat()` converte uma string em um número decimal. Ambas as funções tentarão analisar uma string e retornarão um número correspondente, ignorando caracteres não numéricos.
 
@@ -22,7 +22,7 @@ O método `parseInt()` converte uma string em um número inteiro, enquanto o mé
 
 Ambas as funções tentarão analisar uma string e retornarão um número correspondente. Se a string começar com um número, será extraído o máximo possível de dígitos válidos e o restante será ignorado.
 
-## 2. **toFixed()**
+## 6.1.2. **toFixed()**
 
 O método `toFixed()` é utilizado para arredondar algum valor numérico para um número específico de casas decimais e retornar uma string representando o número arredondado.
 
@@ -32,7 +32,7 @@ let rounded = num.toFixed(2); // Retorna o número com 2 casas decimais (após o
 // Saída: "10.57"
 ```
 
-## 3. **Math.abs()**
+## 6.1.3. **Math.abs()**
 
 O método `Math.abs()` retorna o valor absoluto de um número, ou seja, o número sem sinal.
 
@@ -42,7 +42,7 @@ let absolute = Math.abs(num); // Retorna o valor sem o sinal
 // Saída: 10
 ```
 
-## 4. **Math.round(), Math.floor() e Math.ceil()**
+## 6.1.4. **Math.round(), Math.floor() e Math.ceil()**
 
 O método `Math.round()` arredonda um número para o inteiro mais próximo, `Math.floor()` arredonda um número para baixo para o inteiro mais próximo, enquanto `Math.ceil()` arredonda um número para cima para o inteiro mais próximo.
 
@@ -70,7 +70,7 @@ O método `Math.round()` arredonda um número para o inteiro mais próximo, `Mat
   // Saída: 11
   ```
 
-## 5. **Math.max() e Math.min()**
+## 6.1.5. **Math.max() e Math.min()**
 
 Os métodos `Math.max()` e `Math.min()` retornam, respectivamente, o maior e o menor número de uma lista de argumentos numéricos passados para eles.
 
