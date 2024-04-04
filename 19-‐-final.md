@@ -18,4 +18,4 @@ Desejamos a você todo o sucesso em sua jornada contínua como desenvolvedor Jav
 
 Com os melhores cumprimentos,
 
-Sabrina Boing Moreira
+Sabrina Boing Moreira, a autora.
