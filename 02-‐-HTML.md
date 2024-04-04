@@ -69,6 +69,10 @@ Veja um exemplo simplificado de como o JavaScript pode ser integrado a uma pági
 
 Neste exemplo, um título `<h1>` é estilizado com a cor vermelha. Essa integração permite que os desenvolvedores criem experiências mais dinâmicas e envolventes para os usuários.
 
+![Exemplo de arquivo HTML com título vermelho](https://github.com/sabrinabm94/javascript/assets/17547039/2ba626a2-5f39-458c-89f6-467bee631f57)
+
+Ao explorar a aba `Elements` das **ferramentas de desenvolvedor** do navegador, é possível visualizar a estrutura do HTML que criamos no arquivo, além da versão apresentada pelo navegador.
+
 ## Por que o HTML é Importante para o JavaScript?
 
 O HTML fornece a estrutura necessária para a incorporação e execução de scripts JavaScript nos navegadores da web. Essa interação é fundamental para criar experiências interativas e dinâmicas na web, permitindo aos desenvolvedores modificar o conteúdo, responder a eventos do usuário e atualizar o conteúdo em tempo real.
