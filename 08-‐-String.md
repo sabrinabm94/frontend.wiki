@@ -1,4 +1,4 @@
-# Métodos auxiliares para strings
+# 6.2 Métodos auxiliares para strings
 
 Ao trabalhar com strings em JavaScript, nos deparamos com a necessidade de realizar uma variedade de operações, desde determinar o comprimento de uma string até manipular seu conteúdo de diferentes maneiras. Abaixo, detalharei mais sobre cada um desses métodos para que tenham em mãos uma ampla gama de ferramentas para manipulações de strings em seus projetos JavaScript.
 
