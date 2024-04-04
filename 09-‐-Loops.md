@@ -75,7 +75,7 @@ for(let i = 10; i > 0; i--) {
 }
 ```
 
-### 9.5 Return
+## 9.5 Return
 O `Return` interrompe apenas a iteração atual em `forEach`, não afetando o restante do loop como um todo.
 
 ```javascript
