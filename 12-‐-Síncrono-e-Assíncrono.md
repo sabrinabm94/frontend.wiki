@@ -163,7 +163,7 @@ p2.catch(err => console.error(err))
 
 `Promise.race` é útil quando você deseja lidar com a resposta da primeira operação assíncrona a ser concluída, seja ela um sucesso ou uma falha.
 
-## 12.2.3 Fetch
+### 12.2.3 Fetch
 
 O `fetch` é uma função incorporada do JavaScript usada para fazer requisições HTTP para servidores web. Ela retorna uma Promise que resolve a resposta da requisição HTTP.
 
