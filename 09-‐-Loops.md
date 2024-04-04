@@ -107,7 +107,7 @@ for (const number of numbers) {
 // Saída: 1 2 3
 ```
 
-# 9.7 For in
+## 9.7 For in
 O `for in` é utilizado para iterar sobre as propriedades enumeráveis de um objeto. Embora seja comumente utilizado para iterar sobre as propriedades de objetos, seu uso em arrays é desencorajado devido à inclusão de propriedades herdadas. 
 Em arrays, ele itera sobre todas as propriedades enumeráveis, o que pode incluir mais do que apenas os elementos do array.
 
@@ -123,3 +123,5 @@ Embora funcione corretamente para iterar sobre arrays, é importante ter em ment
 
 Entender os diferentes métodos de iteração e as instruções de controle em JavaScript é fundamental para escrever código eficiente e legível. Os loops tradicionais for e while oferecem controle preciso sobre o fluxo de execução, enquanto métodos modernos como forEach e for...of simplificam a iteração sobre arrays e outros iteráveis. 
 É importante lembrar as limitações de cada método e escolher o mais adequado para cada situação. Combinando esses conceitos e técnicas, você poderá escrever código JavaScript mais robusto e elegante para uma variedade de aplicativos e projetos.
+
+No próximo capítulo, vamos abordar um conceito importante em JavaScript: a diferença entre função e método. Entender essa distinção é fundamental para escrever código claro, modular e reutilizável.
