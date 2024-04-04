@@ -87,11 +87,11 @@ let age; // age é undefined
 
 ## Principais diferenças entre null e undefined
 
-**Inicialização:** `null` é explicitamente atribuído a uma variável para indicar ausência de valor, enquanto `undefined` é o valor padrão atribuído a variáveis que foram declaradas, mas não inicializadas.
+- **Inicialização:** `null` é explicitamente atribuído a uma variável para indicar ausência de valor, enquanto `undefined` é o valor padrão atribuído a variáveis que foram declaradas, mas não inicializadas.
   
-**Uso em funções:** `null` é frequentemente usado para indicar que uma função não retornou um valor válido, enquanto `undefined` é o valor retornado por padrão quando uma função não tem uma declaração de retorno explícita.
+- **Uso em funções:** `null` é frequentemente usado para indicar que uma função não retornou um valor válido, enquanto `undefined` é o valor retornado por padrão quando uma função não tem uma declaração de retorno explícita.
 
-**Verificação de tipo:** `typeof null` retorna "object", enquanto `typeof undefined` retorna "undefined". Isso pode ser útil ao verificar tipos de variáveis em JavaScript.
+- **Verificação de tipo:** `typeof null` retorna "object", enquanto `typeof undefined` retorna "undefined". Isso pode ser útil ao verificar tipos de variáveis em JavaScript.
 
 ## Exemplos de código
 
