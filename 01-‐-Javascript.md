@@ -1,8 +1,10 @@
 # JavaScript: A Linguagem da Web Moderna
 
-JavaScript, originalmente denominado **EcmaScript**, é uma linguagem de programação de alto nível que desempenha um papel fundamental na criação de páginas web, juntamente com HTML e CSS. Seu nome correto é EcmaScript, derivado do nome da organização internacional Ecma International, que define os padrões para a linguagem.
+Bem-vindo ao emocionante mundo do JavaScript, a linguagem que transforma a web em um lugar mais interativo e dinâmico! Neste primeiro capítulo, vamos explorar o que torna o JavaScript tão popular e por que ele desempenha um papel tão vital na criação de páginas web modernas.
 
 ## Por que JavaScript é tão popular?
+
+JavaScript, originalmente denominado **EcmaScript**, é uma linguagem de programação de alto nível que desempenha um papel fundamental na criação de páginas web, juntamente com HTML e CSS. Seu nome correto é EcmaScript, derivado do nome da organização internacional Ecma International, que define os padrões para a linguagem.
 
 Uma das principais razões para a popularidade do JavaScript é sua capacidade de tornar as páginas da web interativas e dinâmicas. Ele permite que os desenvolvedores adicionem funcionalidades como animações, validações de formulários, janelas modais, entre outras, tornando a experiência do usuário mais rica e envolvente.
 
@@ -44,12 +46,13 @@ console.log(Number); // Erro: Uncaught ReferenceError: Number is not defined
 // Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'number' e não 'Number'
 ```
 
-
 ## Importância do JavaScript para a Web
 
 Desde sua criação por Brendan Eich em 1995, o JavaScript evoluiu significativamente, tornando-se a linguagem de programação mais popular do mundo, especialmente devido à sua execução nos navegadores da web sem a necessidade de um setup adicional.
 
-A importância do JavaScript na web moderna é inegável. Amplamente utilizado, ele desempenha um papel fundamental ao manipular o HTML, alterar estilos, modificar a estrutura do documento e criar ou manipular eventos.
+A importância do JavaScript na web moderna é inegável. Amplamente
+
+ utilizado, ele desempenha um papel fundamental ao manipular o HTML, alterar estilos, modificar a estrutura do documento e criar ou manipular eventos.
 
 Além disso, com o surgimento do Node.js, o JavaScript expandiu suas fronteiras, sendo empregado também no desenvolvimento de aplicações no lado do servidor, o que amplia sua aplicabilidade para o desenvolvimento full-stack.
 
@@ -58,3 +61,11 @@ JavaScript possibilita tornar as páginas da web mais dinâmicas e interativas, 
 Hoje, o JavaScript é conhecido como a "linguagem da internet", devido à sua abrangência na web atualmente. É a linguagem essencial para interatividade em páginas web, permitindo a criação de experiências dinâmicas e responsivas para os usuários. Seu amplo suporte em diferentes navegadores e plataformas faz dela uma escolha preferida para desenvolvimento web.
 
 Embora bibliotecas e frameworks JavaScript, como React, Angular e Vue.js, simplifiquem o desenvolvimento web, é crucial entender os fundamentos da linguagem antes de utilizá-las. Compreender os conceitos básicos, como variáveis, loops, funções e manipulação de eventos, permite aos desenvolvedores criar código mais eficiente, manutenível e escalável. Portanto, aprender JavaScript antes de se aprofundar em bibliotecas e frameworks é fundamental para construir uma base sólida e compreender plenamente o ecossistema JavaScript.
+
+Neste ebook, exploraremos a fundo os principais conceitos e técnicas do JavaScript, desde os fundamentos até os tópicos mais avançados. Prepare-se para mergulhar nessa jornada emocionante e dominar a linguagem da web moderna!
+
+Continue acompanhando os próximos capítulos para expandir seus conhecimentos e se tornar um mestre em JavaScript.
+
+Até breve!
+
+Sabrina Boing Moreira, a autora.
