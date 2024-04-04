@@ -95,7 +95,7 @@ asyncFunctionNew('Hello')
 
 Neste exemplo, `asyncFunctionNew` retorna uma Promise que é resolvida com o texto 'Hello'. Usamos `.then()` para lidar com o resultado da Promise e encadear operações assíncronas de forma clara e concisa. Isso evita o "callback hell" e torna o código mais legível.
 
-### 12.2.1.1 Await
+### 12.2.2.1 Await
 
 O `await` é uma palavra-chave usada dentro de funções `async` em JavaScript para aguardar a conclusão de uma operação assíncrona. Quando utilizada com uma Promise, ela pausa a execução do código até que a Promise seja resolvida, permitindo que você trabalhe com o resultado como se fosse síncrono.
 
@@ -109,7 +109,7 @@ console.log(jolteon.name);
 O `await` é útil para garantir que certas operações sejam executadas de forma sequencial, evitando o paralelismo e tornando o código mais fácil de entender.
 
 
-### 12.2.1.2 Promise.all
+### 12.2.2.2 Promise.all
 
 `Promise.all` é um método usado para executar várias Promises em par
 
@@ -128,7 +128,7 @@ Promise.all([
 
 O `Promise.all` é útil quando você precisa executar várias operações assíncronas simultaneamente e só deseja continuar quando todas forem concluídas com sucesso.
 
-### 12.2.1.3 Promise.allSettled
+### 12.2.2.3 Promise.allSettled
 
 `Promise.allSettled` é semelhante ao `Promise.all`, mas em vez de interromper se uma Promise for rejeitada, ele aguarda que todas as Promises sejam concluídas.
 
@@ -140,7 +140,7 @@ const successfulPromises = results.filter(p => p.status === 'fulfilled');
 
 `Promise.allSettled` é útil quando você precisa executar várias operações assíncronas e deseja lidar com o resultado de todas, independentemente de serem bem-sucedidas ou falharem.
 
-### 12.2.1.4 Promise.race
+### 12.2.2.4 Promise.race
 
 `Promise.race` é um método usado para executar várias Promises em paralelo e aguardar a primeira delas ser resolvida ou rejeitada.
 
