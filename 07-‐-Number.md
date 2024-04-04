@@ -1,6 +1,6 @@
 # 6.1 Métodos auxiliares para números
 
-Neste capítulo, exploraremos uma série de métodos auxiliares fundamentais para manipular variáveis do tipo número em JavaScript. Ao compreender e dominar esses recursos, você poderá realizar uma variedade de tarefas numéricas com facilidade e precisão em seus projetos JavaScript. Vamos começar a explorar esses métodos essenciais para trabalhar com números no JavaScript!
+Agora chegou o momento de explorarmos uma variedade de métodos auxiliares fundamentais para manipular variáveis do tipo número em JavaScript. Esses métodos são essenciais para realizar uma ampla gama de tarefas numéricas com facilidade e precisão em seus projetos JavaScript. Vamos conhecer os principais métodos que o JavaScript oferece para trabalhar com variáveis do tipo número.
 
 ## 1. **parseInt() e parseFloat()**
 
