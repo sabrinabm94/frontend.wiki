@@ -1,8 +1,8 @@
-# Explorando mais sobre os métodos de iteração em JavaScript
+# 9 - Explorando mais sobre os métodos de iteração em JavaScript
 Ao programar em JavaScript, é essencial entender as diferentes formas de iterar sobre arrays e outros iteráveis. Neste capítulo, vamos conhecer mais sobre os métodos tradicionais de loop, como `for` e `while`, bem como métodos de iteração modernos, como `forEach` e `for...of`. 
 Além disso, reforçaremos as discussões sobre o uso de instruções de controle, como `break`, `continue` e `return`, para controlar o fluxo de execução dentro de loops.
 
-## For
+## 9.1 For
 O `for` é o método tradicional de loop, oferecendo acesso a cada elemento, ao contador do loop e controle sobre cada operação.
 
 ```javascript
@@ -13,7 +13,7 @@ for (let i = 0; i < fruits.length; i++) {
 // Saída: Fruit 0: Apple, Fruit 1: Banana, Fruit 2: Cherry
 ```
 
-## While
+## 9.2 While
 O loop `while` é útil quando a duração do loop depende de uma condição dinâmica. Ele continua funcionando enquanto a condição for verdadeira.
 
 ```javascript
@@ -36,7 +36,7 @@ while (i < 4) {
 // Saída: Loop infinito rodando...
 ```
 
-## ForEach
+## 9.3 ForEach
 O método `forEach` é uma maneira popular e legível de iterar sobre arrays, executando uma função para cada elemento.
 
 ```javascript
@@ -49,10 +49,9 @@ fruits.forEach(function(fruit) {
 // Saída: apple banana cherry
 ```
 
-## Break, Continue e Return
+## 9.4 Break, Continue e Return
 O método `forEach` não suporta instruções de controle tradicionais como `break` ou `return`. No entanto, em loops tradicionais, `break` e `continue` são úteis para modificar o fluxo de execução.
 
-### Break e Continue
 ```javascript
 const numbers = [1, 2, 3, 4, 5];
 
@@ -76,7 +75,7 @@ for(let i = 10; i > 0; i--) {
 }
 ```
 
-### Return
+### 9.5 Return
 O `Return` interrompe apenas a iteração atual em `forEach`, não afetando o restante do loop como um todo.
 
 ```javascript
@@ -92,7 +91,7 @@ numbers.forEach(number => {
 // Saída: 1 2 4 5
 ```
 
-## For...of
+## 9.6 For...of
 O loop `for...of`, introduzido no ES6, oferece uma maneira moderna e versátil de iterar sobre objetos iteráveis.
 
 ```javascript
@@ -108,7 +107,7 @@ for (const number of numbers) {
 // Saída: 1 2 3
 ```
 
-# For in
+# 9.7 For in
 O `for in` é utilizado para iterar sobre as propriedades enumeráveis de um objeto. Embora seja comumente utilizado para iterar sobre as propriedades de objetos, seu uso em arrays é desencorajado devido à inclusão de propriedades herdadas. 
 Em arrays, ele itera sobre todas as propriedades enumeráveis, o que pode incluir mais do que apenas os elementos do array.
 
