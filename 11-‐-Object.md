@@ -1,6 +1,6 @@
 # Métodos auxiliares para Object
 
-Quando estamos programando em JavaScript e lidando com variáveis do tipo object, é fundamental compreender as diversas funções disponíveis para manipular esses objetos de forma eficiente. Neste capítulo vamos explorar algumas das principais funções para usar com variáveis do tipo object, explicando-as de maneira objetiva.
+Neste capítulo, abordamos os principais métodos auxiliares para manipular objetos em JavaScript. Eles nos permitem realizar uma variedade de operações essenciais, como obter chaves e valores de um objeto, mesclar objetos, verificar a existência de propriedades e mais. Essas funções são ferramentas fundamentais para trabalhar de forma eficiente e precisa com objetos em JavaScript.
 
 ## 1. **Object.keys()**
 Esta função retorna um array contendo os nomes das propriedades de um objeto. 
@@ -80,3 +80,5 @@ const hasName = peter.hasOwnProperty('name');
 ```
 
 Com `Object.hasOwnProperty()`, podemos garantir que uma propriedade pertence diretamente ao objeto em questão, não sendo herdada de um protótipo.
+
+No próximo capítulo, estudaremos os conceitos de null e undefined, discutindo como eles são usados e como lidar com eles de forma eficiente em nossos projetos.
