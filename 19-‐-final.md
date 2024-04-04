@@ -12,9 +12,7 @@ Por fim, gostaríamos de parabenizá-lo por ter concluído este ebook e por dar 
 
 ### Próximos Passos: Continuando sua Jornada
 
-Se você se sentiu inspirado e deseja aprofundar ainda mais seus conhecimentos em JavaScript, ficará feliz em saber que estamos trabalhando em um segundo livro dedicado ao JavaScript avançado. Neste próximo ebook, exploraremos tópicos mais complexos e desafiadores, incluindo programação funcional, padrões de design, manipulação avançada de DOM, frameworks populares e muito mais.
-
-Fique atento às atualizações e lançamentos futuros! Enquanto isso, continue praticando, explorando recursos online, participando de comunidades de desenvolvedores e desenvolvendo seus próprios projetos. Lembre-se sempre de que a chave para o sucesso é a perseverança e a determinação.
+Se você se sentiu inspirado e deseja aprofundar ainda mais seus conhecimentos em JavaScript, ficará feliz em saber que estamos trabalhando em um segundo livro dedicado ao JavaScript avançado. Neste próximo ebook, exploraremos tópicos mais complexos e desafiadores, incluindo programação funcional, manipulação avançada de DOM, APIs e muito mais.
 
 Desejamos a você todo o sucesso em sua jornada contínua como desenvolvedor JavaScript e esperamos encontrá-lo novamente no próximo ebook!
 
