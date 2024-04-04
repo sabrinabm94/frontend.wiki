@@ -17,9 +17,9 @@ const PI = 3.14; // Declaração de uma constante 'PI' com o valor 3.14 usando '
 Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis, mas têm escopos e comportamentos ligeiramente diferentes.
 
 *`var`:*
-- **Escopo de Função**: Variáveis declaradas com `var` têm escopo de função ou escopo global, o que significa que podem ser acessadas em qualquer lugar dentro da função em que foram declaradas ou no escopo global, caso tenham sido declaradas dessa forma.
-- **Hoisting**: Variáveis declaradas com `var` são "hoisted" (içadas) para o topo do seu escopo, o que significa que podem ser acessadas antes mesmo de serem declaradas. OBS: veremos mais sobre o `hoisted` nos próximos capítulos.
-- **Reatribuição e Re-declaração**: Variáveis `var` podem ser reatribuídas e redeclaradas dentro do mesmo escopo podendo ter alterações dinâmicas de valores e tipos.
+- *Escopo de Função*: Variáveis declaradas com `var` têm escopo de função ou escopo global, o que significa que podem ser acessadas em qualquer lugar dentro da função em que foram declaradas ou no escopo global, caso tenham sido declaradas dessa forma.
+- *Hoisting*: Variáveis declaradas com `var` são "hoisted" (içadas) para o topo do seu escopo, o que significa que podem ser acessadas antes mesmo de serem declaradas. OBS: veremos mais sobre o `hoisted` nos próximos capítulos.
+- *Reatribuição e Re-declaração*: Variáveis `var` podem ser reatribuídas e redeclaradas dentro do mesmo escopo podendo ter alterações dinâmicas de valores e tipos.
 
 ```javascript
 var y = 1;
@@ -38,9 +38,9 @@ varSample();
 ```
 
 *`let`:*
-- **Escopo de Bloco**: Variáveis declaradas com `let` têm escopo de bloco, o que significa que só podem ser acessadas dentro do bloco em que foram declaradas.
-- **Hoisting Limitado**: Variáveis `let` são hoisted apenas para o início do seu bloco, o que significa que não podem ser acessadas antes da declaração.
-- **Reatribuição, mas não Re-declaração**: Variáveis `let` podem ser reatribuídas, mas não podem ser redeclaradas no mesmo escopo.
+- *Escopo de Bloco*: Variáveis declaradas com `let` têm escopo de bloco, o que significa que só podem ser acessadas dentro do bloco em que foram declaradas.
+- *Hoisting Limitado*: Variáveis `let` são hoisted apenas para o início do seu bloco, o que significa que não podem ser acessadas antes da declaração.
+- *Reatribuição, mas não Re-declaração*: Variáveis `let` podem ser reatribuídas, mas não podem ser redeclaradas no mesmo escopo.
 
 ```javascript
 function letSample() {
@@ -55,10 +55,10 @@ letSample();
 ```
 
 *`const`:*
-- **Constantes**: Variáveis declaradas com `const` são constantes, ou seja, uma vez atribuído um valor, este valor não pode ser alterado.
-- **Escopo de Bloco**: Assim como `let`, `const` tem escopo de bloco.
-- **Hoisting Limitado**: `const` também é hoisted para o início do seu bloco, mas não pode ser acessado antes da declaração.
-- **Não Reatribuível e Não Re-declarável**: Variáveis `const` não podem ser reatribuídas nem redeclaradas no mesmo escopo.
+- *Constantes*: Variáveis declaradas com `const` são constantes, ou seja, uma vez atribuído um valor, este valor não pode ser alterado.
+- *Escopo de Bloco*: Assim como `let`, `const` tem escopo de bloco.
+- *Hoisting Limitado*: `const` também é hoisted para o início do seu bloco, mas não pode ser acessado antes da declaração.
+- *Não Reatribuível e Não Re-declarável*: Variáveis `const` não podem ser reatribuídas nem redeclaradas no mesmo escopo.
 
 ```javascript
 function constSample() {
