@@ -1,8 +1,8 @@
-## Síncrono e Assíncrono em JavaScript
+## 12 - Síncrono e Assíncrono em JavaScript
 
 Quando falamos sobre programação em JavaScript, é crucial entender a diferença entre código síncrono e assíncrono. Vamos abordar esses conceitos e explorar exemplos para uma compreensão mais clara neste capítulo.
 
-### Síncrono (Sync)
+### 12.1 Síncrono (Sync)
 
 O termo "síncrono" refere-se a uma função que pausa a execução para realizar uma tarefa, continuando apenas após a conclusão dessa tarefa. Em outras palavras, o código síncrono é executado em uma sequência linear, uma linha de cada vez.
 
@@ -17,7 +17,7 @@ console.log(result); // Retorna: Hello world!
 
 No exemplo acima, a função `syncFunction` é síncrona. Ela executa imediatamente e retorna o texto passado como argumento. Aqui, o texto 'Olá mundo!' é passado como argumento, e o resultado é impresso no console.
 
-### Assíncrono (Async)
+### 12.2 Assíncrono (Async)
 
 As funções assíncronas são aquelas que não bloqueiam a execução do código enquanto esperam por uma tarefa ser concluída. Em vez disso, elas continuam a executar outras operações enquanto aguardam o resultado da tarefa assíncrona.
 
@@ -36,7 +36,7 @@ asyncFunction('Hello world!').then(result => {
 
 Neste exemplo, a função `asyncFunction` é assíncrona. Ela aguarda um segundo (simulado com `setTimeout`) antes de retornar o texto 'Olá mundo!'. A palavra-chave `async` antes da definição da função indica que ela é assíncrona. A chamada da função é feita usando `.then()` para lidar com o resultado após a espera.
 
-### Callbacks
+### 12.2.1 Callbacks
 
 Callbacks são funções que são passadas como argumentos para outras funções e executadas após a conclusão de uma determinada operação. Elas são comumente usadas em JavaScript para lidar com operações assíncronas.
 
@@ -69,7 +69,7 @@ asyncFunctionHell(firstText => {
 
 Neste exemplo, a função `asyncFunctionHell` utiliza três callbacks aninhados para lidar com a execução assíncrona. Quando a primeira parte do texto é retornada após 1 segundo, a segunda parte é retornada após mais 1 segundo e a terceira em mais um segundo, totalizando 3 segundos de execução do encadeamento, criando uma estrutura de callback hell.
 
-### Promise
+### 12.2.2 Promise
 
 As Promises são objetos que representam o resultado de uma operação assíncrona. Elas podem estar em um dos três estados: pendente, realizada (resolved) ou rejeitada (rejected). As Promises são úteis para lidar com código assíncrono de forma mais organizada.
 
@@ -95,7 +95,7 @@ asyncFunctionNew('Hello')
 
 Neste exemplo, `asyncFunctionNew` retorna uma Promise que é resolvida com o texto 'Hello'. Usamos `.then()` para lidar com o resultado da Promise e encadear operações assíncronas de forma clara e concisa. Isso evita o "callback hell" e torna o código mais legível.
 
-### Await
+### 12.2.3 Await
 
 O `await` é uma palavra-chave usada dentro de funções `async` em JavaScript para aguardar a conclusão de uma operação assíncrona. Quando utilizada com uma Promise, ela pausa a execução do código até que a Promise seja resolvida, permitindo que você trabalhe com o resultado como se fosse síncrono.
 
@@ -108,7 +108,63 @@ console.log(jolteon.name);
 
 O `await` é útil para garantir que certas operações sejam executadas de forma sequencial, evitando o paralelismo e tornando o código mais fácil de entender.
 
-### Fetch
+
+
+### 12.2.4 Promise.all
+
+`Promise.all` é um método usado para executar várias Promises em par
+
+alelo e aguardar que todas elas sejam resolvidas.
+
+```javascript
+Promise.all([
+  new Promise(resolve => setTimeout(resolve, 1500)),
+  new Promise(resolve => setTimeout(resolve, 900)),
+  new Promise(resolve => setTimeout(resolve, 2200))
+])
+.then(results => results.length.b.c)
+.then(c => console.info(c))
+.catch(err => console.error(err))
+```
+
+O `Promise.all` é útil quando você precisa executar várias operações assíncronas simultaneamente e só deseja continuar quando todas forem concluídas com sucesso.
+
+### 12.2.5 Promise.allSettled
+
+`Promise.allSettled` é semelhante ao `Promise.all`, mas em vez de interromper se uma Promise for rejeitada, ele aguarda que todas as Promises sejam concluídas.
+
+```javascript
+const promises = [ fetch('index.html'), fetch('https://does-not-exist/') ];
+const results = await Promise.allSettled(promises);
+const successfulPromises = results.filter(p => p.status === 'fulfilled');
+```
+
+`Promise.allSettled` é útil quando você precisa executar várias operações assíncronas e deseja lidar com o resultado de todas, independentemente de serem bem-sucedidas ou falharem.
+
+### 12.2.6 Promise.race
+
+`Promise.race` é um método usado para executar várias Promises em paralelo e aguardar a primeira delas ser resolvida ou rejeitada.
+
+```javascript
+const p1 = Promise.race([
+  new Promise(resolve => setTimeout(resolve, 4000)),
+  new Promise((resolve, reject) => setTimeout(reject, 8000))
+])
+
+const p2 = Promise.race([
+  p1,
+  new Promise(resolve => setTimeout(resolve, 6000)),
+  new Promise(resolve => setTimeout(resolve, 10000)),
+  new Promise((resolve, reject) => setTimeout(reject, 2000))
+])
+
+p2.then(result => console.log(result))
+p2.catch(err => console.error(err))
+```
+
+`Promise.race` é útil quando você deseja lidar com a resposta da primeira operação assíncrona a ser concluída, seja ela um sucesso ou uma falha.
+
+## 12.2 Fetch
 
 O `fetch` é uma função incorporada do JavaScript usada para fazer requisições HTTP para servidores web. Ela retorna uma Promise que resolve a resposta da requisição HTTP.
 
@@ -137,61 +193,7 @@ try {
 
 Neste código, o bloco `try` envolve todo o código que faz a requisição usando o `fetch`. Dentro do primeiro `.then()`, verificamos se a resposta não é bem-sucedida usando `response.ok`. Se não for, lançamos um erro com `throw new Error('Mensagem de erro')`. O `.catch()` no final captura qualquer erro que ocorra durante o processo de requisição ou manipulação dos dados.
 
-### Promise.all
-
-`Promise.all` é um método usado para executar várias Promises em par
-
-alelo e aguardar que todas elas sejam resolvidas.
-
-```javascript
-Promise.all([
-  new Promise(resolve => setTimeout(resolve, 1500)),
-  new Promise(resolve => setTimeout(resolve, 900)),
-  new Promise(resolve => setTimeout(resolve, 2200))
-])
-.then(results => results.length.b.c)
-.then(c => console.info(c))
-.catch(err => console.error(err))
-```
-
-O `Promise.all` é útil quando você precisa executar várias operações assíncronas simultaneamente e só deseja continuar quando todas forem concluídas com sucesso.
-
-### Promise.allSettled
-
-`Promise.allSettled` é semelhante ao `Promise.all`, mas em vez de interromper se uma Promise for rejeitada, ele aguarda que todas as Promises sejam concluídas.
-
-```javascript
-const promises = [ fetch('index.html'), fetch('https://does-not-exist/') ];
-const results = await Promise.allSettled(promises);
-const successfulPromises = results.filter(p => p.status === 'fulfilled');
-```
-
-`Promise.allSettled` é útil quando você precisa executar várias operações assíncronas e deseja lidar com o resultado de todas, independentemente de serem bem-sucedidas ou falharem.
-
-### Promise.race
-
-`Promise.race` é um método usado para executar várias Promises em paralelo e aguardar a primeira delas ser resolvida ou rejeitada.
-
-```javascript
-const p1 = Promise.race([
-  new Promise(resolve => setTimeout(resolve, 4000)),
-  new Promise((resolve, reject) => setTimeout(reject, 8000))
-])
-
-const p2 = Promise.race([
-  p1,
-  new Promise(resolve => setTimeout(resolve, 6000)),
-  new Promise(resolve => setTimeout(resolve, 10000)),
-  new Promise((resolve, reject) => setTimeout(reject, 2000))
-])
-
-p2.then(result => console.log(result))
-p2.catch(err => console.error(err))
-```
-
-`Promise.race` é útil quando você deseja lidar com a resposta da primeira operação assíncrona a ser concluída, seja ela um sucesso ou uma falha.
-
-### Observable
+### 12.3 Observable
 
 Observable é uma técnica utilizada para compartilhar dados, podendo ser vista como uma evolução das promises. Os observables têm três callbacks principais: `complete`, `next` e `error`. Isso significa que podemos realizar ações quando o fluxo de dados é concluído, quando um novo valor é emitido ou quando ocorre um erro.
 
