@@ -1,11 +1,11 @@
-# DOM - Document Object Model
+# 11 - DOM - Document Object Model
 Neste capítulo, vamos explorar o Document Object Model (DOM) em JavaScript, um dos conceitos fundamentais para a criação de páginas web dinâmicas e interativas. Ao final deste capítulo, você terá uma compreensão básica do DOM e será capaz de manipular elementos HTML em suas páginas web utilizando JavaScript, mesmo que seja um iniciante em programação.
 
-## O que é o DOM?
+## 11.1 O que é o DOM?
 
 O DOM, ou Modelo de Objeto de Documento, é uma estrutura em árvore que representa todos os elementos HTML de uma página web. Cada elemento HTML na página é visto como um nó no DOM, proporcionando uma maneira de acessar e manipular dinamicamente o conteúdo, a estrutura e o estilo da página usando JavaScript. Em outras palavras, o DOM fornece uma interface de programação para o HTML, permitindo que desenvolvedores web criem interatividade e dinamismo em suas páginas através da manipulação dos elementos HTML utilizando JavaScript.
 
-## Hierarquia do DOM
+## 11.2 Hierarquia do DOM
 
 No DOM, os elementos HTML são organizados em uma estrutura hierárquica, onde cada elemento é um nó na árvore do DOM. O nó raiz é o próprio documento HTML, e os nós filhos são os elementos HTML contidos dentro do documento.
 
@@ -26,7 +26,7 @@ No DOM, os elementos HTML são organizados em uma estrutura hierárquica, onde c
 
 No exemplo acima, o nó raiz é o elemento `<html>`, e seus nós filhos são `<head>` e `<body>`. O nó `<body>` possui dois nós filhos, `<div id="container">` e `<h1>`.
 
-## 5.3. Seleção de elementos
+## 11.3. Seleção de elementos
 
 Para selecionar elementos do DOM em JavaScript, podemos usar métodos como `getElementById`, `getElementsByClassName`, `getElementsByTagName`, `querySelector` e `querySelectorAll`.
 
@@ -45,7 +45,7 @@ let firstParagraph = document.querySelector("p");
 let allParagraphs = document.querySelectorAll("p");
 ```
 
-## 5.4. Manipulação de elementos
+## 11.4. Manipulação de elementos
 
 Podemos adicionar, remover e modificar elementos no DOM usando JavaScript.
 
@@ -64,7 +64,7 @@ container.removeChild(newParagraph);
 firstParagraph.textContent = "Parágrafo modificado";
 ```
 
-## 5.5. Eventos
+## 11.5. Eventos
 
 Os eventos permitem que você crie interatividade em suas páginas web, respondendo a ações do usuário, como cliques, mouseovers e teclas pressionadas.
 
@@ -80,7 +80,7 @@ image.addEventListener("mouseover", function() {
 });
 ```
 
-## 5.6. Estilos CSS
+## 11.6. Estilos CSS
 
 Podemos alterar os estilos CSS dos elementos do DOM usando JavaScript para criar efeitos visuais dinâmicos em nossas páginas web.
 
@@ -95,7 +95,7 @@ newParagraph.style.width = "200px";
 firstParagraph.style.display = "none";
 ```
 
-## 5.7. Exemplo prático
+## Exemplo prático
 
 Vamos criar um exemplo prático de manipulação do DOM para adicionar um novo item a uma lista quando um botão for clicado.
 
@@ -127,3 +127,4 @@ Vamos criar um exemplo prático de manipulação do DOM para adicionar um novo i
 ```
 
 O DOM é uma parte fundamental do desenvolvimento web com JavaScript, e dominá-lo permitirá que você crie páginas web dinâmicas e interativas. Continuar explorando e praticando os conceitos apresentados neste capítulo será fundamental para o seu crescimento como desenvolvedor web.
+No próximo capítulo, exploraremos um conceito fundamental no desenvolvimento web: a diferença entre operações assíncronas e síncronas em JavaScript. Vamos entender como lidar com tarefas que podem ocorrer simultaneamente ou que precisam ser executadas em sequência, o que é essencial para criar aplicativos web performáticas e eficientes. 
