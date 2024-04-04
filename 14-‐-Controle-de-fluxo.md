@@ -90,4 +90,4 @@ for (let i = 0; i < 5; i++) {
 }
 ```
 
-Neste capítulo, exploramos as estruturas de decisão e loops em JavaScript. Essas ferramentas são essenciais para controlar o fluxo de execução do nosso código e nos permitem criar programas cada vez mais dinâmicos.
+Neste capítulo, exploramos as estruturas de decisão e loops em JavaScript. Essas ferramentas são essenciais para controlar o fluxo de execução do nosso código e nos permitem criar programas cada vez mais dinâmicos. No próximo capítulo vamos conhecer os diversos tipos de loops disponíveis, desde o clássico loop "while" até o moderno "forEach", cada um oferece abordagens únicas para percorrer coleções de dados e executar ações repetidas que serão muito utilizados nos seus códigos em Javascript.
