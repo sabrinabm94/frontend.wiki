@@ -2,7 +2,7 @@
 
 Neste capítulo, vamos explorar o controle de fluxo em JavaScript, que nos permite controlar a execução do nosso código com base em condições específicas. Vamos aprender sobre estruturas de decisão e loops, fundamentais para o desenvolvimento de programas mais complexos.
 
-### 4.1 Estruturas de Decisão
+## 4.1 Estruturas de Decisão
 
 As estruturas de decisão permitem que o programa tome diferentes caminhos com base em condições avaliadas como verdadeiras ou falsas. As estruturas de decisão mais comuns em JavaScript são `if`, `else if` e `else`.
 
@@ -30,7 +30,7 @@ if (time < 12) {
 }
 ```
 
-### 4.2 Loops
+## 4.2 Loops
 
 Os loops permitem que você repita um bloco de código várias vezes até que uma condição seja atendida. Os loops mais comuns em JavaScript são `for`, `while` e `do...while`.
 
@@ -64,7 +64,7 @@ do {
 } while (number < 5);
 ```
 
-### 4.3 Interrupção e Continuação de Loops
+### 4.2.1 Interrupção e Continuação de Loops
 
 Às vezes, pode ser necessário interromper um loop ou pular para a próxima iteração com base em uma condição específica. Para isso, usamos as palavras-chave `break` e `continue`.
 
