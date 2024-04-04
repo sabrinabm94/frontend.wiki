@@ -1,9 +1,9 @@
-# Métodos auxiliares para null e undefined
+# 12 - Métodos auxiliares para null e undefined
 
 No JavaScript, os valores null e undefined são utilizados para representar diferentes tipos de ausência de valor. Ao lidar com variáveis que podem ter esses valores, é útil conhecer alguns métodos auxiliares que podem facilitar a manipulação e verificação desses valores. Neste capítulo, exploraremos alguns dos principais métodos disponíveis para lidar com variáveis do tipo null e undefined, explicando-os de maneira clara e fornecendo exemplos detalhados para facilitar o entendimento.
 
 
-## 1. **Comparação estrita (===)**
+## 12.1. **Comparação estrita (===)**
 Você pode verificar se uma variável é `null` ou `undefined` usando uma comparação estrita (===). Isso retorna verdadeiro se a variável for `null` ou `undefined` e falso se não for. 
 
 ```javascript
@@ -13,7 +13,7 @@ console.log(x === null); // Saída: true
 console.log(y === undefined); // Saída: true
 ```
 
-## 2. **Operador de coalescência nula (??)**
+## 12.2. **Operador de coalescência nula (??)**
 O operador de coalescência nula (`??`) pode ser usado para atribuir um valor padrão a uma variável se ela for `null` ou `undefined`. 
 
 ```javascript
@@ -25,7 +25,7 @@ console.log(z); // Saída: "Valor padrão para x"
 console.log(w); // Saída: "Valor padrão para y"
 ```
 
-## 3. **Operador ternário**
+## 12.3. **Operador ternário**
 Você também pode usar o operador ternário para verificar se uma variável é `null` ou `undefined` e atribuir um valor padrão. 
 
 ```javascript
@@ -37,7 +37,7 @@ console.log(z); // Saída: "Valor padrão para x"
 console.log(w); // Saída: "Valor padrão para y"
 ```
 
-## 4. **Função de verificação personalizada**
+## 12.4. **Função de verificação personalizada**
 Assim como para os tipos `null` e `undefined`, você pode criar sua própria função de verificação para determinar se uma variável é `null` ou `undefined`.
 
 ```javascript
@@ -87,11 +87,11 @@ let age; // age é undefined
 
 ## Principais diferenças entre null e undefined
 
-1. **Inicialização:** `null` é explicitamente atribuído a uma variável para indicar ausência de valor, enquanto `undefined` é o valor padrão atribuído a variáveis que foram declaradas, mas não inicializadas.
+**Inicialização:** `null` é explicitamente atribuído a uma variável para indicar ausência de valor, enquanto `undefined` é o valor padrão atribuído a variáveis que foram declaradas, mas não inicializadas.
   
-2. **Uso em funções:** `null` é frequentemente usado para indicar que uma função não retornou um valor válido, enquanto `undefined` é o valor retornado por padrão quando uma função não tem uma declaração de retorno explícita.
+**Uso em funções:** `null` é frequentemente usado para indicar que uma função não retornou um valor válido, enquanto `undefined` é o valor retornado por padrão quando uma função não tem uma declaração de retorno explícita.
 
-3. **Verificação de tipo:** `typeof null` retorna "object", enquanto `typeof undefined` retorna "undefined". Isso pode ser útil ao verificar tipos de variáveis em JavaScript.
+**Verificação de tipo:** `typeof null` retorna "object", enquanto `typeof undefined` retorna "undefined". Isso pode ser útil ao verificar tipos de variáveis em JavaScript.
 
 ## Exemplos de código
 
