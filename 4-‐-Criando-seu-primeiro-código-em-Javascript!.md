@@ -1,3 +1,7 @@
+# Criando seu primeiro código em Javascript!
+
+Neste capítulo, vamos explorar o processo de como rodar um script de JavaScript em um navegador web. Vou guiá-lo através de três passos simples, desde a criação do arquivo JavaScript até a execução do script no navegador. Ao seguir essas etapas, você será capaz de criar e testar seus próprios scripts JavaScript e entender como eles interagem com o ambiente do navegador. Vamos começar!
+
 # Como Rodar um Script de JavaScript?
 
 Para rodar um script JavaScript, primeiro, você precisa criar um arquivo contendo o código JavaScript desejado. Em seguida, é necessário ter um arquivo HTML para incluir o script JavaScript e visualizar o resultado no navegador. Depois de criar esses arquivos, você pode abrir o arquivo HTML em seu navegador favorito para executar o script JavaScript e interagir com ele.
@@ -55,8 +59,7 @@ Isso resulta em uma experiência mais rápida para o usuário, pois o conteúdo 
 
 Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu navegador favorito. Para isso, vá até a pasta onde você salvou o arquivo, clique com o botão direito no arquivo `index.html` e selecione a opção "Abrir com" e, em seguida, escolha o navegador que deseja usar. 
 
-<img width="761" alt="Abrindo arquivo index.html no navegador" src="https://github.com/sabrinabm94/javascript/assets/17547039/30757a8d-6df8-49e1-a96a-462c05795fca">
-
+![Abrindo arquivo index.html no navegador](https://github.com/sabrinabm94/javascript/assets/17547039/30757a8d-6df8-49e1-a96a-462c05795fca)
 
 O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele.
 
@@ -68,3 +71,7 @@ Uma vez que o navegador executa o script JavaScript, você verá o resultado da 
 Essa é apenas uma das muitas maneiras pelas quais o JavaScript pode interagir com o navegador. Ele pode ser usado para manipular elementos HTML, responder a eventos do usuário, fazer requisições para servidores web, entre outras coisas.
 
 Experimente criar seus próprios scripts e entender um pouco mais da interação do JavaScript com o navegador!
+
+## Próximo Capítulo: Formas de Mostrar Mensagens no JavaScript
+
+No próximo capítulo, exploraremos diversas maneiras de mostrar mensagens ao usuário usando JavaScript. Desde simples alertas até caixas de diálogo mais complexas, aprenderemos como fornecer feedback e interação em nossos aplicativos web. Não perca!
