@@ -1,8 +1,8 @@
-* Variáveis
+# Variáveis
 
 No JavaScript, variáveis são elementos fundamentais para armazenar e manipular dados durante a execução de um programa. Elas são usadas para armazenar valores que podem ser posteriormente acessados e modificados ao longo do tempo.
 
-** Declaração de Variáveis
+**Declaração de Variáveis**
 
 Em JavaScript, variáveis são declaradas utilizando as palavras-chave `var`, `let` ou `const`, seguidas pelo nome da variável.
 
@@ -12,7 +12,7 @@ let name = "João"; // Declaração de uma variável 'name' com o valor "João" 
 const PI = 3.14; // Declaração de uma constante 'PI' com o valor 3.14 usando 'const'
 ```
 
-*** Diferenças entre as formas de declarar variáveis
+***Diferenças entre as formas de declarar variáveis***
 
 Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis, mas têm escopos e comportamentos ligeiramente diferentes.
 
@@ -76,12 +76,12 @@ Recomenda-se o uso de `const` sempre que possível, pois isso torna o código ma
 
 ---
 
-** Tipos de Variáveis
+**Tipos de Variáveis**
 
 JavaScript é uma linguagem de tipagem dinâmica, o que significa que o tipo de uma variável é determinado automaticamente com base no valor atribuído a ela. Abaixo estão os principais tipos de variáveis em JavaScript:
 
-*** 1. Number (Número)
-Armazena valores numéricos, inteiros ou de ponto flutuante, também é possível fazer operações numéricas com os seus valores e verificar o seu tipo, como no exemplo abaixo.
+***1. Number (Número)***
+Armazena valores numéricos, inteiros ou de ponto flutuante, e é possível fazer operações numéricas com esses valores e verificar seu tipo.
 
 ```javascript
 // Declarando as variáveis com diferentes tipos numéricos
@@ -110,8 +110,8 @@ console.log("Value1 é um número:", typeof value1 === "number"); // Saída: tru
 console.log("Value2 é um número:", typeof value2 === "number"); // Saída: false
 ```
 
-*** 2. String (Texto)
-Armazena sequências de caracteres, delimitadas por aspas simples ou duplas. Com as variáveis do tipo `string`, podemos selecionar seus caracteres ou unir strings para formar frases e textos mais complexos e dinâmicos.
+***2. String (Texto)***
+Armazena sequências de caracteres, delimitadas por aspas simples ou duplas. Com as variáveis do tipo `string`, é possível selecionar seus caracteres ou unir strings para formar frases e textos mais complexos e dinâmicos.
 
 ```javascript
 // Declarando variáveis
@@ -136,7 +136,7 @@ console.log('Primeiro caractere:', firstCharacter); // Saída: O
 console.log('Último caractere:', lastCharacter); // Saída: !
 ```
 
-*** 3. Boolean (Booleano)
+***3. Boolean (Booleano)***
 Armazena valores verdadeiros ou falsos, muito utilizado para controle de condições e situações.
 
 ```javascript
@@ -156,8 +156,8 @@ if (hasCoffee && isRaining) {
 }
 ```
 
-*** 4. Array (Matriz)
-Armazena coleções ordenadas de valores, acessíveis por meio de índices. É possível adicionar, remover ou alterar seus valores selecionando pelo índice (posição) que o valor desejado se encontra na lista, o índice começa pela posição 0.
+***4. Array (Matriz)***
+Armazena coleções ordenadas de valores, acessíveis por meio de índices. É possível adicionar, remover ou alterar seus valores selecionando pelo índice (posição) que o valor desejado se encontra na lista. O índice começa pela posição 0.
 
 ```javascript
 // Declarando um array de números
@@ -197,9 +197,9 @@ console.log('Removed fruit:', removedFruit); // Saída: Maçã
 console.log('Removed boolean:', removedBoolean); // Saída: true
 ```
 
-Já quando temos múltiplas listas associadas, podemos ter uma `matriz`, que armazena valores em linhas e colunas, permitindo o armazenamento e manipulação de conjuntos de dados multidimensionais.
+Quando temos múltiplas listas associadas, podemos ter uma matriz, que armazena valores em linhas e colunas, permitindo o armazenamento e manipulação de conjuntos de dados multidimensionais.
 
-```js
+```javascript
 // Definindo uma matriz 3x3
 let matrix = [
     [1, 2, 3],    // Primeira linha da matriz
@@ -217,10 +217,10 @@ matrix[1][1] = 10;  // Alterando o valor do elemento no índice [1][1] para 10
 console.log(matrix[1][1]);  // Saída: 10 (novo valor do elemento no índice [1][1])
 ```
 
-Neste exemplo, matrix é uma `matriz 3x3`, onde cada linha representa um array de 3 números inteiros. Os elementos da matriz podem ser acessados usando notação de colchetes, indicando primeiro o índice da linha e depois o índice da coluna. Além disso, podemos modificar os valores dos elementos da matriz atribuindo novos valores a eles.
+Neste exemplo, matrix é uma matriz 3x3, onde cada linha representa um array de 3 números inteiros. Os elementos da matriz podem ser acessados usando notação de colchetes, indicando primeiro o índice da linha e depois o índice da coluna. Além disso, podemos modificar os valores dos elementos da matriz atribuindo novos valores a eles.
 
-*** 5. Object (Objeto)
-Armazena coleções de pares chave-valor, representando propriedades e seus valores. É usada para fazer representações de objetos reais e suas propriedades e ações. Também é possível atrelar um objeto ao outro, como fizemos com o carro e o proprietário, no exemplo abaixo.
+***5. Object (Objeto)***
+Armazena coleções de pares chave-valor, representando propriedades e seus valores. É usada para fazer representações de objetos reais e suas propriedades e ações. Também é possível atrelar um objeto ao outro.
 
 ```javascript
 // Declarando um objeto representando um carro
@@ -275,12 +275,12 @@ car.start(); // Saída: Ligando carro...
 car.drive(60); // Saída: Dirigindo á 60 km/h
 ```
 
-*** 6. Undefined
-O uso de `undefined` em JavaScript geralmente ocorre quando uma variável foi declarada, mas ainda não foi atribuído um valor a ela. 
+***6. Undefined***
+O uso de undefined em JavaScript geralmente ocorre quando uma variável foi declarada, mas ainda não foi atribuído um valor a ela. 
 Isso pode acontecer quando uma variável é inicializada sem um valor ou quando uma função retorna sem especificar um valor de retorno. 
-O `undefined` indica que uma variável existe, mas não possui um valor definido.
+O undefined indica que uma variável existe, mas não possui um valor definido.
 
-````js
+```javascript
 // Declarando uma variável sem atribuir um valor a ela
 let undefinedVariable;
 
@@ -295,16 +295,16 @@ if (typeof undefinedVariable === 'undefined') {
 }
 ```
 
-É importante usar `undefined` em situações onde queremos verificar se uma variável foi inicializada ou se uma operação foi bem-sucedida. Por exemplo, ao acessar propriedades de objetos ou elementos de um array, se o índice não existir ou a propriedade não estiver definida, o valor retornado será undefined. 
+É importante usar undefined em situações onde queremos verificar se uma variável foi inicializada ou se uma operação foi bem-sucedida. Por exemplo, ao acessar propriedades de objetos ou elementos de um array, se o índice não existir ou a propriedade não estiver definida, o valor retornado será undefined. 
 Isso pode ser útil para realizar verificações de validade ou para inicializar variáveis com valores padrão.
 
-Além disso, em algumas situações, podemos querer definir explicitamente uma variável como `undefined` para indicar que ela está vazia ou que seu valor deve ser redefinido posteriormente no código.
+Além disso, em algumas situações, podemos querer definir explicitamente uma variável como undefined para indicar que ela está vazia ou que seu valor deve ser redefinido posteriormente no código.
 
 
-*** 7. Null
-Em JavaScript, `null` é um valor especial que representa a ausência intencional de um valor ou a falta de um valor. Ele é frequentemente usado para indicar que uma variável não possui um valor atribuído.
+***7. Null***
+Em JavaScript, null é um valor especial que representa a ausência intencional de um valor ou a falta de um valor. Ele é frequentemente usado para indicar que uma variável não possui um valor atribuído.
 
-```js
+```javascript
 // Definindo uma variável para armazenar um nome
 let name = "João";
 
@@ -328,8 +328,8 @@ function verifyNull(value) {
 }
 
 // Chamando a função com null e com um valor definido
-verifyNull(null); Saída: É null
-verifyNull("tenho um valor do tipo string"); Saída: Não é null, seu valor é tenho um valor do tipo string
+verifyNull(null); // Saída: É null
+verifyNull("tenho um valor do tipo string"); // Saída: Não é null, seu valor é "tenho um valor do tipo string"
 
 // Usando null em um objeto para indicar a ausência de uma propriedade
 let person = {
@@ -340,10 +340,12 @@ let person = {
 
 // Verificando se o endereço da pessoa é null e exibindo uma mensagem apropriada
 if (person.address === null) {
-    console.log("O endereço não está disponível."); Saída: O endereço não está disponível
+    console.log("O endereço não está disponível."); // Saída: O endereço não está disponível
 } else {
     console.log("Endereço:", person.address);
 }
 ```
 
-Estes são apenas alguns exemplos que ilustram a variedade de tipos de variáveis e como elas podem ser utilizadas em JavaScript para armazenar e manipular dados. Variáveis desempenham um papel fundamental na programação em JavaScript, permitindo aos desenvolvedores criar programas dinâmicos e interativos.
+Estes são apenas alguns exemplos que ilustram a variedade de tipos de variáveis e como elas podem ser utilizadas em JavaScript para armazenar e manipular dados. Variáveis desempenham um papel fundamental na programação em JavaScript, permitindo aos desenvolvedores criar programas dinâmicos e interativos. 
+
+Até agora, exploramos os fundamentos das variáveis em JavaScript, abrangendo tipos como string, boolean, array, object, undefined e null. No próximo capítulo, mergulharemos mais fundo nos números em JavaScript, explorando diferentes tipos numéricos, operações matemáticas e considerações sobre precisão e limites de armazenamento. Aguarde!
