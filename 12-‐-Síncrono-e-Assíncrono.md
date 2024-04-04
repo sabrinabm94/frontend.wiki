@@ -164,7 +164,7 @@ p2.catch(err => console.error(err))
 
 `Promise.race` é útil quando você deseja lidar com a resposta da primeira operação assíncrona a ser concluída, seja ela um sucesso ou uma falha.
 
-## 12.2 Fetch
+## 12.2.2 Fetch
 
 O `fetch` é uma função incorporada do JavaScript usada para fazer requisições HTTP para servidores web. Ela retorna uma Promise que resolve a resposta da requisição HTTP.
 
@@ -193,7 +193,7 @@ try {
 
 Neste código, o bloco `try` envolve todo o código que faz a requisição usando o `fetch`. Dentro do primeiro `.then()`, verificamos se a resposta não é bem-sucedida usando `response.ok`. Se não for, lançamos um erro com `throw new Error('Mensagem de erro')`. O `.catch()` no final captura qualquer erro que ocorra durante o processo de requisição ou manipulação dos dados.
 
-### 12.3 Observable
+### 12.2.3 Observable
 
 Observable é uma técnica utilizada para compartilhar dados, podendo ser vista como uma evolução das promises. Os observables têm três callbacks principais: `complete`, `next` e `error`. Isso significa que podemos realizar ações quando o fluxo de dados é concluído, quando um novo valor é emitido ou quando ocorre um erro.
 
