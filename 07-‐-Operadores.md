@@ -1,8 +1,8 @@
-# 6.7 - Operadores
+# 7 - Operadores
 
 Agora vamos explorar os operadores essenciais do JavaScript: aritméticos, de comparação e lógicos. Os aritméticos realizam operações como adição, subtração, multiplicação e divisão. Os de comparação comparam valores, retornando verdadeiro ou falso. E os lógicos combinam expressões condicionais para tomada de decisões. 
 
-## 6.7.1 Operadores Aritméticos
+## 7.1 Operadores Aritméticos
 
 Os operadores aritméticos são utilizados para realizar operações matemáticas em JavaScript, como adição, subtração, multiplicação, divisão e módulo.
 
@@ -19,7 +19,7 @@ let div = x / y;
 let rest = x % y;
 ```
 
-## 6.7.2 Operadores de Atribuição
+## 7.2 Operadores de Atribuição
 
 Os operadores de atribuição são usados para atribuir valores a variáveis, incluindo operadores abreviados que combinam atribuição com operações aritméticas.
 
@@ -30,7 +30,7 @@ let x = 10;
 x += 5; // x agora é igual a 15 (x = x + 5)
 ```
 
-## 6.7.3 Operadores de Comparação
+## 7.3 Operadores de Comparação
 
 Os operadores de comparação são usados para comparar valores, retornando verdadeiro ou falso.
 
@@ -45,7 +45,7 @@ console.log(age != 18);
 console.log(age < 20);
 ```
 
-## 6.7.4 Operadores Lógicos
+## 7.4 Operadores Lógicos
 
 Os operadores lógicos são utilizados para combinar expressões condicionais.
 
