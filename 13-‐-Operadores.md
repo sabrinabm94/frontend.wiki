@@ -1,6 +1,6 @@
-# Operadores
+# 13 - Operadores
 
-Neste capítulo, vamos explorar os operadores em JavaScript, que são ferramentas essenciais para manipular valores e executar operações em nossos programas. Vamos aprender sobre os diferentes tipos de operadores e como usá-los em situações práticas.
+Agora vamos explorar os operadores essenciais do JavaScript, incluindo os aritméticos, de comparação e lógicos. Os operadores aritméticos são utilizados para realizar operações matemáticas, como adição, subtração, multiplicação e divisão. Já os operadores de comparação são empregados para comparar valores e determinar a relação entre eles, retornando verdadeiro ou falso. Por fim, os operadores lógicos são usados para combinar expressões condicionais e tomar decisões com base em múltiplas condições. Prepare-se para explorar a potência desses operadores e como utilizá-los de forma eficaz em seus projetos JavaScript!
 
 ## 3.1 Operadores Aritméticos
 
