@@ -1,8 +1,8 @@
-# Métodos auxiliares para Object
+# 11 - Métodos auxiliares para Object
 
 Neste capítulo, abordamos os principais métodos auxiliares para manipular objetos em JavaScript. Eles nos permitem realizar uma variedade de operações essenciais, como obter chaves e valores de um objeto, mesclar objetos, verificar a existência de propriedades e mais. Essas funções são ferramentas fundamentais para trabalhar de forma eficiente e precisa com objetos em JavaScript.
 
-## 1. **Object.keys()**
+## 11.1. **Object.keys()**
 Esta função retorna um array contendo os nomes das propriedades de um objeto. 
 
 ```javascript
@@ -19,7 +19,7 @@ console.log(objectKeys);
 
 Com `Object.keys()`, podemos facilmente obter todas as chaves (nomes de propriedades) de um objeto.
 
-## 2. **Object.values()**
+## 11.2. **Object.values()**
 Assim como `Object.keys()`, `Object.values()` retorna um array, mas contendo os valores das propriedades de um objeto.
 
 ```javascript
@@ -35,7 +35,7 @@ const valores = Object.values(sara);
 
 Com `Object.values()`, podemos acessar todos os valores associados às propriedades de um objeto.
 
-## 3. **Object.entries()**
+## 11.3. **Object.entries()**
 Esta função retorna um array de arrays, onde cada subarray contém um par chave-valor correspondente a uma propriedade do objeto. 
 
 ```javascript
@@ -51,7 +51,7 @@ const entradas = Object.entries(pedro);
 
 Com `Object.entries()`, podemos acessar tanto as chaves quanto os valores de um objeto de forma combinada.
 
-## 4. **Object.assign()**
+## 11.4. **Object.assign()**
 Esta função é usada para copiar os valores de todas as propriedades próprias enumeráveis de um ou mais objetos de origem para um objeto destino. 
 
 ```javascript
@@ -65,7 +65,7 @@ Object.assign(destination, objectOne, objectTwo);
 
 Com `Object.assign()`, podemos mesclar propriedades de vários objetos em um único objeto.
 
-## 5. **Object.hasOwnProperty()**
+## 11.5. **Object.hasOwnProperty()**
 Esta função verifica se um objeto possui uma propriedade especificada como sua própria propriedade (ou seja, não herdada). 
 
 ```javascript
