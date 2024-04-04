@@ -1,6 +1,6 @@
 # Métodos auxiliares para null e undefined
 
-No JavaScript, os valores `null` e `undefined` são usados para representar diferentes tipos de ausência de valor. Ao lidar com variáveis que podem ter esses valores, é útil conhecer alguns métodos auxiliares que podem facilitar a manipulação e verificação desses valores. Neste artigo, exploraremos alguns dos principais métodos disponíveis para lidar com variáveis do tipo `null` e `undefined`, explicando-os de maneira clara e fornecendo exemplos detalhados para facilitar o entendimento.
+No JavaScript, os valores null e undefined são utilizados para representar diferentes tipos de ausência de valor. Ao lidar com variáveis que podem ter esses valores, é útil conhecer alguns métodos auxiliares que podem facilitar a manipulação e verificação desses valores. Neste capítulo, exploraremos alguns dos principais métodos disponíveis para lidar com variáveis do tipo null e undefined, explicando-os de maneira clara e fornecendo exemplos detalhados para facilitar o entendimento.
 
 
 ## 1. **Comparação estrita (===)**
@@ -123,3 +123,5 @@ console.log('Retorno da função com undefined:', returnUndefined()); // Saída:
 ```
 
 Em resumo, `null` e `undefined` são valores distintos em JavaScript, cada um com seu próprio significado e uso. Enquanto `null` é utilizado para indicar explicitamente a ausência de valor, `undefined` é o valor padrão para variáveis não inicializadas ou para retornos de funções sem declaração explícita de retorno. Ao entender essa diferença e usar os valores corretamente em seus scripts, você evitará comportamentos inesperados e tornará seu código mais legível e fácil de entender.
+
+No próximo capítulo, exploraremos os operadores essenciais do JavaScript, como os aritméticos, de comparação e lógicos. Dominar esses operadores é fundamental para realizar cálculos, comparações e controlar o fluxo de execução do código, essencial para realizar expressões matemáticas e tomadas de decisão inteligentes em JavaScript!
