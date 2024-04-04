@@ -1,8 +1,8 @@
 # 13 - Operadores
 
-Agora vamos explorar os operadores essenciais do JavaScript, incluindo os aritméticos, de comparação e lógicos. Os operadores aritméticos são utilizados para realizar operações matemáticas, como adição, subtração, multiplicação e divisão. Já os operadores de comparação são empregados para comparar valores e determinar a relação entre eles, retornando verdadeiro ou falso. Por fim, os operadores lógicos são usados para combinar expressões condicionais e tomar decisões com base em múltiplas condições. Prepare-se para explorar a potência desses operadores e como utilizá-los de forma eficaz em seus projetos JavaScript!
+Agora vamos explorar os operadores essenciais do JavaScript: aritméticos, de comparação e lógicos. Os aritméticos realizam operações como adição, subtração, multiplicação e divisão. Os de comparação comparam valores, retornando verdadeiro ou falso. E os lógicos combinam expressões condicionais para tomada de decisões. 
 
-## 3.1 Operadores Aritméticos
+## 13.1 Operadores Aritméticos
 
 Os operadores aritméticos são utilizados para realizar operações matemáticas em JavaScript. Alguns dos operadores mais comuns incluem:
 
@@ -25,7 +25,7 @@ let div = x / y; // 10 / 5 = 2
 let rest = x % y; // Resto da divisão de 10 por 5 = 0
 ```
 
-## 3.2 Operadores de Atribuição
+## 13.2 Operadores de Atribuição
 
 Os operadores de atribuição são usados para atribuir valores a variáveis. Além do operador de atribuição básico (=), existem operadores abreviados que combinam atribuição com operações aritméticas.
 
@@ -39,7 +39,7 @@ let x = 10;
 x += 5; // x agora é igual a 15 (x = x + 5)
 ```
 
-## 3.3 Operadores de Comparação
+## 13.3 Operadores de Comparação
 
 Os operadores de comparação são usados para comparar valores. Eles retornam verdadeiro (`true`) ou falso (`false`) dependendo do resultado da comparação.
 
@@ -60,7 +60,7 @@ console.log(age != 18); // false
 console.log(age < 20); // true
 ```
 
-### 3.4 Operadores Lógicos
+### 13.4 Operadores Lógicos
 
 Os operadores lógicos são utilizados para combinar duas ou mais expressões condicionais.
 
@@ -79,4 +79,4 @@ if (temperature > 20 && humidity < 80) {
 }
 ```
 
-Neste capítulo, exploramos os operadores fundamentais em JavaScript. Eles são cruciais para realizar cálculos, comparar valores e controlar o fluxo do programa. Pratique esses conceitos com os exemplos fornecidos e experimente criar suas próprias expressões usando os operadores que aprendemos.
+Neste capítulo, exploramos os operadores fundamentais em JavaScript. Eles são cruciais para realizar cálculos, comparar valores e controlar o fluxo do programa. 
