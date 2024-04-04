@@ -1,8 +1,8 @@
-## 12 - Síncrono e Assíncrono em JavaScript
+# 12 - Síncrono e Assíncrono em JavaScript
 
 Quando falamos sobre programação em JavaScript, é crucial entender a diferença entre código síncrono e assíncrono. Vamos abordar esses conceitos e explorar exemplos para uma compreensão mais clara neste capítulo.
 
-### 12.1 Síncrono (Sync)
+## 12.1 Síncrono (Sync)
 
 O termo "síncrono" refere-se a uma função que pausa a execução para realizar uma tarefa, continuando apenas após a conclusão dessa tarefa. Em outras palavras, o código síncrono é executado em uma sequência linear, uma linha de cada vez.
 
@@ -17,7 +17,7 @@ console.log(result); // Retorna: Hello world!
 
 No exemplo acima, a função `syncFunction` é síncrona. Ela executa imediatamente e retorna o texto passado como argumento. Aqui, o texto 'Olá mundo!' é passado como argumento, e o resultado é impresso no console.
 
-### 12.2 Assíncrono (Async)
+## 12.2 Assíncrono (Async)
 
 As funções assíncronas são aquelas que não bloqueiam a execução do código enquanto esperam por uma tarefa ser concluída. Em vez disso, elas continuam a executar outras operações enquanto aguardam o resultado da tarefa assíncrona.
 
@@ -95,7 +95,7 @@ asyncFunctionNew('Hello')
 
 Neste exemplo, `asyncFunctionNew` retorna uma Promise que é resolvida com o texto 'Hello'. Usamos `.then()` para lidar com o resultado da Promise e encadear operações assíncronas de forma clara e concisa. Isso evita o "callback hell" e torna o código mais legível.
 
-### 12.2.3 Await
+### 12.2.1.1 Await
 
 O `await` é uma palavra-chave usada dentro de funções `async` em JavaScript para aguardar a conclusão de uma operação assíncrona. Quando utilizada com uma Promise, ela pausa a execução do código até que a Promise seja resolvida, permitindo que você trabalhe com o resultado como se fosse síncrono.
 
@@ -109,8 +109,7 @@ console.log(jolteon.name);
 O `await` é útil para garantir que certas operações sejam executadas de forma sequencial, evitando o paralelismo e tornando o código mais fácil de entender.
 
 
-
-### 12.2.4 Promise.all
+### 12.2.1.2 Promise.all
 
 `Promise.all` é um método usado para executar várias Promises em par
 
@@ -129,7 +128,7 @@ Promise.all([
 
 O `Promise.all` é útil quando você precisa executar várias operações assíncronas simultaneamente e só deseja continuar quando todas forem concluídas com sucesso.
 
-### 12.2.5 Promise.allSettled
+### 12.2.1.3 Promise.allSettled
 
 `Promise.allSettled` é semelhante ao `Promise.all`, mas em vez de interromper se uma Promise for rejeitada, ele aguarda que todas as Promises sejam concluídas.
 
@@ -141,7 +140,7 @@ const successfulPromises = results.filter(p => p.status === 'fulfilled');
 
 `Promise.allSettled` é útil quando você precisa executar várias operações assíncronas e deseja lidar com o resultado de todas, independentemente de serem bem-sucedidas ou falharem.
 
-### 12.2.6 Promise.race
+### 12.2.1.4 Promise.race
 
 `Promise.race` é um método usado para executar várias Promises em paralelo e aguardar a primeira delas ser resolvida ou rejeitada.
 
