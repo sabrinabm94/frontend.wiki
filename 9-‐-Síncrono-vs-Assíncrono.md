@@ -1,0 +1,44 @@
+# 9 - Síncrono vs Assíncrono no Javascript
+
+Quando estamos falando sobre programação em JavaScript, é essencial compreender a diferença entre código síncrono e assíncrono. Vamos explicar esses conceitos e utilizar exemplos para facilitar o entendimento neste capítulo.
+
+## 9.1 Síncrono (Sync)
+
+Quando nos referimos a operações síncronas em JavaScript, estamos falando sobre tarefas que são realizadas em uma sequência linear, uma após a outra. Isso significa que o código espera pela conclusão de uma tarefa antes de prosseguir para a próxima.
+
+```javascript
+function syncTask() {
+    console.log('Início da tarefa síncrona...');
+    // Simulando uma tarefa que leva 2 segundos para ser concluída
+    for (let i = 0; i < 2000000000; i++) {}
+    console.log('Tarefa síncrona concluída.');
+}
+
+console.log('Início do programa.');
+syncTask();
+console.log('Fim do programa.');
+```
+
+Neste exemplo, a função `syncTask` é executada de forma síncrona. O programa aguarda a conclusão dessa função antes de imprimir "Fim do programa." no console. Isso acontece porque o JavaScript executa o código de maneira sequencial, de cima para baixo, uma função de cada vez.
+
+## 9.2 Assíncrono (Async)
+
+Por outro lado, as operações assíncronas não bloqueiam a execução do código enquanto aguardam a conclusão de uma tarefa. Em vez disso, o JavaScript continua executando outras operações e volta para lidar com o resultado da tarefa assíncrona quando estiver disponível. Vamos ver um exemplo:
+
+```javascript
+function asyncTask() {
+    console.log('Início da tarefa assíncrona...');
+    // Simulando uma tarefa assíncrona que leva 2 segundos para ser concluída
+    setTimeout(() => {
+        console.log('Tarefa assíncrona concluída.');
+    }, 2000);
+}
+
+console.log('Início do programa.');
+asyncTask();
+console.log('Fim do programa.');
+```
+
+Neste exemplo, a função `asyncTask` é executada de forma assíncrona usando `setTimeout`. O programa não espera pela conclusão dessa função e continua a executar, imprimindo "Fim do programa." no console imediatamente após chamar `asyncTask`.
+
+No próximo capítulo, vamos explorar ainda mais como lidar com funções assíncronas em JavaScript.
