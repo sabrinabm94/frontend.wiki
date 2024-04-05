@@ -13,6 +13,8 @@ for (let i = 0; i < fruits.length; i++) {
 // Saída: Fruit 0: Apple, Fruit 1: Banana, Fruit 2: Cherry
 ```
 
+Esse loop `for` itera sobre um array de strings, exibindo cada string junto com seu índice no console.
+
 ## 9.2 While
 O loop `while` é útil quando a duração do loop depende de uma condição dinâmica. Ele continua funcionando enquanto a condição for verdadeira.
 
@@ -24,9 +26,9 @@ while (i < fruits.length) {
   i++;
 }
 // Saída: Apple, Banana, Cherry
-```
+Aqui utilizamos o loop `while` para iterar sobre um array de strings, similar ao anterior feito com `for`, entanto aqui não temos o número do índice para apresentar.
 
-É importante tomar cuidado com loops infinitos, que podem continuar rodando indefinidamente.
+Um ponto importante é cuidar para não criar **loops infinitos**, que podem continuar rodando indefinidamente e causar problemas de performance no código, como no exemplo abaixo.
 
 ```javascript
 const i = 3;
@@ -46,8 +48,9 @@ fruits.forEach(function(fruit) {
   console.log(fruit);
 });
 
-// Saída: apple banana cherry
+// Saída: Apple, Banana, Cherry
 ```
+Aqui trabalhamos com o loop `for each` na mesma listagem de strings do exemplo anterior, obtendo o resultado de cada um de seus valores impressos no console.
 
 ## 9.4 Break, Continue e Return
 O método `forEach` não suporta instruções de controle tradicionais como `break` ou `return`. No entanto, em loops tradicionais, `break` e `continue` são úteis para modificar o fluxo de execução.
@@ -57,7 +60,8 @@ const numbers = [1, 2, 3, 4, 5];
 
 numbers.forEach(number => {
   if (number > 3) {
-    break; // Saída: Uncaught SyntaxError: Illegal break statement
+    break; 
+    // Saída: Uncaught SyntaxError: Illegal break statement
   }
   console.log(number);
 });
@@ -71,9 +75,10 @@ for(let i = 10; i > 0; i--) {
   if(i === 2) {
     break;
   }
-  console.log(i);
+  console.log(i); // Saída 10, 9, 8, 7, 6, 5, 3
 }
 ```
+No exemplo acima, utilizando o loop `for` para contar de 10 a 1, excluindo os números 4 e 2 utilizando o `continue`, que pulará a impressão do 4 e o `break`, que pulará a impressão do 2, e imprimir os números restantes no console.
 
 ## 9.5 Return
 O `Return` interrompe apenas a iteração atual em `forEach`, não afetando o restante do loop como um todo.
@@ -88,8 +93,9 @@ numbers.forEach(number => {
   console.log(number);
 });
 
-// Saída: 1 2 4 5
+// Saída: 1, 2, 4, 5
 ```
+Nesse contexto, o return interrompe o loop do código quando o valor da listagem é igual ao número 3, quebrando por tanto a continuidade desse ciclo do código, continuando somente no próximo valor, que seria a impressão do valor 4 e assim por diante.
 
 ## 9.6 For...of
 O loop `for...of`, introduzido no ES6, oferece uma maneira moderna e versátil de iterar sobre objetos iteráveis.
