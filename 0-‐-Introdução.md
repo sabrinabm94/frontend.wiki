@@ -13,9 +13,7 @@ Ao longo deste livro, abordaremos de forma clara e simples cada conceito, fornec
 1. **JavaScript: A Linguagem da Web Moderna**
 
      1.1 Por que JavaScript é tão popular?
-
      1.2 Características da Linguagem
-
      1.3 Importância do JavaScript para a web
 
 2. **Um pouco sobre HTML**
