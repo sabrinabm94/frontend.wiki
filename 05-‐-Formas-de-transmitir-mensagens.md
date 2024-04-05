@@ -1,10 +1,10 @@
-# Formas de Transmitir Mensagens
+# 5 - Formas de Transmitir Mensagens
 
 No JavaScript, há várias maneiras de transmitir mensagens e erros durante a execução de um programa. É crucial ter ferramentas adequadas para comunicar informações importantes ao usuário e para os desenvolvedores durante o processo de desenvolvimento e depuração de um aplicativo web.
 
 Neste capítulo, exploraremos algumas das formas mais comuns de transmitir mensagens em JavaScript, desde simples alertas visuais até mensagens detalhadas no console do navegador. Veremos como cada uma dessas técnicas pode ser útil em diferentes cenários de desenvolvimento e como podem melhorar a experiência do usuário e a eficiência do processo de desenvolvimento.
 
-## Alert
+## 5.1 Alert
 Como vimos com o exemplo do nosso primeiro código em Javascript no capítulo anterior, o alert é uma função que exibe uma caixa de diálogo na tela do navegador com uma mensagem específica. 
 
 ```javascript
@@ -13,8 +13,8 @@ alert("Olá, mundo!"); //Exibirá uma caixa de diálogo com a mensagem "Olá, mu
 
 É útil quando você precisa chamar a atenção do usuário de forma imediata, como para exibir mensagens de boas-vindas, notificações importantes ou solicitar uma ação específica do usuário. No entanto, seu uso excessivo pode ser intrusivo e perturbar a experiência do usuário.
 
-## Console
-### Log
+## 5.2 Console
+### 5.2.1 Log
 O console.log é usado para registrar mensagens no console do navegador. 
 Ele é frequentemente usado para depuração e exibição de valores de variáveis.
 
@@ -28,7 +28,7 @@ E o resultado no console do navegador fica o seguinte:
 
 Das formas aqui descritas, é o mais utilizado para depurar código, exibindo valores de variáveis, mensagens de status ou qualquer outra informação útil durante o desenvolvimento. É uma ferramenta valiosa para entender o fluxo de execução do código e identificar possíveis problemas.
 
-### Warn
+### 5.2.2. Warn
 O `console.warn` é semelhante ao `console.log`, mas é usado especificamente para mensagens de aviso. 
 
 ```javascript
@@ -42,7 +42,7 @@ E o resultado no console do navegador fica o seguinte:
 
 É utilizado para registrar avisos no console do navegador durante a execução de um programa JavaScript. Ele é especialmente útil para alertar os desenvolvedores sobre situações potencialmente problemáticas que podem não ser erros graves, mas ainda assim exigem atenção.
 
-### Error
+### 5.2.3 Error
 O `console.error` é semelhante ao `console.log` e o `console.warn`, mas é usado especificamente para mensagens de erro. 
 Isso é útil para destacar problemas ou falhas no código.
 
@@ -55,7 +55,7 @@ E o resultado no console do navegador fica o seguinte:
 
 É menos utilizado que o `console.log` mas importante para destacar erros críticos no código. Quando ocorre um erro não esperado, o `console.error` fornece uma maneira de registrar informações detalhadas sobre o erro no console do navegador, facilitando a identificação e resolução de problemas.
 
-# Throw
+# 5.3 Throw
 Além dessas formas, também podemos usar throw para lançar manualmente erros em JavaScript. 
 
 ```javascript
