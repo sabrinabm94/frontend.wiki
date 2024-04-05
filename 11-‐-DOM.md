@@ -95,8 +95,6 @@ newParagraph.style.width = "200px";
 firstParagraph.style.display = "none";
 ```
 
-## Exemplo prático
-
 Vamos criar um exemplo prático de manipulação do DOM para adicionar um novo item a uma lista quando um botão for clicado.
 
 ```html
