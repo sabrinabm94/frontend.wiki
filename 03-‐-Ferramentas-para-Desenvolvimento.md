@@ -23,7 +23,6 @@ As ferramentas de desenvolvedor dos navegadores são fundamentais para os desenv
 
 <img width="948" alt="Acessando pelo mouse" src="https://github.com/sabrinabm94/javascript/assets/17547039/5c8016e3-791d-4fdb-b2b2-0a349a614b64">
 
-
 - **Acessando as ferramentas de desenvolvedor pelo menu**:
   Você também pode acessar as ferramentas de desenvolvedor indo para o menu do Chrome (três pontos verticais no canto superior direito) -> "Mais ferramentas" -> "Ferramentas do desenvolvedor".
 
