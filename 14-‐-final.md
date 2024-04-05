@@ -10,6 +10,7 @@ Lembre-se de que o aprendizado é uma jornada contínua e que cada desafio que v
 
 Por fim, gostaríamos de parabenizá-lo por ter concluído este livro e por dar o primeiro passo em direção a uma carreira consolidada no mundo da programação. Continue explorando, criando e compartilhando seu conhecimento com outros estudantes e desenvolvedores.
 
+---
 # Próximos Passos: Continuando sua Jornada
 
 Se você se sentiu inspirado e deseja aprofundar ainda mais seus conhecimentos em JavaScript, ficará feliz em saber que estamos trabalhando em um segundo livro dedicado ao JavaScript avançado. 
