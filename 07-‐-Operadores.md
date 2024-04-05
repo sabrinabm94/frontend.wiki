@@ -10,11 +10,20 @@ Os operadores aritméticos são utilizados para realizar operações matemática
 let x = 10;
 let y = 5;
 
-let sum = x + y; // Adição
-let sub = x - y; // Subtração
-let multi = x * y; // Multiplicação
-let div = x / y; // Divisão
-let rest = x % y; // Módulo (resto da divisão)
+let sum = x + y; 
+// Adição
+
+let sub = x - y; 
+// Subtração
+
+let multi = x * y; 
+// Multiplicação
+
+let div = x / y; 
+// Divisão
+
+let rest = x % y; 
+// Módulo (resto da divisão)
 ```
 
 Declaramos duas variáveis, `x` e `y`, e realizamos operações aritméticas com elas. A variável `sum` armazenará o resultado da adição de `x` e `y`, `sub` armazenará o resultado da subtração, `multi` armazenará o resultado da multiplicação, `div` armazenará o resultado da divisão e `rest` armazenará o resto da divisão de `x` por `y`.
@@ -25,7 +34,8 @@ Os operadores de atribuição são usados para atribuir valores a variáveis, in
 
 ```javascript
 let x = 10;
-x += 5; // x agora é igual a 15 (x = x + 5)
+x += 5; 
+// x agora é igual a 15 (x = x + 5)
 ```
 
 A variável `x` é incrementada em 5 usando o operador `+=`, que é uma forma abreviada de realizar a operação `x = x + 5`. Isso resulta em `x` sendo igual a 15.
@@ -37,10 +47,17 @@ Os operadores de comparação são usados para comparar valores, retornando verd
 ```javascript
 let age = 18;
 
-console.log(age == 18); // Igual a
-console.log(age === '18'); // Igual a (comparação estrita)
-console.log(age != 18); // Diferente de
-console.log(age < 20); // Menor que
+console.log(age == 18); 
+// Igual a
+
+console.log(age === '18'); 
+// Igual a (comparação estrita)
+
+console.log(age != 18); 
+// Diferente de
+
+console.log(age < 20); 
+// Menor que
 ```
 
 Neste exemplo, usamos diferentes operadores de comparação para verificar se a variável `age` é igual a 18, estritamente igual a '18', diferente de 18 e menor que 20. Os resultados são impressos no console.
