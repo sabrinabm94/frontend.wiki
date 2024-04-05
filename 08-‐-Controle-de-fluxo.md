@@ -129,7 +129,8 @@ function findNumber(arr, target) {
             return i;
         }
     }
-    return -1; // Retorna -1 se o número não for encontrado
+    return -1; 
+    // Retorna -1 se o número não for encontrado
 }
 ```
 
