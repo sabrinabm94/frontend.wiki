@@ -33,7 +33,7 @@ Depois de abrir as ferramentas de desenvolvedor, você verá uma janela dividida
 
 Outros navegadores também oferecem ferramentas de desenvolvedor acessíveis através de menus ou atalhos de teclado semelhantes.
 
-### Utilizando as Ferramentas de Desenvolvedor
+### 3.2.1 Utilizando as Ferramentas de Desenvolvedor
 
 As ferramentas de desenvolvedor dos navegadores oferecem uma variedade de recursos úteis, incluindo a visualização da estrutura HTML da página, a depuração de código JavaScript em tempo real e a análise de desempenho da página.
 
