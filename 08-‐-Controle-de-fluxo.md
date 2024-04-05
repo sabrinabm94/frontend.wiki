@@ -64,9 +64,9 @@ do {
 } while (number < 5);
 ```
 
-### 8.2.4 Interrupção e Continuação de Loops
+## 8.2.4 Interrupção e Continuação de Loops
 
-Às vezes, pode ser necessário interromper um loop ou pular para a próxima iteração com base em uma condição específica. Para isso, usamos as palavras-chave `break` e `continue`.
+Às vezes, pode ser necessário interromper um loop ou pular para a próxima iteração com base em uma condição específica. Para isso, usamos as palavras-chave `break`, `continue`, e até mesmo `return`, que é usado principalmente para sair de uma função, mas pode interromper a execução do loop se estiver dentro de uma função.
 
 #### 8.2.4.1 Break
 
@@ -87,6 +87,19 @@ for (let i = 0; i < 5; i++) {
         continue; // Pula para a próxima iteração quando i for igual a 2
     }
     console.log('Número:', i);
+}
+```
+
+#### 8.2.4.3 Return
+
+```javascript
+function findNumber(arr, target) {
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === target) {
+            return i; // Retorna a posição do número no array e interrompe o loop
+        }
+    }
+    return -1; // Retorna -1 se o número não for encontrado
 }
 ```
 
