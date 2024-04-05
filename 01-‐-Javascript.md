@@ -38,12 +38,14 @@ console.log(text); // Olá mundo!
 
 // Variáveis são sensíveis a maiúsculas e minúsculas
 console.log(Text); // Erro: Uncaught ReferenceError: Text is not defined
-// Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'text' e não 'Text'
+// Correção: Use o mesmo nome de variável definido anteriormente
+// neste caso, 'text' e não 'Text'
 
 // Exemplo de erro de case sensitive
 let number = 42;
 console.log(Number); // Erro: Uncaught ReferenceError: Number is not defined
-// Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'number' e não 'Number'
+// Correção: Use o mesmo nome de variável definido anteriormente, 
+//neste caso, 'number' e não 'Number'
 ```
 
 ## 1.3 Importância do JavaScript para a web
@@ -62,7 +64,7 @@ Hoje, o JavaScript é conhecido como a "linguagem da internet", devido à sua ab
 
 Embora bibliotecas e frameworks JavaScript, como React, Angular e Vue.js, simplifiquem o desenvolvimento web, é crucial entender os fundamentos da linguagem antes de utilizá-las. Compreender os conceitos básicos, como variáveis, loops, funções e manipulação de eventos, permite aos desenvolvedores criar código mais eficiente, manutenível e escalável. Portanto, aprender JavaScript antes de se aprofundar em bibliotecas e frameworks é fundamental para construir uma base sólida e compreender plenamente o ecossistema JavaScript.
 
-Neste ebook, exploraremos a fundo os principais conceitos e técnicas do JavaScript, desde os fundamentos até os tópicos mais avançados. Prepare-se para mergulhar nessa jornada emocionante de aprendizado da linguagem da web moderna!
+Neste livro, exploraremos a fundo os principais conceitos e técnicas do JavaScript, desde os fundamentos até os tópicos mais avançados. Prepare-se para mergulhar nessa jornada emocionante de aprendizado da linguagem da web moderna!
 
 Continue acompanhando os próximos capítulos para expandir seus conhecimentos sobre JavaScript.
 
