@@ -76,7 +76,8 @@ for(let i = 10; i > 0; i--) {
   if(i === 2) {
     break;
   }
-  console.log(i); // Saída 10, 9, 8, 7, 6, 5, 3
+  console.log(i); 
+  // Saída 10, 9, 8, 7, 6, 5, 3
 }
 ```
 No exemplo acima, utilizando o loop `for` para contar de 10 a 1, excluindo os números 4 e 2 utilizando o `continue`, que pulará a impressão do 4 e o `break`, que pulará a impressão do 2, e imprimir os números restantes no console.
@@ -89,11 +90,11 @@ const numbers = [1, 2, 3, 4, 5];
 
 numbers.forEach(number => {
   if (number === 3) {
-    return; // Sai apenas da iteração atual
+    return; 
+    // Sai apenas da iteração atual
   }
   console.log(number);
 });
-
 // Saída: 1, 2, 4, 5
 ```
 Nesse contexto, o return interrompe o loop do código quando o valor da listagem é igual ao número 3, quebrando por tanto a continuidade desse ciclo do código, continuando somente no próximo valor, que seria a impressão do valor 4 e assim por diante.
@@ -106,11 +107,11 @@ const numbers = [1, 2, 3, 4, 5];
 
 for (const number of numbers) {
   if (number > 3) { // Verifica se o número é menor que 3
-    break; // Interrompe o loop com sucesso
+    break; 
+    // Interrompe o loop com sucesso
   }
   console.log(number);
 }
-
 // Saída: 1, 2, 3
 ```
 
