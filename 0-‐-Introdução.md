@@ -8,10 +8,12 @@ Neste livro, exploraremos os principais tópicos relacionados ao JavaScript, des
 Ao longo deste livro, abordaremos de forma clara e simples cada conceito, fornecendo exemplos de código comentados para facilitar o entendimento, além de dicas e sugestões para aprimorar suas habilidades de programação em JavaScript. Vamos começar!
 
 # **Sumário**
-1. JavaScript: A Linguagem da Web Moderna
-     1.1 Por que JavaScript é tão popular?
-     1.2 Características da Linguagem
-     1.3 Importância do JavaScript para a web
+**Sumário**
+
+1. **JavaScript: A Linguagem da Web Moderna**
+    1.1 Por que JavaScript é tão popular?
+    1.2 Características da Linguagem
+    1.3 Importância do JavaScript para a web
 
 2. **Um pouco sobre HTML**
     2.1 O que é?
@@ -110,5 +112,6 @@ Ao longo deste livro, abordaremos de forma clara e simples cada conceito, fornec
     13.4 Observables
     13.5 Comparação entre Callback, Promise e Observable
 
-14. **O final**
-    14.1 Próximos Passos: Continuando seu aprendizado
+**14. O final**
+    Próximos Passos: Continuando seu aprendizado
+    Sobre a autora
