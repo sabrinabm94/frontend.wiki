@@ -7,9 +7,14 @@ No JavaScript, variáveis são elementos fundamentais para armazenar e manipular
 Em JavaScript, variáveis são declaradas utilizando as palavras-chave `var`, `let` ou `const`, seguidas pelo nome da variável.
 
 ```javascript
-var age = 30; // Declaração de uma variável 'age' com o valor 30 usando 'var'
-let name = "João"; // Declaração de uma variável 'name' com o valor "João" usando 'let'
-const PI = 3.14; // Declaração de uma constante 'PI' com o valor 3.14 usando 'const'
+var age = 30; 
+// Declaração de uma variável 'age' com o valor 30 usando 'var'
+
+let name = "João"; 
+// Declaração de uma variável 'name' com o valor "João" usando 'let'
+
+const PI = 3.14; 
+// Declaração de uma constante 'PI' com o valor 3.14 usando 'const'
 ```
 
 *** 6.1.1 Diferenças entre as formas de declarar variáveis
@@ -20,6 +25,7 @@ Em JavaScript, `const`, `let` e `var` podem ser usados para declarar variáveis,
 - *Escopo de Função*: Variáveis declaradas com `var` têm escopo de função ou escopo global, o que significa que podem ser acessadas em qualquer lugar dentro da função em que foram declaradas ou no escopo global, caso tenham sido declaradas dessa forma.
 - *Hoisting*: Variáveis declaradas com `var` são "hoisted" (içadas) para o topo do seu escopo, o que significa que podem ser acessadas antes mesmo de serem declaradas. OBS: veremos mais sobre o `hoisted` nos próximos capítulos.
 - *Reatribuição e Re-declaração*: Variáveis `var` podem ser reatribuídas e redeclaradas dentro do mesmo escopo podendo ter alterações dinâmicas de valores e tipos.
+
 
 ```javascript
 var y = 1;
@@ -42,6 +48,7 @@ varSample();
 - *Hoisting Limitado*: Variáveis `let` são hoisted apenas para o início do seu bloco, o que significa que não podem ser acessadas antes da declaração.
 - *Reatribuição, mas não Re-declaração*: Variáveis `let` podem ser reatribuídas, mas não podem ser redeclaradas no mesmo escopo.
 
+
 ```javascript
 function letSample() {
     if (true) {
@@ -59,6 +66,7 @@ letSample();
 - *Escopo de Bloco*: Assim como `let`, `const` tem escopo de bloco.
 - *Hoisting Limitado*: `const` também é hoisted para o início do seu bloco, mas não pode ser acessado antes da declaração.
 - *Não Reatribuível e Não Re-declarável*: Variáveis `const` não podem ser reatribuídas nem redeclaradas no mesmo escopo.
+
 
 ```javascript
 function constSample() {
@@ -85,29 +93,56 @@ Armazena valores numéricos, inteiros ou de ponto flutuante, e é possível faze
 
 ```javascript
 // Declarando as variáveis com diferentes tipos numéricos
-let integer = 10; // Inteiro
-let float = 3.14; // Número com ponto flutuante
-let scientific = 5e3; // Notação científica
-let negative = -20; // Número negativo
-let hexadecimal = 0xFF; // Hexadecimal
+let integer = 10; 
+// Inteiro
+
+let float = 3.14; 
+// Número com ponto flutuante
+
+let scientific = 5e3; 
+// Notação científica
+
+let negative = -20; 
+// Número negativo
+
+let hexadecimal = 0xFF; 
+// Hexadecimal
 
 // Algumas operações
-let sum = integer + float; // Soma
-let multiplication = integer * negative; // Multiplicação
-let division = float / 2; // Divisão
-let remainder = integer % 3; // Resto de divisão
+let sum = integer + float; 
+// Soma
+
+let multiplication = integer * negative; 
+// Multiplicação
+
+let division = float / 2; 
+// Divisão
+
+let remainder = integer % 3; 
+// Resto de divisão
 
 // Resultados
-console.log("Soma:", sum); // Saída: 13.14
-console.log("Multiplicação:", multiplication); // Saída: -200
-console.log("Divisão:", division); // Saída: 1.57
-console.log("Resto:", remainder); // Saída: 1
+console.log("Soma:", sum); 
+// Saída: 13.14
+
+console.log("Multiplicação:", multiplication); 
+// Saída: -200
+
+console.log("Divisão:", division); 
+// Saída: 1.57
+
+console.log("Resto:", remainder); 
+// Saída: 1
 
 // Verificando se um valor é número
 let value1 = 42;
 let value2 = "42";
-console.log("Value1 é um número:", typeof value1 === "number"); // Saída: true
-console.log("Value2 é um número:", typeof value2 === "number"); // Saída: false
+
+console.log("Value1 é um número:", typeof value1 === "number"); 
+// Saída: true
+
+console.log("Value2 é um número:", typeof value2 === "number"); 
+// Saída: false
 ```
 
 *** 6.2.2. String (Texto)
@@ -115,25 +150,43 @@ Armazena sequências de caracteres, delimitadas por aspas simples ou duplas. Com
 
 ```javascript
 // Declarando variáveis
-let singleQuotes = 'Olá, mundo!'; // Frase usando aspas simples
-let doubleQuotes = "JavaScript é incrível!"; // Frase usando aspas duplas
-let templateLiteral = `Meu nome é João`; // Frase usando template literals
+let singleQuotes = 'Olá, mundo!'; 
+// Frase usando aspas simples
+
+let doubleQuotes = "JavaScript é incrível!"; 
+// Frase usando aspas duplas
+
+let templateLiteral = `Meu nome é João`; 
+// Frase usando template literals
 
 // Concatenação de strings
 let firstName = 'João';
-let lastName = 'Doe';
-let fullName = firstName + ' ' + lastName; // Gerando nome completo concatenando as variáveis com as strings de nome.
-let greeting = `Bem-vindo de volta, ${firstName}!`; // Template literal com interpolação de string
+let lastName = 'Paulo';
+let fullName = firstName + ' ' + lastName; 
+// Gerando nome completo concatenando as variáveis com as strings de nome.
+
+let greeting = `Bem-vindo de volta, ${firstName}!`; 
+// Template literal com interpolação de string
 
 // Acessando caracteres em uma string
-let firstCharacter = singleQuotes[0]; // Obtendo o primeiro caractere
-let lastCharacter = doubleQuotes.slice(-1); // Obtendo o último caractere
+let firstCharacter = singleQuotes[0]; 
+// Obtendo o primeiro caractere
+
+let lastCharacter = doubleQuotes.slice(-1); 
+// Obtendo o último caractere
 
 // Exibindo os resultados
-console.log('Nome completo:', fullName); // Saída: Nome completo: João Doe
-console.log('Saudação:', greeting); // Saída: Bem-vindo de volta, João
-console.log('Primeiro caractere:', firstCharacter); // Saída: O
-console.log('Último caractere:', lastCharacter); // Saída: !
+console.log('Nome completo:', fullName); 
+// Saída: Nome completo: João Paulo
+
+console.log('Saudação:', greeting); 
+// Saída: Bem-vindo de volta, João
+
+console.log('Primeiro caractere:', firstCharacter); 
+// Saída: O
+
+console.log('Último caractere:', lastCharacter); 
+// Saída: !
 ```
 
 *** 6.2.3. Boolean (Booleano)
@@ -173,9 +226,14 @@ let booleans = [true, false, true, false];
 let mixed = [1, 'oi', true, null, undefined];
 
 // Acessando elementos do array
-console.log('First number:', numbers[0]); // Saída: 1
-console.log('Second fruit:', fruits[1]); // Saída: Banana
-console.log('Third boolean:', booleans[2]); // Saída: true
+console.log('First number:', numbers[0]); 
+// Saída: 1
+
+console.log('Second fruit:', fruits[1]); 
+// Saída: Banana
+
+console.log('Third boolean:', booleans[2]); 
+// Saída: true
 
 // Adicionando elementos ao array
 numbers.push(6);
@@ -188,13 +246,23 @@ let removedFruit = fruits.shift();
 let removedBoolean = booleans.pop();
 
 // Exibindo o array atualizado e os elementos removidos
-console.log('Numbers:', numbers); // Saída: [1, 2, 3, 4, 5, 6]
-console.log('Fruits:', fruits); // Saída: ['Banana', 'Laranja', 'Uva', 'Manga', 'Limão']
-console.log('Booleans:', booleans); // Saída: [true, false, true]
+console.log('Numbers:', numbers); 
+// Saída: [1, 2, 3, 4, 5, 6]
 
-console.log('Removed number:', removedNumber); // Saída: 6
-console.log('Removed fruit:', removedFruit); // Saída: Maçã
-console.log('Removed boolean:', removedBoolean); // Saída: true
+console.log('Fruits:', fruits); 
+// Saída: ['Banana', 'Laranja', 'Uva', 'Manga', 'Limão']
+
+console.log('Booleans:', booleans); 
+// Saída: [true, false, true]
+
+console.log('Removed number:', removedNumber); 
+// Saída: 6
+
+console.log('Removed fruit:', removedFruit); 
+// Saída: Maçã
+
+console.log('Removed boolean:', removedBoolean); 
+// Saída: true
 ```
 
 Quando temos múltiplas listas associadas, podemos ter uma matriz, que armazena valores em linhas e colunas, permitindo o armazenamento e manipulação de conjuntos de dados multidimensionais.
@@ -208,13 +276,21 @@ let matrix = [
 ];
 
 // Acessando elementos da matriz
-console.log(matrix[0][0]);  // Saída: 1 (primeiro elemento da primeira linha)
-console.log(matrix[1][2]);  // Saída: 6 (terceiro elemento da segunda linha)
-console.log(matrix[2][1]);  // Saída: 8 (segundo elemento da terceira linha)
+console.log(matrix[0][0]);  
+// Saída: 1 (primeiro elemento da primeira linha)
+
+console.log(matrix[1][2]);  
+// Saída: 6 (terceiro elemento da segunda linha)
+
+console.log(matrix[2][1]);  
+// Saída: 8 (segundo elemento da terceira linha)
 
 // Alterando um elemento da matriz
-matrix[1][1] = 10;  // Alterando o valor do elemento no índice [1][1] para 10
-console.log(matrix[1][1]);  // Saída: 10 (novo valor do elemento no índice [1][1])
+matrix[1][1] = 10;  
+// Alterando o valor do elemento no índice [1][1] para 10
+
+console.log(matrix[1][1]);  
+// Saída: 10 (novo valor do elemento no índice [1][1])
 ```
 
 Neste exemplo, matrix é uma matriz 3x3, onde cada linha representa um array de 3 números inteiros. Os elementos da matriz podem ser acessados usando notação de colchetes, indicando primeiro o índice da linha e depois o índice da coluna. Além disso, podemos modificar os valores dos elementos da matriz atribuindo novos valores a eles.
@@ -244,26 +320,34 @@ let car = {
 };
 
 // Acessando propriedades do objeto
-console.log('Marca:', car.brand); // Saída: Toyota
-console.log('Cor:', car['color']); // Saída: Azul
+console.log('Marca:', car.brand); 
+// Saída: Toyota
+
+console.log('Cor:', car['color']); 
+// Saída: Azul
 
 // Acessando propriedades aninhadas
-console.log('Proprietário:', car.owner.name); // Saída: Paulo Henrique
+console.log('Proprietário:', car.owner.name); 
+// Saída: Paulo Henrique
 
 // Modificando propriedades do objeto
 car.year = 2021;
-console.log('Ano atualizado:', car.year); // Saída: 2021
+console.log('Ano atualizado:', car.year); 
+// Saída: 2021
 
 // Adicionando novas propriedades
 car.price = 25000;
-console.log('Preço:', car.price); // Saída: 25000
+console.log('Preço:', car.price); 
+// Saída: 25000
 
 // Removendo propriedades
 delete car.color;
-console.log('Cor removida:', car.color); // Saída: undefined
+console.log('Cor removida:', car.color); 
+// Saída: undefined
 
 // Verificando se uma propriedade existe
-console.log('Propriedade "color" existe:', 'color' in car); // Saída: false
+console.log('Propriedade "color" existe:', 'color' in car); 
+// Saída: false
 
 // Iterando sobre as propriedades do objeto
 for (let prop in car) {
@@ -271,8 +355,11 @@ for (let prop in car) {
 }
 
 // Chamando métodos do objeto
-car.start(); // Saída: Ligando carro...
-car.drive(60); // Saída: Dirigindo á 60 km/h
+car.start(); 
+// Saída: Ligando carro...
+
+car.drive(60); 
+// Saída: Dirigindo á 60 km/h
 ```
 
 *** 6.2.6. Undefined
@@ -285,11 +372,14 @@ O undefined indica que uma variável existe, mas não possui um valor definido.
 let undefinedVariable;
 
 // Exibindo o valor da variável
-console.log(undefinedVariable); // Saída: undefined
+console.log(undefinedVariable); 
+// Saída: undefined
 
 // Verificando se a variável é undefined
 if (typeof undefinedVariable === 'undefined') {
-    console.log('A variável é undefined'); // Saída: A variável é undefined
+    console.log('A variável é undefined'); 
+// Saída: A variável é undefined
+
 } else {
     console.log('A variável não é undefined');
 }
@@ -335,12 +425,14 @@ verifyNull("tenho um valor do tipo string"); // Saída: Não é null, seu valor 
 let person = {
     name: "Maria",
     age: 33,
-    address: null // Endereço não fornecido
+    address: null 
+// Endereço não fornecido
 };
 
 // Verificando se o endereço da pessoa é null e exibindo uma mensagem apropriada
 if (person.address === null) {
-    console.log("O endereço não está disponível."); // Saída: O endereço não está disponível
+    console.log("O endereço não está disponível."); 
+// Saída: O endereço não está disponível
 } else {
     console.log("Endereço:", person.address);
 }
