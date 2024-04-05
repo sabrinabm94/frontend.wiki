@@ -6,7 +6,7 @@ O controle de fluxo em JavaScript nos permite controlar a execução do nosso c�
 
 As estruturas de decisão permitem que o programa tome diferentes caminhos com base em condições avaliadas como verdadeiras ou falsas. As estruturas de decisão mais comuns em JavaScript são `if`, `else if` e `else`.
 
-#### If
+### 8.1.1 If
 
 ```javascript
 let age = 18;
@@ -16,7 +16,7 @@ if (age >= 18) {
 }
 ```
 
-#### Else if
+### 8.1.2 Else if
 
 ```javascript
 let time = 14;
@@ -34,7 +34,7 @@ if (time < 12) {
 
 Os loops permitem que você repita um bloco de código várias vezes até que uma condição seja atendida. Os loops mais comuns em JavaScript são `for`, `while` e `do...while`.
 
-#### For
+### 8.2.1 For
 
 ```javascript
 for (let i = 0; i < 5; i++) {
@@ -42,7 +42,7 @@ for (let i = 0; i < 5; i++) {
 }
 ```
 
-#### While
+### 8.2.2 While
 
 ```javascript
 let counter = 0;
@@ -53,7 +53,7 @@ while (counter < 5) {
 }
 ```
 
-#### Do...while
+### 8.2.3 Do...while
 
 ```javascript
 let number = 0;
@@ -68,7 +68,7 @@ do {
 
 Às vezes, pode ser necessário interromper um loop ou pular para a próxima iteração com base em uma condição específica. Para isso, usamos as palavras-chave `break` e `continue`.
 
-#### Break
+#### 8.2.1.1 Break
 
 ```javascript
 for (let i = 0; i < 10; i++) {
@@ -79,7 +79,7 @@ for (let i = 0; i < 10; i++) {
 }
 ```
 
-#### Continue
+#### 8.2.1.2 Continue
 
 ```javascript
 for (let i = 0; i < 5; i++) {
