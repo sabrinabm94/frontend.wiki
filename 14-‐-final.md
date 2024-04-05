@@ -1,3 +1,5 @@
+# O final
+
 Caro leitor,
 
 Chegamos ao final desta jornada empolgante pelo mundo do JavaScript para iniciantes. Esperamos que este livro tenha sido uma fonte valiosa de conhecimento e inspiração para você começar sua jornada como desenvolvedor javascript.
