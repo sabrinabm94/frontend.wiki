@@ -104,14 +104,16 @@ O loop `for...of`, introduzido no ES6, oferece uma maneira moderna e versátil d
 const numbers = [1, 2, 3, 4, 5];
 
 for (const number of numbers) {
-  if (number > 3) {
+  if (number > 3) { // Verifica se o número é menor que 3
     break; // Interrompe o loop com sucesso
   }
   console.log(number);
 }
 
-// Saída: 1 2 3
+// Saída: 1, 2, 3
 ```
+
+Este código itera sobre os números do array e os imprime até que um número atual seja menor que 3, caso seja maior, o loop é quebrado e os valores 4 e 5 não serão apresentados no console do navegador.
 
 ## 9.7 For in
 O `for in` é utilizado para iterar sobre as propriedades enumeráveis de um objeto. Embora seja comumente utilizado para iterar sobre as propriedades de objetos, seu uso em arrays é desencorajado devido à inclusão de propriedades herdadas. 
@@ -124,6 +126,7 @@ for (const index in fruits) {
 }
 // Saída: Fruit 0: Apple, Fruit 1: Banana, Fruit 2: Cherry
 ```
+Com esse loop, podemos trabalhar com os valores do index, da mesma forma que temos no `for` tradicional.
 
 Embora funcione corretamente para iterar sobre arrays, é importante ter em mente que pode incluir propriedades não relacionadas aos elementos do array, como métodos ou propriedades herdadas, o que pode não ser desejado em todas as situações.
 
