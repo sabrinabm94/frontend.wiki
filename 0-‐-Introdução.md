@@ -268,6 +268,7 @@ Ao longo deste livro, abordaremos de forma clara e simples cada conceito, fornec
     13.5 Comparação entre Callback, Promise e Observable
 
 **14. O final**
-    Próximos Passos: Continuando seu aprendizado
 
-    Sobre a autora
+     Próximos Passos: Continuando seu aprendizado
+
+     Sobre a autora
