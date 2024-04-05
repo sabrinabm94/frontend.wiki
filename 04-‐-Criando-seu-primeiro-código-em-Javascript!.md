@@ -1,6 +1,7 @@
 # 4 - Criando seu primeiro código em Javascript!
 
-Neste capítulo, vamos explorar o processo de como rodar um script de JavaScript em um navegador web. Vou guiá-lo através de três passos simples, desde a criação do arquivo JavaScript até a execução do script no navegador. Ao seguir essas etapas, você será capaz de criar e testar seus próprios scripts JavaScript e entender como eles interagem com o ambiente do navegador. Vamos começar!
+Neste capítulo, vamos explorar o processo de como rodar um script de JavaScript em um navegador web. Vou guiá-lo através de três passos simples, desde a criação do arquivo JavaScript até a execução do script no navegador. 
+Ao seguir essas etapas, você será capaz de criar e testar seus próprios scripts JavaScript e entender como eles interagem com o ambiente do navegador. Vamos começar!
 
 ## 4.1 Como Rodar um Script de JavaScript?
 
@@ -19,6 +20,7 @@ alert("Olá, mundo!");
 ```
 
 Nesta imagem, você pode ver como o arquivo ficou no meu editor de código:
+
 ![Conteúdo do arquivo meuScript.js](https://github.com/sabrinabm94/javascript/assets/17547039/ef2c95fe-978b-4114-8132-df0560fcea63)
 
 **O que é o alert?**
@@ -26,7 +28,6 @@ O `alert` no JavaScript é uma função embutida que exibe uma caixa de diálogo
 O usuário precisa clicar em "OK" para fechar a caixa de diálogo. É uma maneira simples de interagir com o usuário e fornecer feedback em tempo real em um site ou aplicativo web.
 
 Vamos utilizar o `alert` no nosso exemplo pois fica mais fácil identificar se nosso script funcionou.
-
 
 ### 4.1.2 - Criando um arquivo HTML
 
