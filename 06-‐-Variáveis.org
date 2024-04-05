@@ -215,7 +215,7 @@ let isRaining = false;
 if (hasCoffee && isRaining) {
     console.log("Vou ficar em casa e aproveitar uma xícara de café enquanto escuto a chuva.");
 } else if (hasCoffee && !isRaining) { 
-//Verifica se tem café mas não está chovendo
+// Verifica se tem café mas não está chovendo
     console.log("Vou sair para tomar um café ao ar livre.");
 } else if (!hasCoffee && isRaining) { 
 // Verifica se não tem café mas está chovendo
