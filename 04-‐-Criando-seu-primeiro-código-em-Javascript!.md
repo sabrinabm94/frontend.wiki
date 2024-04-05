@@ -67,7 +67,7 @@ O navegador abrirá o arquivo HTML e executará o script JavaScript contido nele
 
 Uma vez que o navegador executa o script JavaScript, você verá o resultado da execução. No nosso exemplo simples, você verá uma caixa de diálogo com a mensagem "Olá, mundo!". Isso acontece porque o código JavaScript instrui o navegador a exibir essa mensagem usando o comando `alert()`. 
 
-## Interagindo com o JavaScript no navegador:
+## 4.2 Interagindo com o JavaScript no navegador:
 Essa é apenas uma das muitas maneiras pelas quais o JavaScript pode interagir com o navegador. Ele pode ser usado para manipular elementos HTML, responder a eventos do usuário, fazer requisições para servidores web, entre outras coisas.
 
 No próximo capítulo, exploraremos diversas maneiras de mostrar mensagens ao usuário usando JavaScript. Desde simples alertas para os usuários até registros de mensagens para auxiliar no seu desenvolvimento. Não perca!
