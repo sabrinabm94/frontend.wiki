@@ -98,9 +98,7 @@ Aqui está uma tabela comparativa entre Callback, Promise e Observable:
 | **Manuseio de múltiplos valores** | Não adequado para múltiplos valores       | Adequado para uma única resolução        | Adequado para múltiplos valores ao longo do tempo |
 | **Encadeamento**               | Tendência ao callback hell                 | Encadeamento claro e legível             | Encadeamento claro e legível            |
 | **Tratamento de erros**        | Propenso a erros e dificuldade de tratamento | Possui mecanismo integrado para tratamento de erros | Possui mecanismo integrado para tratamento de erros |
-| **Popularidade**               | Menos utilizado com a introdução de Promises | Amplamente
-
- utilizado                      | Crescendo em popularidade                |
+| **Popularidade**               | Menos utilizado com a introdução de Promises | Amplamente utilizado                      | Crescendo em popularidade                |
 
 
 Neste artigo, exploramos várias maneiras de lidar com assincronismo em JavaScript, incluindo callbacks, Promises, Observables e o framework RxJS. Cada uma dessas técnicas tem suas próprias vantagens e situações de uso adequadas. 
