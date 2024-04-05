@@ -49,7 +49,6 @@ const fruits = ["apple", "banana", "cherry"];
 fruits.forEach(function(fruit) {
   console.log(fruit);
 });
-
 // Saída: Apple, Banana, Cherry
 ```
 Aqui trabalhamos com o loop `for each` na mesma listagem de strings do exemplo anterior, obtendo o resultado de cada um de seus valores impressos no console.
