@@ -26,6 +26,8 @@ while (i < fruits.length) {
   i++;
 }
 // Saída: Apple, Banana, Cherry
+```
+
 Aqui utilizamos o loop `while` para iterar sobre um array de strings, similar ao anterior feito com `for`, entanto aqui não temos o número do índice para apresentar.
 
 Um ponto importante é cuidar para não criar **loops infinitos**, que podem continuar rodando indefinidamente e causar problemas de performance no código, como no exemplo abaixo.
