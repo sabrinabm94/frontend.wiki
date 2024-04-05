@@ -101,10 +101,10 @@ Aqui está uma tabela comparativa entre Callback, Promise e Observable:
 | **Popularidade**               | Menos utilizado com a introdução de Promises | Amplamente utilizado                      | Crescendo em popularidade                |
 
 
-Neste artigo, exploramos várias maneiras de lidar com assincronismo em JavaScript, incluindo callbacks, Promises, Observables e o framework RxJS. Cada uma dessas técnicas tem suas próprias vantagens e situações de uso adequadas. 
+Aqui aprendemos as várias maneiras de lidar com assincronismo em JavaScript, incluindo callbacks, Promises, Observables e o framework RxJS. Cada uma dessas técnicas tem suas próprias vantagens e situações de uso adequadas. 
 Callbacks são úteis para tarefas simples, mas podem levar ao callback hell em casos mais complexos. 
 Promises fornecem uma maneira mais limpa de lidar com operações assíncronas e são amplamente utilizadas na prática. 
 Observables são ideais para lidar com fluxos de dados contínuos e podem ser especialmente úteis em aplicativos web complexos. 
 Com o RxJS, você pode levar a programação reativa a um nível totalmente novo, manipulando fluxos de dados de maneira eficiente e declarativa.
 
-Esperamos que este artigo tenha sido útil para você entender melhor como trabalhar com assincronismo no JavaScript e como escolher a abordagem certa para suas necessidades de programação. Obrigada por ler!
+Esperamos que este capítulo tenha sido útil para você entender melhor como trabalhar com assincronismo no JavaScript e como escolher a abordagem certa para suas necessidades de programação. 
