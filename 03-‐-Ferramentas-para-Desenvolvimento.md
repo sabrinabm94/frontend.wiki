@@ -2,7 +2,7 @@
 
 No mundo do desenvolvimento de software em JavaScript, ferramentas adequadas desempenham um papel crucial. Neste terceiro capítulo, exploraremos dois componentes essenciais: os editores de código e as ferramentas de desenvolvedor dos navegadores.
 
-## 3.1cEditores de Código
+## 3.1 Editores de Código
 
 Os editores de código são a base do processo de desenvolvimento de software em JavaScript. Eles oferecem um ambiente onde os desenvolvedores podem escrever, editar e depurar seu código de maneira eficiente. Um dos editores mais populares entre os desenvolvedores de JavaScript é o Visual Studio Code (VS Code).
 
