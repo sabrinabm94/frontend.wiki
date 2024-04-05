@@ -73,6 +73,8 @@ function loadData() {
 
 Os Observables são uma forma mais avançada de lidar com assincronismo em JavaScript, introduzidos pelo framework RxJS. Eles são úteis para lidar com fluxos de dados assíncronos que podem produzir múltiplos valores ao longo do tempo.
 
+O RxJS é um poderoso framework de programação reativa que implementa o padrão de Observables. Ele oferece uma ampla gama de operadores para manipular fluxos de dados de maneira eficiente e declarativa. Com o RxJS, você pode criar pipelines de dados complexos e reativos de uma forma fácil de entender e manter.
+
 ```javascript
 // Exemplo com Observables
 const observable = new Observable(observer => {
@@ -85,31 +87,9 @@ const observable = new Observable(observer => {
 observable.subscribe(value => console.log(value));
 ```
 
-- `new Observable(observer => { ... })`: Cria um Observable que emite valores ao longo do tempo. O construtor recebe uma função que é executada quando o Observable é inscrito.
-- `observer.next('Primeiro valor')`: Emite o valor 'Primeiro valor' para os observadores inscritos.
-- `observer.next('Segundo valor')`: Emite o valor 'Segundo valor' para os observadores inscritos após um atraso de 1000ms.
-- `observable.subscribe(value => console.log(value))`: Inscreve um observador para receber os valores emitidos pelo Observable. Cada valor emitido é passado para a função de retorno de chamada do inscrito, que neste caso apenas imprime os valores no console.
+Na função acima, serão emitidos valores de string de acordo com o tempo, e cada novo valor é passado por uma função que irá imprimir os seus resultados no console do navegador.
 
-### 13.5 Framework RxJS
-
-O RxJS é um poderoso framework de programação reativa que implementa o padrão de Observables. Ele oferece uma ampla gama de operadores para manipular fluxos de dados de maneira eficiente e declarativa. Com o RxJS, você pode criar pipelines de dados complexos e reativos de uma forma fácil de entender e manter.
-
-```javascript
-import { Observable, interval } from 'rxjs';
-import { take } from 'rxjs/operators';
-
-const observable = interval(1000).pipe(take(5));
-
-observable.subscribe({
-  next: value => console.log(value),
-  complete: () => console.log('Concluído!')
-});
-```
-
-- `const observable = interval(1000).pipe(take(5));`: Cria um Observable que emite um valor a cada segundo (1000ms) e é limitado a emitir apenas 5 valores.
-- `observable.subscribe({ next: value => console.log(value), complete: () => console.log('Concluído!') });`: Inscreve um observador para receber os valores emitidos pelo Observable. Cada valor emitido é passado para a função de retorno de chamada do inscrito, que neste caso apenas imprime os valores no console. Quando o Observable é concluído (após emitir 5 valores), a função `complete` é chamada.
-
-### Comparação entre Callback, Promise e Observable
+### 13.5 Comparação entre Callback, Promise e Observable
 
 Aqui está uma tabela comparativa entre Callback, Promise e Observable:
 
