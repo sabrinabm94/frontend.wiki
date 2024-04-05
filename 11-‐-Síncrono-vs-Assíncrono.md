@@ -41,4 +41,12 @@ console.log('Fim do programa.');
 
 Neste exemplo, a função `asyncTask` é executada de forma assíncrona usando `setTimeout`. O programa não espera pela conclusão dessa função e continua a executar, imprimindo "Fim do programa." no console imediatamente após chamar `asyncTask`.
 
-No próximo capítulo, vamos explorar ainda mais como lidar com funções assíncronas em JavaScript.
+|                    | Sincronismo                               | Assincronismo                                    |
+|--------------------|--------------------------------------------|--------------------------------------------------|
+| **Definição**      | Execução sequencial, uma operação após a outra. | Execução simultânea de várias operações.         |
+| **Bloqueio de Thread** | Bloqueia a execução do código até que a operação atual seja concluída. | Não bloqueia a execução do código enquanto aguarda a conclusão de uma operação. |
+| **Exemplo**        | Chamadas de função síncronas, loops for, operações de leitura e escrita de arquivos bloqueantes. | Requisições de rede, manipulação de eventos, operações de I/O não bloqueantes. |
+| **Desempenho**     | Geralmente mais rápido para operações simples, mas pode ser lento para operações bloqueantes. | Mais eficiente para operações de I/O, não bloqueia a thread principal, melhorando a responsividade do aplicativo. |
+| **Conclusão de Tarefas** | A próxima tarefa só começa quando a anterior é concluída. | As tarefas podem ser executadas em paralelo, sem esperar pela conclusão da anterior. |
+
+No próximo capítulo, vamos explorar ainda mais sosbre funções assíncronas em JavaScript.
