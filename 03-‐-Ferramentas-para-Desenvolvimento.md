@@ -1,12 +1,12 @@
-# Ferramentas para Desenvolvimento com JavaScript
+# 3 - Ferramentas para Desenvolvimento com JavaScript
 
 No mundo do desenvolvimento de software em JavaScript, ferramentas adequadas desempenham um papel crucial. Neste terceiro capítulo, exploraremos dois componentes essenciais: os editores de código e as ferramentas de desenvolvedor dos navegadores.
 
-## Editores de Código
+## 3.1cEditores de Código
 
 Os editores de código são a base do processo de desenvolvimento de software em JavaScript. Eles oferecem um ambiente onde os desenvolvedores podem escrever, editar e depurar seu código de maneira eficiente. Um dos editores mais populares entre os desenvolvedores de JavaScript é o Visual Studio Code (VS Code).
 
-### Visual Studio Code (VS Code)
+### 3.1.1 Visual Studio Code (VS Code)
 
 O Visual Studio Code é um editor de código leve e altamente personalizável, amplamente adotado pela comunidade de desenvolvedores de JavaScript. Ele oferece suporte robusto para JavaScript e uma vasta gama de extensões que podem aumentar a produtividade do desenvolvedor.
 
@@ -14,7 +14,7 @@ Você pode baixar o Visual Studio Code gratuitamente no [site oficial](https://c
 
 Embora o Visual Studio Code seja uma escolha popular, existem outras opções disponíveis, como Sublime Text, Atom e WebStorm. Cada editor possui recursos avançados de edição, personalização e integração com ferramentas de desenvolvimento, permitindo que os desenvolvedores encontrem a ferramenta que melhor se adapta às suas necessidades e preferências.
 
-## Ferramentas de Desenvolvedor dos Navegadores
+## 3.2 Ferramentas de Desenvolvedor dos Navegadores
 
 As ferramentas de desenvolvedor dos navegadores são fundamentais para os desenvolvedores de JavaScript, oferecendo uma maneira conveniente de inspecionar, depurar e otimizar o código de uma página web.
 
