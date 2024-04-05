@@ -8,8 +8,35 @@ Quando falamos sobre assincronismo em JavaScript, estamos nos referindo à capac
 
 ### 13.2 Callback e Callback Hell
 
+Aqui está o texto atualizado com um exemplo de callback executado corretamente e separado do conteúdo relacionado ao callback hell:
+
+## 13.2 Callback
+
 Uma das maneiras mais antigas de lidar com tarefas assíncronas em JavaScript é usando callbacks. Um callback é uma função que é passada como argumento para outra função e é chamada quando uma determinada operação é concluída. No entanto, o uso excessivo de callbacks pode levar a uma situação conhecida como "callback hell", onde várias chamadas de retorno aninhadas tornam o código difícil de ler e dar manutenção.
 
+```javascript
+// Função que carrega dados do usuário usando um callback
+function loadUserData(callback) {
+    // Simulação de uma operação assíncrona para obter dados do usuário
+    setTimeout(() => {
+        const userData = { id: 1, name: 'John Doe' };
+        // Chamada do callback com os dados do usuário
+        callback(userData);
+    }, 1000);
+}
+
+// Função de callback para processar os dados do usuário
+function processData(userData) {
+    console.log('Dados do usuário processados:', userData);
+}
+
+// Chamada da função para carregar os dados do usuário
+loadUserData(processData);
+```
+
+No exemplo acima, a função `loadUserData` recebe um callback como argumento e simula uma operação assíncrona para obter os dados do usuário. Após obter os dados, ela chama o callback com os dados do usuário como argumento.
+
+### 13.2.1 Callback hell
 ```javascript
 // Exemplo de Callback Hell
 function loadUserData(callback) {
@@ -22,6 +49,8 @@ function loadUserData(callback) {
     });
 }
 ```
+
+No exemplo acima, várias chamadas de função assíncrona estão aninhadas umas nas outras, resultando em uma estrutura conhecida como "callback hell". Isso torna o código difícil de ler e dar manutenção, especialmente à medida que mais operações são adicionadas.
 
 ### 13.3 Promises
 
