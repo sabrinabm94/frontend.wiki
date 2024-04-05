@@ -6,10 +6,6 @@ Aqui vamos aprender mais sobre a execução do assincronismo em JavaScript, disc
 
 Quando falamos sobre assincronismo em JavaScript, estamos nos referindo à capacidade do JavaScript de executar várias tarefas ao mesmo tempo, sem esperar que uma tarefa seja concluída antes de iniciar outra. 
 
-### 13.2 Callback e Callback Hell
-
-Aqui está o texto atualizado com um exemplo de callback executado corretamente e separado do conteúdo relacionado ao callback hell:
-
 ## 13.2 Callback
 
 Uma das maneiras mais antigas de lidar com tarefas assíncronas em JavaScript é usando callbacks. Um callback é uma função que é passada como argumento para outra função e é chamada quando uma determinada operação é concluída. No entanto, o uso excessivo de callbacks pode levar a uma situação conhecida como "callback hell", onde várias chamadas de retorno aninhadas tornam o código difícil de ler e dar manutenção.
