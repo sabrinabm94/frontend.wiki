@@ -36,10 +36,9 @@ O `console.warn` é semelhante ao `console.log`, mas é usado especificamente pa
 ```javascript
 const age = 15;
 if (age < 18) {
-  console.warn("Atenção: O usuário é menor de idade. Alguns recursos podem estar indisponíveis."); 
+  console.warn("Atenção: O usuário é menor de idade."); 
 //É acionado se a idade do usuário for menor que 18 anos, 
-//alertando os desenvolvedores sobre a condição de menoridade 
-//do usuário e que alguns recursos podem estar indisponíveis para ele.
+//alertando os desenvolvedores sobre a condição de menoridade do usuário.
 }
 ```
 E o resultado no console do navegador fica o seguinte:
