@@ -6,8 +6,6 @@ Agora vamos explorar os operadores essenciais do JavaScript: aritméticos, de co
 
 Os operadores aritméticos são utilizados para realizar operações matemáticas em JavaScript, como adição, subtração, multiplicação, divisão e módulo.
 
-#### Exemplos de Uso:
-
 ```javascript
 let x = 10;
 let y = 5;
@@ -23,8 +21,6 @@ let rest = x % y;
 
 Os operadores de atribuição são usados para atribuir valores a variáveis, incluindo operadores abreviados que combinam atribuição com operações aritméticas.
 
-#### Exemplos de Uso:
-
 ```javascript
 let x = 10;
 x += 5; // x agora é igual a 15 (x = x + 5)
@@ -33,8 +29,6 @@ x += 5; // x agora é igual a 15 (x = x + 5)
 ## 7.3 Operadores de Comparação
 
 Os operadores de comparação são usados para comparar valores, retornando verdadeiro ou falso.
-
-#### Exemplos de Uso:
 
 ```javascript
 let age = 18;
@@ -48,8 +42,6 @@ console.log(age < 20);
 ## 7.4 Operadores Lógicos
 
 Os operadores lógicos são utilizados para combinar expressões condicionais.
-
-#### Exemplos de Uso:
 
 ```javascript
 let temperature = 25;
