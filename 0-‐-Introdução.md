@@ -8,8 +8,6 @@ Neste livro, exploraremos os principais tópicos relacionados ao JavaScript, des
 Ao longo deste livro, abordaremos de forma clara e simples cada conceito, fornecendo exemplos de código comentados para facilitar o entendimento, além de dicas e sugestões para aprimorar suas habilidades de programação em JavaScript. Vamos começar!
 
 # **Sumário**
-**Sumário**
-
 1. **JavaScript: A Linguagem da Web Moderna**
 
     1.1 Por que JavaScript é tão popular?
@@ -106,18 +104,76 @@ Ao longo deste livro, abordaremos de forma clara e simples cada conceito, fornec
             6.4.2. toLowerCase() e toUpperCase()
 
             6.4.3. charAt()
+
             6.4.4. indexOf() e lastIndexOf()
+
             6.4.5. slice()
+
             6.4.6. split()
+
             6.4.7. replace()
 
         6.5 Métodos auxiliares para boolean
 
+            6.5.1. toString()
+
+            6.5.2. valueOf()
+
+            6.5.3. Boolean()
+
+            6.5.4. Operadores Lógicos (&&, ||, !)
+
+            6.5.5. toPrecision()
+
         6.6 Métodos auxiliares para array
 
-        6.7 Métodos auxiliares para Object
+            6.6.1. push()
 
-        6.8 Métodos auxiliares para null e undefined
+            6.6.2. pop()
+
+            6.6.3. shift()
+
+            6.6.4. unshift()
+
+            6.6.5. splice()
+
+            6.6.6. concat()
+
+        6.7 - Métodos auxiliares para Object
+
+            6.7.1. Object.keys()
+
+            6.7.2. Object.values()
+
+            6.7.3. Object.entries()
+
+            6.7.4. Object.assign()
+
+            6.7.5. Object.hasOwnProperty()
+
+        6.8 - Métodos auxiliares para null e undefined
+
+            6.8.1. Comparação estrita (===)
+
+            6.8.2. Operadores
+
+                6.8.2.1. Operador de coalescência nula (??)
+
+                6.8.2.2. Operador ternário
+
+            6.8.3. Função de verificação personalizada
+
+            6.8.4 Diferença entre o Undefined e Null
+
+                6.8.4.1 O que é null?
+
+                6.8.4.2 O que é undefined?
+
+                6.8.4.3 Quando usar null?
+
+                6.8.4.4 Quando usar undefined?
+
+                6.8.4.5 Principais diferenças entre null e undefined
 
 7. **Operadores em Javascript**
 
