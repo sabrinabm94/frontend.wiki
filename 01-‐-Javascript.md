@@ -1,8 +1,8 @@
-# JavaScript: A Linguagem da Web Moderna
+# 1 - JavaScript: A Linguagem da Web Moderna
 
 Bem-vindo ao emocionante mundo do JavaScript, a linguagem que transforma a web em um lugar mais interativo e dinâmico! Neste primeiro capítulo, vamos explorar o que torna o JavaScript tão popular e por que ele desempenha um papel tão vital na criação de páginas web modernas.
 
-## Por que JavaScript é tão popular?
+## 1.1 Por que JavaScript é tão popular?
 
 JavaScript, originalmente denominado **EcmaScript**, é uma linguagem de programação de alto nível que desempenha um papel fundamental na criação de páginas web, juntamente com HTML e CSS. Seu nome correto é EcmaScript, derivado do nome da organização internacional Ecma International, que define os padrões para a linguagem.
 
@@ -20,7 +20,7 @@ O JavaScript possui uma comunidade extremamente ativa de desenvolvedores, que co
 
 JavaScript é uma linguagem versátil e flexível, permitindo o desenvolvimento de uma ampla variedade de aplicativos, desde simples scripts até aplicativos de grande escala. Sua sintaxe é fácil de aprender para iniciantes, mas também oferece recursos avançados para desenvolvedores experientes.
 
-## Características da Linguagem
+## 1.2 Características da Linguagem
 
 JavaScript possui tipagem dinâmica e fraca, o que significa que as variáveis podem mudar de tipo durante a execução do programa e não requerem uma tipagem estrita. Além disso, é sensível a maiúsculas e minúsculas, e o uso de ponto e vírgula no final das linhas é opcional.
 
@@ -46,7 +46,7 @@ console.log(Number); // Erro: Uncaught ReferenceError: Number is not defined
 // Correção: Use o mesmo nome de variável definido anteriormente, neste caso, 'number' e não 'Number'
 ```
 
-## Importância do JavaScript para a Web
+## 1.3 Importância do JavaScript para a web
 
 Desde sua criação por Brendan Eich em 1995, o JavaScript evoluiu significativamente, tornando-se a linguagem de programação mais popular do mundo, especialmente devido à sua execução nos navegadores da web sem a necessidade de um setup adicional.
 
