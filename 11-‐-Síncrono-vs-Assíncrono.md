@@ -41,6 +41,8 @@ console.log('Fim do programa.');
 
 Neste exemplo, a função `asyncTask` é executada de forma assíncrona usando `setTimeout`. O programa não espera pela conclusão dessa função e continua a executar, imprimindo "Fim do programa." no console imediatamente após chamar `asyncTask`.
 
+## 11.3 Síncrono vs Assíncrono
+
 |                    | Sincronismo                               | Assincronismo                                    |
 |--------------------|--------------------------------------------|--------------------------------------------------|
 | **Definição**      | Execução sequencial, uma operação após a outra. | Execução simultânea de várias operações.         |
