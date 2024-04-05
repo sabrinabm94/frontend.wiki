@@ -51,4 +51,4 @@ Neste exemplo, a função `asyncTask` é executada de forma assíncrona usando `
 | **Desempenho**     | Geralmente mais rápido para operações simples, mas pode ser lento para operações bloqueantes. | Mais eficiente para operações de I/O, não bloqueia a thread principal, melhorando a responsividade do aplicativo. |
 | **Conclusão de Tarefas** | A próxima tarefa só começa quando a anterior é concluída. | As tarefas podem ser executadas em paralelo, sem esperar pela conclusão da anterior. |
 
-No próximo capítulo, vamos explorar ainda mais sosbre funções assíncronas em JavaScript.
+Espero que tenha ficado claro o conceito de sincronismo/assincronismo para o Javascript. No próximo capítulo, vamos explorar ainda mais sobre funções assíncronas em JavaScript.
