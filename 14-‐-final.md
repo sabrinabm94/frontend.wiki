@@ -20,3 +20,16 @@ Neste próximo livro, exploraremos tópicos mais complexos e desafiadores, inclu
 Com os melhores cumprimentos,
 
 Sabrina Boing Moreira, a autora.
+
+---
+# Sobre a Autora
+
+Sabrina Boing Moreira é uma desenvolvedora web que adora criação de soluções inovadoras. Formada em Engenharia de Software pela UNIVILLE - Universidade da Região de Joinville em 2020, Sabrina mergulhou no mundo do desenvolvimento web em 2016 e desde então tem deixado sua marca em uma variedade de projetos.
+
+Com uma experiência abrangente em tecnologias de front-end, incluindo JavaScript, jQuery, Angular e React, Sabrina tem sido uma força motriz por trás de inúmeras iniciativas de sucesso. Em 2019 e 2020, ela liderou o desenvolvimento de um projeto em Angular para a Secretaria de Saúde de Joinville, o FASUS, desempenhando um papel crucial na estruturação do front-end deste projeto.
+
+Sabrina também possui experiência em análise funcional, trabalhando como analista funcional em 2021. Nesse papel, ela liderou projetos de customização e evolução de softwares legados, gerenciando eficazmente as comunicações entre os clientes e os desenvolvedores, coordenando entregas e conduzindo treinamentos.
+
+Ao longo dos anos, Sabrina desenvolveu uma forte aptidão para o trabalho remoto e está familiarizada com metodologias ágeis e sistemas de controle de versão como Git. Seu GitHub é uma coleção de projetos pessoais e artigos que cria pensando no compartilhamento de conhecimento.
+
+Conecte-se com Sabrina no [LinkedIn](https://www.linkedin.com/in/sabrinabm94/) ou entre em contato pelo e-mail sabrinabm94@gmail.com para saber mais sobre seus projetos.
