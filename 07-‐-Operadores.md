@@ -1,4 +1,4 @@
-# 7 - Operadores
+# 7 - Operadores em Javascript
 
 Agora vamos explorar os operadores essenciais do JavaScript: aritméticos, de comparação e lógicos. Os aritméticos realizam operações como adição, subtração, multiplicação e divisão. Os de comparação comparam valores, retornando verdadeiro ou falso. E os lógicos combinam expressões condicionais para tomada de decisões. 
 
