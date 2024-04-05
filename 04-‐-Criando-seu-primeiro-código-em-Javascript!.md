@@ -1,14 +1,14 @@
-# Criando seu primeiro código em Javascript!
+# 4 - Criando seu primeiro código em Javascript!
 
 Neste capítulo, vamos explorar o processo de como rodar um script de JavaScript em um navegador web. Vou guiá-lo através de três passos simples, desde a criação do arquivo JavaScript até a execução do script no navegador. Ao seguir essas etapas, você será capaz de criar e testar seus próprios scripts JavaScript e entender como eles interagem com o ambiente do navegador. Vamos começar!
 
-## Como Rodar um Script de JavaScript?
+## 4.1 Como Rodar um Script de JavaScript?
 
 Para rodar um script JavaScript, primeiro, você precisa criar um arquivo contendo o código JavaScript desejado. Em seguida, é necessário ter um arquivo HTML para incluir o script JavaScript e visualizar o resultado no navegador. Depois de criar esses arquivos, você pode abrir o arquivo HTML em seu navegador favorito para executar o script JavaScript e interagir com ele.
 
 Mas fique tranquilo, que vou explicar tudo isso em três passos simples.
 
-### 1 - Criando um arquivo JavaScript:
+### 4.1.1 - Criando um arquivo JavaScript:
 
 Primeiro, você precisa ter um arquivo contendo o código JavaScript que deseja executar. Você pode criar um novo arquivo de texto simples usando o Bloco de Notas ou qualquer editor de texto que preferir. 
 
@@ -28,7 +28,7 @@ O usuário precisa clicar em "OK" para fechar a caixa de diálogo. É uma maneir
 Vamos utilizar o `alert` no nosso exemplo pois fica mais fácil identificar se nosso script funcionou.
 
 
-### 2 - Criando um arquivo HTML:
+### 4.1.2 - Criando um arquivo HTML:
 
 Em seguida, você precisa criar um arquivo HTML para incluir o seu script JavaScript e visualizar o resultado no navegador. Você também pode fazer isso usando um editor de texto simples. Crie um novo arquivo chamado `index.html` e adicione o seguinte código:
 
@@ -55,7 +55,7 @@ Um ponto crucial é utilizar o `defer` na chamada dos arquivos JS, pois o `defer
 Isso resulta em uma experiência mais rápida para o usuário, pois o conteúdo da página é exibido mais rapidamente, e o script é executado apenas após o HTML ser totalmente processado, diminuindo aquela sensação da página estar carregando.
 
 
-### 3 - Abrindo o arquivo HTML no navegador:
+### 4.1.3 - Abrindo o arquivo HTML no navegador:
 
 Agora, basta abrir o arquivo `index.html` que você acabou de criar em seu navegador favorito. Para isso, vá até a pasta onde você salvou o arquivo, clique com o botão direito no arquivo `index.html` e selecione a opção "Abrir com" e, em seguida, escolha o navegador que deseja usar. 
 
