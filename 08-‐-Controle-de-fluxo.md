@@ -64,11 +64,11 @@ do {
 } while (number < 5);
 ```
 
-### 8.2.1 Interrupção e Continuação de Loops
+### 8.2.4 Interrupção e Continuação de Loops
 
 Às vezes, pode ser necessário interromper um loop ou pular para a próxima iteração com base em uma condição específica. Para isso, usamos as palavras-chave `break` e `continue`.
 
-#### 8.2.1.1 Break
+#### 8.2.4.1 Break
 
 ```javascript
 for (let i = 0; i < 10; i++) {
@@ -79,7 +79,7 @@ for (let i = 0; i < 10; i++) {
 }
 ```
 
-#### 8.2.1.2 Continue
+#### 8.2.4.2 Continue
 
 ```javascript
 for (let i = 0; i < 5; i++) {
