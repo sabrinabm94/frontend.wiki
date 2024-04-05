@@ -1,8 +1,8 @@
-# 11 - Síncrono vs Assíncrono no Javascript
+# 12 - Síncrono vs Assíncrono no Javascript
 
 Quando estamos falando sobre programação em JavaScript, é essencial compreender a diferença entre código síncrono e assíncrono. Vamos explicar esses conceitos e utilizar exemplos para facilitar o entendimento neste capítulo.
 
-## 11.1 Síncrono (Sync)
+## 12.1 Síncrono (Sync)
 
 Quando nos referimos a operações síncronas em JavaScript, estamos falando sobre tarefas que são realizadas em uma sequência linear, uma após a outra. Isso significa que o código espera pela conclusão de uma tarefa antes de prosseguir para a próxima.
 
@@ -21,7 +21,7 @@ console.log('Fim do programa.');
 
 Neste exemplo, a função `syncTask` é executada de forma síncrona. O programa aguarda a conclusão dessa função antes de imprimir "Fim do programa." no console. Isso acontece porque o JavaScript executa o código de maneira sequencial, de cima para baixo, uma função de cada vez.
 
-## 11.2 Assíncrono (Async)
+## 12.2 Assíncrono (Async)
 
 Por outro lado, as operações assíncronas não bloqueiam a execução do código enquanto aguardam a conclusão de uma tarefa. Em vez disso, o JavaScript continua executando outras operações e volta para lidar com o resultado da tarefa assíncrona quando estiver disponível. Vamos ver um exemplo:
 
@@ -41,7 +41,7 @@ console.log('Fim do programa.');
 
 Neste exemplo, a função `asyncTask` é executada de forma assíncrona usando `setTimeout`. O programa não espera pela conclusão dessa função e continua a executar, imprimindo "Fim do programa." no console imediatamente após chamar `asyncTask`.
 
-## 11.3 Síncrono vs Assíncrono
+## 12.3 Síncrono vs Assíncrono
 
 |                    | Sincronismo                               | Assincronismo                                    |
 |--------------------|--------------------------------------------|--------------------------------------------------|
