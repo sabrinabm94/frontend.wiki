@@ -8,7 +8,8 @@ Neste capítulo, exploraremos algumas das formas mais comuns de transmitir mensa
 Como vimos com o exemplo do nosso primeiro código em Javascript no capítulo anterior, o alert é uma função que exibe uma caixa de diálogo na tela do navegador com uma mensagem específica. 
 
 ```javascript
-alert("Olá, mundo!"); //Exibirá uma caixa de diálogo com a mensagem "Olá, mundo!".
+alert("Olá, mundo!"); 
+//Exibirá uma caixa de diálogo com a mensagem "Olá, mundo!".
 ````
 
 É útil quando você precisa chamar a atenção do usuário de forma imediata, como para exibir mensagens de boas-vindas, notificações importantes ou solicitar uma ação específica do usuário. No entanto, seu uso excessivo pode ser intrusivo e perturbar a experiência do usuário.
@@ -20,7 +21,8 @@ Ele é frequentemente usado para depuração e exibição de valores de variáve
 
 ```javascript
 let mensagem = "Esta é uma mensagem de log.";
-console.log(mensagem); //Imprimirá a mensagem "Esta é uma mensagem de log." no console do navegador.
+console.log(mensagem); 
+//Imprimirá a mensagem "Esta é uma mensagem de log." no console do navegador.
 ```
 E o resultado no console do navegador fica o seguinte:
 
@@ -34,10 +36,14 @@ O `console.warn` é semelhante ao `console.log`, mas é usado especificamente pa
 ```javascript
 const age = 15;
 if (age < 18) {
-  console.warn("Atenção: O usuário é menor de idade. Alguns recursos podem estar indisponíveis."); //É acionado se a idade do usuário for menor que 18 anos, alertando os desenvolvedores sobre a condição de menoridade do usuário e que alguns recursos podem estar indisponíveis para ele.
+  console.warn("Atenção: O usuário é menor de idade. Alguns recursos podem estar indisponíveis."); 
+//É acionado se a idade do usuário for menor que 18 anos, 
+//alertando os desenvolvedores sobre a condição de menoridade 
+//do usuário e que alguns recursos podem estar indisponíveis para ele.
 }
 ```
 E o resultado no console do navegador fica o seguinte:
+
 ![Resultado do console.warn](https://github.com/sabrinabm94/javascript/assets/17547039/afa60f13-a8be-474d-aebf-f8e7bc214830)
 
 É utilizado para registrar avisos no console do navegador durante a execução de um programa JavaScript. Ele é especialmente útil para alertar os desenvolvedores sobre situações potencialmente problemáticas que podem não ser erros graves, mas ainda assim exigem atenção.
@@ -47,10 +53,12 @@ O `console.error` é semelhante ao `console.log` e o `console.warn`, mas é usad
 Isso é útil para destacar problemas ou falhas no código.
 
 ```javascript
-console.error("Ocorreu um erro durante a execução do programa."); //Isso exibirá uma mensagem de erro no console do navegador.
+console.error("Ocorreu um erro durante a execução do programa."); 
+//Isso exibirá uma mensagem de erro no console do navegador.
 ```
 
 E o resultado no console do navegador fica o seguinte:
+
 ![Resultado do console.error](https://github.com/sabrinabm94/javascript/assets/17547039/7329b8e9-7429-4e15-b1c2-67cdcffb81e3)
 
 É menos utilizado que o `console.log` mas importante para destacar erros críticos no código. Quando ocorre um erro não esperado, o `console.error` fornece uma maneira de registrar informações detalhadas sobre o erro no console do navegador, facilitando a identificação e resolução de problemas.
@@ -61,13 +69,14 @@ Além dessas formas, também podemos usar throw para lançar manualmente erros e
 ```javascript
 let x = 10;
 if (x > 5) {
-    throw new Error("O valor de x não pode ser maior que 5."); //Lançará um erro com a mensagem "O valor de x não pode ser maior que 5." se o valor de x for maior que 5.
+    throw new Error("O valor de x não pode ser maior que 5."); 
+//Lançará um erro com a mensagem "O valor de x não pode ser maior que 5." se o valor de x for maior que 5.
 }
 ```
 
 E o resultado no console do navegador fica o seguinte:
-![Resultado do throw](https://github.com/sabrinabm94/javascript/assets/17547039/2b2fbfb5-6bc1-45a2-a01a-22b35e31dcd3)
 
+![Resultado do throw](https://github.com/sabrinabm94/javascript/assets/17547039/2b2fbfb5-6bc1-45a2-a01a-22b35e31dcd3)
 
 É usado para lançar manualmente erros no JavaScript, interrompendo a execução normal do programa. Isso é útil quando você detecta uma condição de erro que requer uma ação específica ou quando deseja propagar um erro para ser tratado em um contexto superior. É comumente usado em situações em que o código não pode continuar executando devido a uma condição inesperada e o código deverá ter interrompido pela falta de alguma informação, por exemplo.
 
