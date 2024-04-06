@@ -33,16 +33,27 @@ Para selecionar elementos do DOM em JavaScript, podemos usar métodos como `getE
 ```javascript
 // Selecionar elemento por ID
 let container = document.getElementById("container");
+console.log(container);
+```
 
+```javascript
 // Selecionar elementos por classe
 let paragraphs = document.getElementsByClassName("paragraph");
+console.log(paragraphs);
 
+```javascript
 // Selecionar elementos por tag
 let headings = document.getElementsByTagName("h1");
+console.log(headings);
 
-// Selecionar elementos usando seletores CSS
+```javascript
+// Selecionar elementos usando seletores HTML - primeiro elemento
 let firstParagraph = document.querySelector("p");
+console.log(firstParagraph);
+
+```javascript
 let allParagraphs = document.querySelectorAll("p");
+console.log(allParagraphs);
 ```
 
 ## 11.4. Manipulação de elementos
