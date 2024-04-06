@@ -8,7 +8,8 @@ Uma função é um bloco de código reutilizável que executa uma tarefa especí
 function greet(name) {
   return "Olá, " + name + "!";
 }
-console.log(greet("Nerissa Spellman")); // Saída: "Olá, Nerissa Spellman!"
+console.log(greet("Nerissa Spellman")); 
+// Saída: "Olá, Nerissa Spellman!"
 ```
 
 Neste exemplo, a função `greet` recebe um parâmetro `name` e retorna uma saudação que é personalizada com o valor de string recebido pelo name ao ser chamada a função.
@@ -25,7 +26,8 @@ let person = {
     return "Olá, " + this.firstName + " " + this.lastName;
   }
 };
-console.log(person.greet()); Saída: "Olá, Nerissa Spellman!"
+console.log(person.greet()); 
+// Saída: "Olá, Nerissa Spellman!"
 ```
 
 O objeto `person` possui um método `greet` que retorna uma saudação personalizada com o nome `firstName` e sobrenome `lastName` armazenados no objeto.
