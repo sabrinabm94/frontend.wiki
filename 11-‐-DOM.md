@@ -35,12 +35,19 @@ Para selecionar elementos do DOM em JavaScript, podemos usar métodos como `getE
 let container = document.getElementById("container");
 console.log(container);
 ```
+E aqui vemos o resultado da seleção do `id container` do nosso arquivo index.html:
+
+<img width="1035" alt="Captura de Tela 2024-04-06 às 10 14 34" src="https://github.com/sabrinabm94/javascript/assets/17547039/603c144c-17c6-4e4b-90fe-106de86cb75c">
 
 ```javascript
 // Selecionar elementos por classe
 let paragraphs = document.getElementsByClassName("paragraph");
 console.log(paragraphs);
 ```
+
+<img width="1030" alt="Captura de Tela 2024-04-06 às 10 18 13" src="https://github.com/sabrinabm94/javascript/assets/17547039/a120de44-4f35-4d98-9eaf-530ed818921a">
+
+
 
 ```javascript
 // Selecionar elementos por tag
