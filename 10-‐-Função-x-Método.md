@@ -11,7 +11,7 @@ function greet(name) {
 console.log(greet("Nerissa Spellman")); // Saída: "Olá, Nerissa Spellman!"
 ```
 
-Neste exemplo, a função `greet` recebe um parâmetro `name` e retorna uma saudação personalizada com esse nome.
+Neste exemplo, a função `greet` recebe um parâmetro `name` e retorna uma saudação que é personalizada com o valor de string recebido pelo name ao ser chamada a função.
 
 ## 10.2 Método
 
@@ -28,7 +28,7 @@ let person = {
 console.log(person.greet()); Saída: "Olá, Nerissa Spellman!"
 ```
 
-Neste exemplo, o objeto `person` possui um método `greet` que retorna uma saudação personalizada com o nome e sobrenome armazenados no objeto.
+O objeto `person` possui um método `greet` que retorna uma saudação personalizada com o nome `firstName` e sobrenome `lastName` armazenados no objeto.
 
 | Funções | Métodos |
 | --- | --- |
