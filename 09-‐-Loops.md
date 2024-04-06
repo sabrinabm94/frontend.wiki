@@ -13,7 +13,7 @@ for (let i = 0; i < fruits.length; i++) {
 // Saída: Fruit 0: Apple, Fruit 1: Banana, Fruit 2: Cherry
 ```
 
-Esse loop `for` itera sobre um array de strings, exibindo cada string junto com seu índice no console.
+Esse loop `for` itera sobre um array de strings, baseado no valor da quantidade total de itens do array, identificado pela propriedade `length` e passando por todos os itens no raio de zero indicado no `i = 0`, até a quantidade máxima de itens do array, exibindo cada string junto com seu índice no console.
 
 ## 9.2 While
 O loop `while` é útil quando a duração do loop depende de uma condição dinâmica. Ele continua funcionando enquanto a condição for verdadeira.
@@ -28,9 +28,9 @@ while (i < fruits.length) {
 // Saída: Apple, Banana, Cherry
 ```
 
-Aqui utilizamos o loop `while` para iterar sobre um array de strings, similar ao anterior feito com `for`, entanto aqui não temos o número do índice para apresentar.
+Aqui utilizamos o loop `while` para iterar sobre um array de strings, similar ao anterior feito com `for`, entanto aqui não temos o número do índice para apresentar. Indicando novamente o indice começando com valor 0, `i = 0`, e passando por todos os itens da lista até o indice tomar o valor igual a quantidade máxima de itens do array em questão, indicado pela propriedade `length`.
 
-Um ponto importante é cuidar para não criar **loops infinitos**, que podem continuar rodando indefinidamente e causar problemas de performance no código, como no exemplo abaixo.
+Um ponto importante é atenção é não criar **loops infinitos**, que podem continuar rodando indefinidamente e causar problemas de performance no código, como no exemplo abaixo.
 
 ```javascript
 const i = 3;
@@ -51,7 +51,7 @@ fruits.forEach(function(fruit) {
 });
 // Saída: Apple, Banana, Cherry
 ```
-Aqui trabalhamos com o loop `for each` na mesma listagem de strings do exemplo anterior, obtendo o resultado de cada um de seus valores impressos no console.
+Aqui trabalhamos com o loop `for each` na mesma listagem de strings do exemplo anterior, obtendo o resultado de cada um de seus valores impressos no console. Neste caso o não é necessário indicar o valor do índice como sendo zero ou utilizar a propriedade `length` para controlar o loop, pois o `for each` já cuida desses pontos.
 
 ## 9.4 Break, Continue e Return
 O método `forEach` não suporta instruções de controle tradicionais como `break` ou `return`. No entanto, em loops tradicionais, `break` e `continue` são úteis para modificar o fluxo de execução.
