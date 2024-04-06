@@ -40,18 +40,22 @@ console.log(container);
 // Selecionar elementos por classe
 let paragraphs = document.getElementsByClassName("paragraph");
 console.log(paragraphs);
+```
 
 ```javascript
 // Selecionar elementos por tag
 let headings = document.getElementsByTagName("h1");
 console.log(headings);
+```
 
 ```javascript
 // Selecionar elementos usando seletores HTML - primeiro elemento
 let firstParagraph = document.querySelector("p");
 console.log(firstParagraph);
+```
 
 ```javascript
+// Selecionar elementos usando seletores HTML - lista de todos os elementos
 let allParagraphs = document.querySelectorAll("p");
 console.log(allParagraphs);
 ```
