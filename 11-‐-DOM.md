@@ -47,6 +47,9 @@ console.log(paragraphs);
 
 <img width="1030" alt="Captura de Tela 2024-04-06 às 10 18 13" src="https://github.com/sabrinabm94/javascript/assets/17547039/a120de44-4f35-4d98-9eaf-530ed818921a">
 
+E ao captar o elemento do paragrafo (p), conseguimos acesso a algumas informações importantes dele, como `classList`, um array com todas suas classes, localização na página com as propriedades `clientHeight`, `clientLeft`, `clientTop` e `clientWidth`, o valor do seu `id`, `innerText` que é o conteúdo do seu texto, entre outros: 
+
+<img width="350" alt="Captura de Tela 2024-04-07 às 09 19 58" src="https://github.com/sabrinabm94/javascript/assets/17547039/14cbcbf5-18a1-4382-a24d-0d3cd13f5e79">
 
 
 ```javascript
