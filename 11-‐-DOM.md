@@ -28,12 +28,12 @@ No exemplo acima, o nó raiz é o elemento `<html>`, e seus nós filhos são `<h
 
 ## 11.3. Seleção de elementos
 Em JavaScript, há várias formas de selecionar elementos no DOM (Document Object Model). Uma das formas mais comuns é usando métodos como `getElementById`, `getElementsByClassName` e `getElementsByTagName`, que retornam elementos com base em seus IDs, classes ou tags HTML, respectivamente. 
-Além disso, o método `querySelector` permite selecionar elementos com base em seletor html, enquanto `querySelectorAll` retorna todos os elementos que correspondem a um seletor CSS especificado. Vamos ver alguns exemplos abaixo.
+Além disso, o método `querySelector` permite selecionar elementos com base em seletor CSS, enquanto `querySelectorAll` retorna todos os elementos que correspondem a um seletor CSS especificado. Vamos ver alguns exemplos abaixo.
 
-### getElements
+### 11.3.1 getElements
 O método `getElements` é uma família de métodos usados para selecionar elementos do DOM (Document Object Model) com base em critérios específicos. Existem três variantes principais deste método: `getElementById`, `getElementsByClassName` e `getElementsByTagName`.
 
-#### getElementById
+#### 11.3.1.1 getElementById
 Este método seleciona um elemento com base no valor do atributo `id` fornecido. Como os IDs são únicos em um documento HTML, este método retorna apenas um único elemento, o que o torna ideal para selecionar um elemento específico.
 
 ```javascript
@@ -45,7 +45,7 @@ E aqui vemos o resultado da seleção do `id container` do nosso arquivo index.h
 
 <img width="1035" alt="Resultado do getElementsById" src="https://github.com/sabrinabm94/javascript/assets/17547039/603c144c-17c6-4e4b-90fe-106de86cb75c">
 
-#### getElementsByClassName
+#### 11.3.1.2 getElementsByClassName
 Este método seleciona todos os elementos que possuem a classe CSS especificada. Ele retorna uma coleção HTML de elementos, permitindo selecionar múltiplos elementos com a mesma classe.
 
 ```javascript
@@ -56,14 +56,14 @@ console.log(paragraphs);
 
 <img width="1030" alt="Resultado o getElementsByClassName" src="https://github.com/sabrinabm94/javascript/assets/17547039/a120de44-4f35-4d98-9eaf-530ed818921a">
 
-E ao captar o elemento do paragrafo (p), conseguimos acesso a algumas informações importantes desta tag html, como `classList`, um array com todas suas classes, localização na página com as propriedades `clientHeight`, `clientLeft`, `clientTop` e `clientWidth`, o valor do seu `id`, `innerText` que é o conteúdo do seu texto desta tag, entre outros: 
+E ao captar o elemento do paragrafo (p), conseguimos acesso a algumas informações importantes desta tag HTML, como `classList`, um array com todas suas classes, localização na página com as propriedades `clientHeight`, `clientLeft`, `clientTop` e `clientWidth`, o valor do seu `id`, `innerText` que é o conteúdo do seu texto desta tag, entre outros: 
 
 <img width="350" alt="Propriedades da tag p selecionada" src="https://github.com/sabrinabm94/javascript/assets/17547039/14cbcbf5-18a1-4382-a24d-0d3cd13f5e79">
 
-Com essas informações do elemento, podemos alterar o seu conteúdo de texto ou até mesmo, criar novos elementos filhos para esse elemento html, como também, modificar as informações deste elemento, deletar informações ou deletar até mesmo esse elemento desta página. 
+Com essas informações do elemento, podemos alterar o seu conteúdo de texto ou até mesmo, criar novos elementos filhos para esse elemento, como também, modificar as informações deste elemento, deletar informações ou deletar até mesmo esse elemento desta página. 
 Vou mostrar mais sobre a manipulação dos elementos do DOM ao decorrer desse capítulo.
 
-#### getElementsByTagName
+#### 11.3.1.3 getElementsByTagName
 Este método seleciona todos os elementos com a tag HTML especificada. Ele também retorna uma coleção HTML de elementos, possibilitando a seleção de todos os elementos de um determinado tipo, como `<div>`, `<p>`, `<span>`, entre outros.
 
 ```javascript
@@ -72,25 +72,33 @@ let headings = document.getElementsByTagName("h1");
 console.log(headings);
 ```
 
-O resultado da seleção por tag retorna uma listagem de elementos html `h1`, como no exemplo só temos um elemento `h1` na página, será retornada uma lista com somente um valor, e dentro dela, terá todas as propriedades do titulo da página.
+O resultado da seleção por tag retorna uma listagem de elementos HTML `h1`, como no exemplo só temos um elemento `h1` na página, será retornada uma lista com somente um valor, e dentro dela, terá todas as propriedades do titulo da página.
 
 <img width="935" alt="Resultado do getElementsByTagName" src="https://github.com/sabrinabm94/javascript/assets/17547039/01479632-9f50-45d3-b2a3-c195ad7c2f15">
 
-### querySelector
+### 11.3.2 querySelector
+O querySelector é um método em JavaScript que oferece uma maneira flexível e poderosa de selecionar elementos no DOM (Document Object Model) com base em seletores CSS. 
+
+#### 11.3.2.1 querySelector
+O `querySelector` retorna o primeiro elemento dentro do documento que corresponde a um determinado seletor CSS. Ele retorna apenas o primeiro elemento que corresponde ao seletor especificado.
+
 ```javascript
-// Selecionar elementos usando seletores HTML - mostra o primeiro elemento encontrado
+// Selecionar elementos usando seletores CSS - mostra o primeiro elemento encontrado
 let firstParagraph = document.querySelector("p");
 console.log(firstParagraph);
 ```
 
-Utilizando o `querySelector` para fazer a seleção de um paragrafo na página, temos o retorno da tag `p` desejada, caso tivesse mais de um parágrafo nesse documento html ou seja, múltiplas tags `p`, teríamos como resultado somente um elemento, que seria a primeira tag `p` encontrada. 
+No exemplo acima utilizamos o `querySelector` para fazer a seleção de um paragrafo na página, temos o retorno da tag `p` desejada, caso tivesse mais de um parágrafo nesse documento HTML ou seja, múltiplas tags `p`, teríamos como resultado somente um elemento, que seria a primeira tag `p` encontrada. 
 
 <img width="925" alt="Captura de Tela 2024-04-08 às 11 16 48" src="https://github.com/sabrinabm94/javascript/assets/17547039/46d5c375-500a-4968-82d9-d10e9040d78e">
 
 Por isso para selecionar muitos elementos com a mesma tag, ou até, a mesma classe, devemos usar o `querySelectAll`.
 
+#### 11.3.2.2 querySelectorAll
+Já o método `querySelectorAll` retorna todos os elementos dentro do documento que correspondem a um determinado seletor CSS, como uma NodeList contendo todos os elementos que correspondem ao seletor especificado encontrados nesse documento HTML.
+
 ```javascript
-// Selecionar elementos usando seletores HTML - lista de todos os elementos encontrados
+// Selecionar elementos usando seletores CSS - lista de todos os elementos encontrados
 let allParagraphs = document.querySelectorAll("p");
 console.log(allParagraphs);
 ```
