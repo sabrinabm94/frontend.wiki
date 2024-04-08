@@ -77,7 +77,7 @@ O resultado da seleção por tag retorna uma listagem de elementos HTML `h1`, co
 <img width="935" alt="Resultado do getElementsByTagName" src="https://github.com/sabrinabm94/javascript/assets/17547039/01479632-9f50-45d3-b2a3-c195ad7c2f15">
 
 ### 11.3.2 querySelector
-O querySelector é um método em JavaScript que oferece uma maneira flexível e poderosa de selecionar elementos no DOM (Document Object Model) com base em seletores CSS. 
+O `querySelector` é um método em JavaScript que oferece uma maneira flexível e poderosa de selecionar elementos no DOM (Document Object Model) com base em seletores CSS. 
 
 #### 11.3.2.1 querySelector
 O `querySelector` retorna o primeiro elemento dentro do documento que corresponde a um determinado seletor CSS. Ele retorna apenas o primeiro elemento que corresponde ao seletor especificado.
@@ -103,7 +103,7 @@ let allParagraphs = document.querySelectorAll("p");
 console.log(allParagraphs);
 ```
 
-Já seleção com o `querySelectorAll` temos como resultado uma listagem com todas as tags `p` encontradas na página, como só existe um desse elemento, temos somente uma tag listada no index 0 da listagem de seleção. 
+Na seleção com o `querySelectorAll` temos como resultado uma listagem com todas as tags `p` encontradas na página, como só existe um desse elemento, temos somente uma tag listada no index 0 da listagem de seleção. 
 
 <img width="926" alt="Captura de Tela 2024-04-08 às 11 25 55" src="https://github.com/sabrinabm94/javascript/assets/17547039/7097f05a-6e23-4800-81f2-d4612b7a8a6b">
 
