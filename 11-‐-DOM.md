@@ -28,6 +28,7 @@ No exemplo acima, o nó raiz é o elemento `<html>`, e seus nós filhos são `<h
 
 ## 11.3. Seleção de elementos
 
+### getElements
 Para selecionar elementos do DOM em JavaScript, podemos usar métodos como `getElementById`, `getElementsByClassName`, `getElementsByTagName`, `querySelector` e `querySelectorAll`.
 
 ```javascript
@@ -47,12 +48,12 @@ console.log(paragraphs);
 
 <img width="1030" alt="Captura de Tela 2024-04-06 às 10 18 13" src="https://github.com/sabrinabm94/javascript/assets/17547039/a120de44-4f35-4d98-9eaf-530ed818921a">
 
-E ao captar o elemento do paragrafo (p), conseguimos acesso a algumas informações importantes dele, como `classList`, um array com todas suas classes, localização na página com as propriedades `clientHeight`, `clientLeft`, `clientTop` e `clientWidth`, o valor do seu `id`, `innerText` que é o conteúdo do seu texto desta tag html, entre outros: 
+E ao captar o elemento do paragrafo (p), conseguimos acesso a algumas informações importantes desta tag html, como `classList`, um array com todas suas classes, localização na página com as propriedades `clientHeight`, `clientLeft`, `clientTop` e `clientWidth`, o valor do seu `id`, `innerText` que é o conteúdo do seu texto desta tag, entre outros: 
 
 <img width="350" alt="Captura de Tela 2024-04-07 às 09 19 58" src="https://github.com/sabrinabm94/javascript/assets/17547039/14cbcbf5-18a1-4382-a24d-0d3cd13f5e79">
 
-Com essas informações do elemento, podemos alterar o seu conteúdo de texto ou até mesmo, criar novos elementos filhos para esse elemento html, como também, modificar as informações deste elemento, deletar ou deletar até mesmo esse elemento. 
-Vou mostrar mais sobre isso ao decorrer desse capítulo.
+Com essas informações do elemento, podemos alterar o seu conteúdo de texto ou até mesmo, criar novos elementos filhos para esse elemento html, como também, modificar as informações deste elemento, deletar informações ou deletar até mesmo esse elemento desta página. 
+Vou mostrar mais sobre a manipulação dos elementos do DOM ao decorrer desse capítulo.
 
 ```javascript
 // Selecionar elementos por tag
@@ -60,17 +61,33 @@ let headings = document.getElementsByTagName("h1");
 console.log(headings);
 ```
 
+O resultado da seleção por tag retorna uma listagem de elementos html `h1`, como no exemplo só temos um elemento `h1` na página, será retornada uma lista com somente um valor, e dentro dela, terá todas as propriedades do titulo da página.
+
+<img width="935" alt="Captura de Tela 2024-04-08 às 11 13 57" src="https://github.com/sabrinabm94/javascript/assets/17547039/01479632-9f50-45d3-b2a3-c195ad7c2f15">
+
+### querySelector
 ```javascript
-// Selecionar elementos usando seletores HTML - primeiro elemento
+// Selecionar elementos usando seletores HTML - mostra o primeiro elemento encontrado
 let firstParagraph = document.querySelector("p");
 console.log(firstParagraph);
 ```
 
+Utilizando o `querySelector` para fazer a seleção de um paragrafo na página, temos o retorno da tag `p` desejada, caso tivesse mais de um parágrafo nesse documento html ou seja, múltiplas tags `p`, teríamos como resultado somente um elemento, que seria a primeira tag `p` encontrada. 
+
+<img width="925" alt="Captura de Tela 2024-04-08 às 11 16 48" src="https://github.com/sabrinabm94/javascript/assets/17547039/46d5c375-500a-4968-82d9-d10e9040d78e">
+
+Por isso para selecionar muitos elementos com a mesma tag, ou até, a mesma classe, devemos usar o `querySelectAll`.
+
 ```javascript
-// Selecionar elementos usando seletores HTML - lista de todos os elementos
+// Selecionar elementos usando seletores HTML - lista de todos os elementos encontrados
 let allParagraphs = document.querySelectorAll("p");
 console.log(allParagraphs);
 ```
+
+Já seleção com o `querySelectorAll` temos como resultado uma listagem com todas as tags `p` encontradas na página, como só existe um desse elemento, temos somente uma tag listada no index 0 da listagem de seleção. 
+
+<img width="926" alt="Captura de Tela 2024-04-08 às 11 25 55" src="https://github.com/sabrinabm94/javascript/assets/17547039/7097f05a-6e23-4800-81f2-d4612b7a8a6b">
+
 
 ## 11.4. Manipulação de elementos
 
@@ -84,7 +101,7 @@ newParagraph.textContent = "Novo parágrafo";
 // Adicionar o novo elemento ao DOM
 container.appendChild(newParagraph);
 
-// Remover um elemento existente
+// Remover um elemento filho existente de um elemento pai
 container.removeChild(newParagraph);
 
 // Modificar o conteúdo de um elemento existente
