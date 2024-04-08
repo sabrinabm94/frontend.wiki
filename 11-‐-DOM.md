@@ -119,7 +119,12 @@ newParagraph.textContent = "Novo parágrafo";
 
 // Adicionar o novo elemento ao DOM
 container.appendChild(newParagraph);
+```
 
+<img width="925" alt="Adicionando elemento ao DOM" src="https://github.com/sabrinabm94/javascript/assets/17547039/0cf7168b-2426-4d2d-b502-9b32b4aa02b1">
+
+
+```javascript
 // Remover um elemento filho existente de um elemento pai
 container.removeChild(newParagraph);
 
