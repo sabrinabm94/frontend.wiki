@@ -5,6 +5,8 @@ Neste capítulo, vamos explorar o Document Object Model (DOM) em JavaScript, um 
 
 O DOM, ou Modelo de Objeto de Documento, é uma estrutura em árvore que representa todos os elementos HTML de uma página web. Cada elemento HTML na página é visto como um nó no DOM, proporcionando uma maneira de acessar e manipular dinamicamente o conteúdo, a estrutura e o estilo da página usando JavaScript. Em outras palavras, o DOM fornece uma interface de programação para o HTML, permitindo que desenvolvedores web criem interatividade e dinamismo em suas páginas através da manipulação dos elementos HTML utilizando JavaScript.
 
+No JavaScript, os seletores CSS são utilizados para selecionar elementos HTML de forma dinâmica e interativa, possibilitando a manipulação desses elementos por meio de scripts. Ao usar os seletores CSS em JavaScript, podemos acessar elementos específicos da página com base em critérios como nome da tag, classe, ID, atributos, entre outros. Isso permite que os desenvolvedores criem funcionalidades interativas, modifiquem o conteúdo da página, apliquem estilos dinamicamente, adicionem ou removam elementos do DOM (Document Object Model) e respondam a eventos do usuário, como cliques e teclas pressionadas.
+
 ## 11.2 Hierarquia do DOM
 
 No DOM, os elementos HTML são organizados em uma estrutura hierárquica, onde cada elemento é um nó na árvore do DOM. O nó raiz é o próprio documento HTML, e os nós filhos são os elementos HTML contidos dentro do documento.
@@ -120,6 +122,8 @@ newParagraph.textContent = "Novo parágrafo";
 // Adicionar o novo elemento ao DOM
 container.appendChild(newParagraph);
 ```
+
+Neste exemplo, criamos um novo elemento p com o método `createElement`, e adicionamos um valor de texto pela propriedade `textContent`.
 
 <img width="925" alt="Adicionando elemento ao DOM" src="https://github.com/sabrinabm94/javascript/assets/17547039/0cf7168b-2426-4d2d-b502-9b32b4aa02b1">
 
