@@ -6,6 +6,10 @@ Aqui vamos aprender mais sobre a execução do assincronismo em JavaScript, disc
 
 Quando falamos sobre assincronismo em JavaScript, estamos nos referindo à capacidade do JavaScript de executar várias tarefas ao mesmo tempo, sem esperar que uma tarefa seja concluída antes de iniciar outra. 
 
+O assincronismo desempenha um papel fundamental no JavaScript, permitindo que operações demoradas, como solicitações de rede, sejam executadas em segundo plano, garantindo uma experiência de usuário responsiva e eficiente. 
+
+Essa abordagem não bloqueante é essencial para integrar-se com APIs externas e lidar com eventos em ambientes orientados a eventos, como interfaces de usuário web. Ao evitar bloqueios desnecessários, o assincronismo contribui para um fluxo contínuo de execução e uma experiência de usuário mais fluida.
+
 ## 13.2 Callback
 
 Uma das maneiras mais antigas de lidar com tarefas assíncronas em JavaScript é usando callbacks. Um callback é uma função que é passada como argumento para outra função e é chamada quando uma determinada operação é concluída. No entanto, o uso excessivo de callbacks pode levar a uma situação conhecida como "callback hell", onde várias chamadas de retorno aninhadas tornam o código difícil de ler e dar manutenção.
@@ -15,7 +19,7 @@ Uma das maneiras mais antigas de lidar com tarefas assíncronas em JavaScript é
 function loadUserData(callback) {
     // Simulação de uma operação assíncrona para obter dados do usuário
     setTimeout(() => {
-        const userData = { id: 1, name: 'John Doe' };
+        const userData = { id: 1, name: 'João Paulo' };
         // Chamada do callback com os dados do usuário
         callback(userData);
     }, 1000);
@@ -30,7 +34,11 @@ function processData(userData) {
 loadUserData(processData);
 ```
 
-No exemplo acima, a função `loadUserData` recebe um callback como argumento e simula uma operação assíncrona para obter os dados do usuário. Após obter os dados, ela chama o callback com os dados do usuário como argumento.
+No exemplo acima, a função `loadUserData` recebe um callback como argumento e simula uma operação assíncrona para obter os dados do usuário:
+
+<img width="380" alt="Resultado do Callback" src="https://github.com/sabrinabm94/javascript/assets/17547039/1a206583-b3e7-4fa2-b11a-572215027e68">
+
+Após obter os dados, o código retorna um callback com os dados do usuário como argumento.
 
 ### 13.2.1 Callback hell
 ```javascript
@@ -63,10 +71,16 @@ function loadData() {
 }
 ```
 
+Vamos entender o passo a passo desse exemplo:
+
 - `getUserData()`: Retorna uma Promise que pode estar pendente, resolvida ou rejeitada. É responsável por obter os dados do usuário.
+
 - `additionalData(userData)`: É uma função que recebe os dados do usuário como argumento e retorna uma Promise que pode estar pendente, resolvida ou rejeitada. É responsável por obter dados adicionais relacionados ao usuário.
+
 - `processData(userData, additionalData)`: É uma função que recebe os dados do usuário e os dados adicionais como argumentos e retorna uma Promise que pode estar pendente, resolvida ou rejeitada. É responsável por processar os dados do usuário e adicionais.
+
 - `displayData(processedData)`: É uma função que recebe os dados processados como argumento e os exibe na interface do usuário.
+
 - `catch(handleError)`: Captura e trata erros que ocorrem durante o processamento dos dados.
 
 ### 13.4 Observables
