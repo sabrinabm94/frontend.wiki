@@ -149,24 +149,7 @@ Já no exemplo acima, estamos removendo o elemento `p` que se tornou um filho do
 
 <img width="922" alt="Remoção de elemento filho" src="https://github.com/sabrinabm94/javascript/assets/17547039/869fac9f-b31c-431d-a6d5-805cc4416560">
 
-
-## 11.5. Eventos
-
-Os eventos permitem que você crie interatividade em suas páginas web, respondendo a ações do usuário, como cliques, mouseovers e teclas pressionadas.
-
-```javascript
-// Adicionar um evento de clique a um botão
-button.addEventListener("click", function() {
-    console.log("Botão clicado!");
-});
-
-// Adicionar um evento de mouseover a uma imagem
-image.addEventListener("mouseover", function() {
-    console.log("Mouse sobre a imagem!");
-});
-```
-
-## 11.6. Estilos CSS
+## 11.5 Estilos CSS
 
 Podemos alterar os estilos CSS dos elementos do DOM usando JavaScript para criar efeitos visuais dinâmicos em nossas páginas web.
 
@@ -181,33 +164,20 @@ newParagraph.style.width = "200px";
 firstParagraph.style.display = "none";
 ```
 
-Vamos criar um exemplo prático de manipulação do DOM para adicionar um novo item a uma lista quando um botão for clicado.
+## 11.6 Eventos
 
-```html
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Manipulação do DOM</title>
-</head>
-<body>
-    <ul id="lista">
-        <li>Item 1</li>
-        <li>Item 2</li>
-    </ul>
-    <button id="botao">Adicionar Item</button>
+Os eventos permitem que você crie interatividade em suas páginas web, respondendo a ações do usuário, como cliques, mouseovers e teclas pressionadas.
 
-    <script>
-        let button = document.getElementById("botao");
-        let list = document.getElementById("lista");
+```javascript
+// Adicionar um evento de clique a um botão
+button.addEventListener("click", function() {
+    console.log("Botão clicado!");
+});
 
-        button.addEventListener("click", function() {
-            let newItem = document.createElement("li");
-            newItem.textContent = "Novo item";
-            list.appendChild(newItem);
-        });
-    </script>
-</body>
-</html>
+// Adicionar um evento de mouseover a uma imagem
+image.addEventListener("mouseover", function() {
+    console.log("Mouse sobre a imagem!");
+});
 ```
 
 O DOM é uma parte fundamental do desenvolvimento web com JavaScript, e dominá-lo permitirá que você crie páginas web dinâmicas e interativas. Continuar explorando e praticando os conceitos apresentados neste capítulo será fundamental para o seu crescimento como desenvolvedor web. No próximo capítulo, exploraremos um conceito fundamental no desenvolvimento web: a diferença entre operações assíncronas e síncronas em JavaScript. Vamos entender como lidar com tarefas que podem ocorrer simultaneamente ou que precisam ser executadas em sequência, o que é essencial para criar aplicativos web performáticas e eficientes.
