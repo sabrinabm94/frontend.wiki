@@ -150,34 +150,117 @@ Já no exemplo acima, estamos removendo o elemento `p` que se tornou um filho do
 <img width="922" alt="Remoção de elemento filho" src="https://github.com/sabrinabm94/javascript/assets/17547039/869fac9f-b31c-431d-a6d5-805cc4416560">
 
 ## 11.5 Estilos CSS
+O CSS, ou Cascading Style Sheets, é uma linguagem de folha de estilo utilizada para estilizar documentos HTML e XML. Ele define como os elementos HTML devem ser exibidos na página, controlando aspectos visuais como cores, fontes, espaçamentos, alinhamentos e tamanhos. O CSS separa o conteúdo estrutural de um documento da sua apresentação visual, permitindo que os desenvolvedores criem layouts consistentes e atraentes para páginas da web. 
 
 Podemos alterar os estilos CSS dos elementos do DOM usando JavaScript para criar efeitos visuais dinâmicos em nossas páginas web.
 
 ```javascript
 // Alterar a cor de fundo de um elemento
 container.style.backgroundColor = "lightblue";
+```
 
+É possível alterar cores manipulando o css utilizando o Javascript. Neste exemplo, alteramos a cor do fundo do elemento container para azul claro:
+
+<img width="923" alt="Exemplo de alteração de cor com Javascript" src="https://github.com/sabrinabm94/javascript/assets/17547039/edb482a4-3b3c-4d62-81c7-f84e00ae415f">
+
+
+```javascript
 // Alterar a largura de um elemento
-newParagraph.style.width = "200px";
+let firstParagraph = document.querySelector(".paragraph");
+firstParagraph.style.fontSize = "25px";
+```
 
+Aqui alteramos o tamanho da fonte do parágrafo, aumentando para o tamanho de 25px usando a propriedade `fontSize`:
+
+<img width="927" alt="Exemplo de alteração de fonte com Javascript" src="https://github.com/sabrinabm94/javascript/assets/17547039/1d94b7a5-9274-447d-b291-a15fb59b682b">
+
+```javascript
 // Ocultar um elemento
 firstParagraph.style.display = "none";
 ```
+
+Para alterar a visibilidade de um elemento, podemos alterar sua propriedade de display para `none`, e assim ocultar elementos na tela:
+
+<img width="921" alt="Exemplo de alteração de display com Javascript" src="https://github.com/sabrinabm94/javascript/assets/17547039/4a06b93f-c004-4d79-b3ff-44437938b7ca">
+
+Aqui, ofereci uma breve introdução ao CSS aplicado com o JavaScript. Se você está interessado em explorar mais sobre o mundo do CSS e suas possibilidades, convido você a acompanhar minhas futuras publicações. Juntos, vamos mergulhar mais fundo nesse fascinante universo do design web!
 
 ## 11.6 Eventos
 
 Os eventos permitem que você crie interatividade em suas páginas web, respondendo a ações do usuário, como cliques, mouseovers e teclas pressionadas.
 
-```javascript
-// Adicionar um evento de clique a um botão
-button.addEventListener("click", function() {
-    console.log("Botão clicado!");
-});
+### 11.6.1 Evento de clique (click):
+Este é o evento que será acionado quando o elemento selecionado é clicado.
 
-// Adicionar um evento de mouseover a uma imagem
-image.addEventListener("mouseover", function() {
-    console.log("Mouse sobre a imagem!");
+```javascript
+// Selecionando o botão pelo ID
+const button = document.getElementById('myButton');
+
+// Adicionando um ouvinte de evento de clique ao botão
+button.addEventListener('click', () => {
+  console.log('O botão foi clicado!');
 });
+```
+Este código adiciona um ouvinte de evento (listener) de clique a um botão com o ID "myButton". Quando o botão é clicado, uma mensagem é exibida no console.
+
+### 11.6.2 Evento de envio de formulário (submit):
+Quando um formulário (form) é enviado, esse evento é acionado.
+
+Código HTML do formulário:
+```html
+<form id="myForm">
+  <input type="text" name="username">
+  <button type="submit">Submit</button>
+</form>
+```
+
+```javascript
+// Selecionando o formulário pelo ID
+const form = document.getElementById('myForm');
+
+// Adicionando um ouvinte de evento de submissão ao formulário
+form.addEventListener('submit', (event) => {
+  event.preventDefault(); 
+  // Evita o comportamento padrão de envio do formulário
+  console.log('Formulário enviado!');
+});
+```
+
+Quando esse formulário é enviado, uma mensagem é exibida no console. O método `preventDefault()` é usado para evitar o comportamento padrão de envio do formulário, ou seja, ao usar esse método quando um formulário é enviado, a página é não será recarregada.
+
+### 3. Evento de foco (focus):
+Este evento é acionado quando um elemento recebe foco.
+
+```html
+<input type="text" id="myInput" placeholder="Digite algo...">
+```
+
+```javascript
+// Selecionando o input pelo ID
+const input = document.getElementById('myInput');
+
+// Adicionando um ouvinte de evento de foco ao input
+input.addEventListener('focus', () => {
+  console.log('Input recebeu foco!');
+});
+```
+
+Quando o campo de entrada recebe foco, uma mensagem é exibida no console.
+
+### 4. Evento de tecla pressionada (keydown):
+Este evento é acionado quando uma tecla é pressionada enquanto o elemento está focado.
+
+```javascript
+// Selecionando o input pelo ID
+const input = document.getElementById('myInput');
+
+// Adicionando um ouvinte de evento de tecla pressionada ao input
+input.addEventListener('keydown', (event) => {
+  console.log(`Tecla pressionada: ${event.key}`);
+});
+```
+
+Neste exemplo, quando uma tecla é pressionada enquanto o campo de entrada está focado, a tecla pressionada é exibida no console.
 ```
 
 O DOM é uma parte fundamental do desenvolvimento web com JavaScript, e dominá-lo permitirá que você crie páginas web dinâmicas e interativas. Continuar explorando e praticando os conceitos apresentados neste capítulo será fundamental para o seu crescimento como desenvolvedor web. No próximo capítulo, exploraremos um conceito fundamental no desenvolvimento web: a diferença entre operações assíncronas e síncronas em JavaScript. Vamos entender como lidar com tarefas que podem ocorrer simultaneamente ou que precisam ser executadas em sequência, o que é essencial para criar aplicativos web performáticas e eficientes.
