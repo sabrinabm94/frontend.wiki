@@ -188,9 +188,14 @@ Aqui, ofereci uma breve introdução ao CSS aplicado com o JavaScript. Se você 
 ## 11.6 Eventos
 
 Os eventos permitem que você crie interatividade em suas páginas web, respondendo a ações do usuário, como cliques, mouseovers e teclas pressionadas.
+Para isso, vamos ir adicionando alguns elementos html no nosso exemplo de código anterior, para ir desenvolvendo os exemplos desse capítulo.
 
 ### 11.6.1 Evento de clique (click):
 Este é o evento que será acionado quando o elemento selecionado é clicado.
+
+```html
+  <button id="myButton">Clique Aqui</button>
+```
 
 ```javascript
 // Selecionando o botão pelo ID
@@ -201,12 +206,15 @@ button.addEventListener('click', () => {
   console.log('O botão foi clicado!');
 });
 ```
-Este código adiciona um ouvinte de evento (listener) de clique a um botão com o ID "myButton". Quando o botão é clicado, uma mensagem é exibida no console.
+
+O código adiciona um ouvinte de evento (listener) de clique a um botão com o ID "myButton". Quando o botão é clicado, uma mensagem é exibida no console:
+
+<img width="931" alt="Resultado do evento de clique" src="https://github.com/sabrinabm94/javascript/assets/17547039/83845fdb-66bb-4946-9394-6e20da741751">
+
 
 ### 11.6.2 Evento de envio de formulário (submit):
 Quando um formulário (form) é enviado, esse evento é acionado.
 
-Código HTML do formulário:
 ```html
 <form id="myForm">
   <input type="text" name="username">
@@ -226,7 +234,12 @@ form.addEventListener('submit', (event) => {
 });
 ```
 
-Quando esse formulário é enviado, uma mensagem é exibida no console. O método `preventDefault()` é usado para evitar o comportamento padrão de envio do formulário, ou seja, ao usar esse método quando um formulário é enviado, a página é não será recarregada.
+Quando o formulário é enviado, uma mensagem é exibida no console:
+
+<img width="935" alt="Resultado do evento enviar formulário" src="https://github.com/sabrinabm94/javascript/assets/17547039/69cf8a09-e14a-4176-8b53-1be6444204bc">
+
+
+O método `preventDefault()` é usado para evitar o comportamento padrão de envio do formulário, ou seja, ao usar esse método quando um formulário é enviado, a página é não será recarregada.
 
 ### 11.6.3 Evento de foco (focus):
 Quando o elemento indicado recebe o foco, pelo mouse ou pelo tab do teclado, esse evento é acionado.
@@ -245,7 +258,9 @@ input.addEventListener('focus', () => {
 });
 ```
 
-Quando o input com id `myInput` recebe foco, uma mensagem é exibida no console do navegador.
+Quando o input com id `myInput` recebe foco, uma mensagem é exibida no console do navegador: 
+
+<img width="935" alt="Resultado do evento de foco" src="https://github.com/sabrinabm94/javascript/assets/17547039/8478a7f0-2433-4c45-9c2f-86ec56c2549b">
 
 ### 11.6.4 Evento de tecla pressionada (keydown):
 Esse evento é disparado quando uma tecla do teclado é pressionada. Ele é acionado quando a tecla é pressionada para baixo e antes que a tecla seja liberada. Cada pressionamento de tecla dispara esse evento, independentemente de onde o foco está na página.
@@ -260,7 +275,28 @@ input.addEventListener('keydown', (event) => {
 });
 ```
 
-Neste exemplo, quando uma tecla é pressionada enquanto o campo de entrada está focado, a tecla pressionada é exibida no console.
+Neste exemplo, quando uma tecla é pressionada, seu nome é impresso no console:
+
+<img width="935" alt="Resultado de pressionar tecla" src="https://github.com/sabrinabm94/javascript/assets/17547039/d5cf7583-81e7-4921-a0bb-b51faf2400b9">
 ```
 
-O DOM é uma parte fundamental do desenvolvimento web com JavaScript, e dominá-lo permitirá que você crie páginas web dinâmicas e interativas. Continuar explorando e praticando os conceitos apresentados neste capítulo será fundamental para o seu crescimento como desenvolvedor web. No próximo capítulo, exploraremos um conceito fundamental no desenvolvimento web: a diferença entre operações assíncronas e síncronas em JavaScript. Vamos entender como lidar com tarefas que podem ocorrer simultaneamente ou que precisam ser executadas em sequência, o que é essencial para criar aplicativos web performáticas e eficientes.
+### 11.6.5 Outros eventos
+Além dos principais eventos já comentados nesse capítulos, temos mais alguns eventos interessantes para enriquecer as interações do usuário com aplicativos web:
+
+Aqui está a tabela atualizada com a nova coluna de exemplos de código para cada evento:
+
+| Evento          | Descrição                                                                       | Exemplo de Código                                                     |
+|-----------------|---------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| mouseover       | Ocorre quando o ponteiro do mouse está sobre o elemento.                        | ```javascript document.getElementById("elementId").addEventListener("mouseover", function(event) { console.log("Mouse sobre o elemento"); }); ```       |
+| mouseout        | Ocorre quando o ponteiro do mouse deixa o elemento.                             | ```javascript document.getElementById("elementId").addEventListener("mouseout", function(event) { console.log("Mouse fora do elemento"); }); ```       |
+| change          | Ocorre quando o valor de um elemento muda (para elementos de formulário).       | ```javascript document.getElementById("inputId").addEventListener("change", function(event) { console.log("Valor alterado"); }); ``` |
+| load            | Ocorre quando um recurso e todos os seus recursos dependentes foram carregados. | ```javascript window.addEventListener("load", function(event) { console.log("Página carregada"); }); ```        |
+| scroll          | Ocorre quando o usuário rola a página.                                          | ```javascript window.addEventListener("scroll", function(event) { console.log("Rolagem da página"); }); ```          |
+| focusin         | Ocorre quando um elemento ou um de seus descendentes ganha foco.                | ```javascript document.getElementById("elementId").addEventListener("focusin", function(event) { console.log("Elemento focado"); }); ```          |
+| focusout        | Ocorre quando um elemento ou um de seus descendentes perde o foco.              | ```javascript document.getElementById("elementId").addEventListener("focusout", function(event) { console.log("Elemento perdeu o foco"); }); ``` |
+| input           | Ocorre quando o valor de um elemento de entrada muda.                            | ```javascript document.getElementById("inputId").addEventListener("input", function(event) { console.log("Valor de entrada alterado"); }); ``` |
+
+
+Aqui vimos alguns dos principais eventos em Javascript, temos muitos outros dos aqui apresentados, continue estudando o universo Javascript para expandir os seus conhecimentos!
+
+No próximo capítulo, exploraremos um conceito fundamental no desenvolvimento web: a diferença entre operações assíncronas e síncronas em JavaScript. Vamos entender como lidar com tarefas que podem ocorrer simultaneamente ou que precisam ser executadas em sequência, o que é essencial para criar aplicativos web performáticas e eficientes.
