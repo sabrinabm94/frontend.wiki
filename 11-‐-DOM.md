@@ -212,7 +212,7 @@ O código adiciona um ouvinte de evento (listener) de clique a um botão com o I
 <img width="931" alt="Resultado do evento de clique" src="https://github.com/sabrinabm94/javascript/assets/17547039/83845fdb-66bb-4946-9394-6e20da741751">
 
 
-### 11.6.2 Evento de envio de formulário (submit):
+### 11.6.2 Evento de envio de formulário (submit)
 Quando um formulário (form) é enviado, esse evento é acionado.
 
 ```html
@@ -241,7 +241,7 @@ Quando o formulário é enviado, uma mensagem é exibida no console:
 
 O método `preventDefault()` é usado para evitar o comportamento padrão de envio do formulário, ou seja, ao usar esse método quando um formulário é enviado, a página é não será recarregada.
 
-### 11.6.3 Evento de foco (focus):
+### 11.6.3 Evento de foco (focus)
 Quando o elemento indicado recebe o foco, pelo mouse ou pelo tab do teclado, esse evento é acionado.
 
 ```html
@@ -262,7 +262,7 @@ Quando o input com id `myInput` recebe foco, uma mensagem é exibida no console 
 
 <img width="935" alt="Resultado do evento de foco" src="https://github.com/sabrinabm94/javascript/assets/17547039/8478a7f0-2433-4c45-9c2f-86ec56c2549b">
 
-### 11.6.4 Evento de tecla pressionada (keydown):
+### 11.6.4 Evento de tecla pressionada (keydown)
 Esse evento é disparado quando uma tecla do teclado é pressionada. Ele é acionado quando a tecla é pressionada para baixo e antes que a tecla seja liberada. Cada pressionamento de tecla dispara esse evento, independentemente de onde o foco está na página.
 
 ```javascript
