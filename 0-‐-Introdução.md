@@ -237,13 +237,37 @@ Ao longo deste livro, abordaremos de forma clara e simples cada conceito, fornec
 
     11.2 Hierarquia do DOM
 
-    11.3 Seleção de elementos
+    11.3. Seleção de elementos
 
-    11.4 Manipulação de elementos
+         11.3.1 getElements
 
-    11.5 Eventos
+              11.3.1.1 getElementById
 
-    11.6 Estilos CSS
+              11.3.1.2 getElementsByClassName
+
+              11.3.1.3 getElementsByTagName
+
+         11.3.2 querySelector
+
+              11.3.2.1 querySelector
+
+              11.3.2.2 querySelectorAll
+
+    11.4. Manipulação de elementos
+
+    11.5 Estilos CSS
+    
+    11.6 Eventos
+
+         11.6.1 Evento de clique (click)
+
+         11.6.2 Evento de envio de formulário (submit)
+
+         11.6.3 Evento de foco (focus)
+
+         11.6.4 Evento de tecla pressionada (keydown)
+
+         11.6.5 Outros eventos
 
 12. **Síncrono vs Assíncrono no Javascript**
 
