@@ -287,14 +287,14 @@ Aqui está a tabela atualizada com a nova coluna de exemplos de código para cad
 
 | Evento          | Descrição                                                                       | Exemplo de Código                                                     |
 |-----------------|---------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| mouseover       | Ocorre quando o ponteiro do mouse está sobre o elemento.                        | ```javascript document.getElementById("elementId").addEventListener("mouseover", function(event) { console.log("Mouse sobre o elemento"); }); ```       |
-| mouseout        | Ocorre quando o ponteiro do mouse deixa o elemento.                             | ```javascript document.getElementById("elementId").addEventListener("mouseout", function(event) { console.log("Mouse fora do elemento"); }); ```       |
-| change          | Ocorre quando o valor de um elemento muda (para elementos de formulário).       | ```javascript document.getElementById("inputId").addEventListener("change", function(event) { console.log("Valor alterado"); }); ``` |
-| load            | Ocorre quando um recurso e todos os seus recursos dependentes foram carregados. | ```javascript window.addEventListener("load", function(event) { console.log("Página carregada"); }); ```        |
-| scroll          | Ocorre quando o usuário rola a página.                                          | ```javascript window.addEventListener("scroll", function(event) { console.log("Rolagem da página"); }); ```          |
-| focusin         | Ocorre quando um elemento ou um de seus descendentes ganha foco.                | ```javascript document.getElementById("elementId").addEventListener("focusin", function(event) { console.log("Elemento focado"); }); ```          |
-| focusout        | Ocorre quando um elemento ou um de seus descendentes perde o foco.              | ```javascript document.getElementById("elementId").addEventListener("focusout", function(event) { console.log("Elemento perdeu o foco"); }); ``` |
-| input           | Ocorre quando o valor de um elemento de entrada muda.                            | ```javascript document.getElementById("inputId").addEventListener("input", function(event) { console.log("Valor de entrada alterado"); }); ``` |
+| mouseover       | Ocorre quando o ponteiro do mouse está sobre o elemento.                        |  document.getElementById("elementId").addEventListener("mouseover", function(event) { console.log("Mouse sobre o elemento"); });      |
+| mouseout        | Ocorre quando o ponteiro do mouse deixa o elemento.                             |  document.getElementById("elementId").addEventListener("mouseout", function(event) { console.log("Mouse fora do elemento"); });        |
+| change          | Ocorre quando o valor de um elemento muda (para elementos de formulário).       | document.getElementById("inputId").addEventListener("change", function(event) { console.log("Valor alterado"); });  |
+| load            | Ocorre quando um recurso e todos os seus recursos dependentes foram carregados. |  window.addEventListener("load", function(event) { console.log("Página carregada"); });         |
+| scroll          | Ocorre quando o usuário rola a página.                                          | window.addEventListener("scroll", function(event) { console.log("Rolagem da página"); });           |
+| focusin         | Ocorre quando um elemento ou um de seus descendentes ganha foco.                |  document.getElementById("elementId").addEventListener("focusin", function(event) { console.log("Elemento focado"); });           |
+| focusout        | Ocorre quando um elemento ou um de seus descendentes perde o foco.              |  document.getElementById("elementId").addEventListener("focusout", function(event) { console.log("Elemento perdeu o foco"); });  |
+| input           | Ocorre quando o valor de um elemento de entrada muda.                            | ` document.getElementById("inputId").addEventListener("input", function(event) { console.log("Valor de entrada alterado"); });  |
 
 
 Aqui vimos alguns dos principais eventos em Javascript, temos muitos outros dos aqui apresentados, continue estudando o universo Javascript para expandir os seus conhecimentos!
