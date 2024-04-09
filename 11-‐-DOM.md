@@ -294,7 +294,7 @@ Aqui está a tabela atualizada com a nova coluna de exemplos de código para cad
 | scroll          | Ocorre quando o usuário rola a página.                                          | window.addEventListener("scroll", function(event) { console.log("Rolagem da página"); });           |
 | focusin         | Ocorre quando um elemento ou um de seus descendentes ganha foco.                |  document.getElementById("elementId").addEventListener("focusin", function(event) { console.log("Elemento focado"); });           |
 | focusout        | Ocorre quando um elemento ou um de seus descendentes perde o foco.              |  document.getElementById("elementId").addEventListener("focusout", function(event) { console.log("Elemento perdeu o foco"); });  |
-| input           | Ocorre quando o valor de um elemento de entrada muda.                            | ` document.getElementById("inputId").addEventListener("input", function(event) { console.log("Valor de entrada alterado"); });  |
+| input           | Ocorre quando o valor de um elemento de entrada muda.                            |  document.getElementById("inputId").addEventListener("input", function(event) { console.log("Valor de entrada alterado"); });  |
 
 
 Aqui vimos alguns dos principais eventos em Javascript, temos muitos outros dos aqui apresentados, continue estudando o universo Javascript para expandir os seus conhecimentos!
