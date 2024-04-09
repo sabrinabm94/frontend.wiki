@@ -116,25 +116,39 @@ Podemos adicionar, remover e modificar elementos no DOM usando JavaScript.
 
 ```javascript
 // Criar um novo elemento
-let newParagraph = document.createElement("p");
-newParagraph.textContent = "Novo parágrafo";
+let newParagraph = document.createElement("p"); 
+// criação do elemento do parágrafo
+
+newParagraph.textContent = "Novo parágrafo"; 
+// adição de um texto para o parágrafo
 
 // Adicionar o novo elemento ao DOM
-container.appendChild(newParagraph);
+container.appendChild(newParagraph); 
+// anexo do elemento de parágrafo criado ao container
 ```
 
 Neste exemplo, criamos um novo elemento p com o método `createElement`, e adicionamos um valor de texto pela propriedade `textContent`.
 
 <img width="925" alt="Adicionando elemento ao DOM" src="https://github.com/sabrinabm94/javascript/assets/17547039/0cf7168b-2426-4d2d-b502-9b32b4aa02b1">
 
+```javascript
+// Modificar o conteúdo de um elemento existente
+firstParagraph.textContent = "Parágrafo modificado";
+```
+
+No código acima, temos um parágrafo sem texto criado, e com o método `textContent` atribuímos um novo texto ao elemento `p`:
+
+<img width="931" alt="Adição de texto ao parágrafo" src="https://github.com/sabrinabm94/javascript/assets/17547039/17e91321-534a-4ffe-af1b-224b6d65f325">
 
 ```javascript
 // Remover um elemento filho existente de um elemento pai
 container.removeChild(newParagraph);
-
-// Modificar o conteúdo de um elemento existente
-firstParagraph.textContent = "Parágrafo modificado";
 ```
+
+Já no exemplo acima, estamos removendo o elemento `p` que se tornou um filho do elemento `container` após usarmos a função `appendChild`:
+
+<img width="922" alt="Remoção de elemento filho" src="https://github.com/sabrinabm94/javascript/assets/17547039/869fac9f-b31c-431d-a6d5-805cc4416560">
+
 
 ## 11.5. Eventos
 
