@@ -19,7 +19,12 @@ syncTask();
 console.log('Fim do programa.');
 ```
 
-Neste exemplo, a função `syncTask` é executada de forma síncrona. O programa aguarda a conclusão dessa função antes de imprimir "Fim do programa." no console. Isso acontece porque o JavaScript executa o código de maneira sequencial, de cima para baixo, uma função de cada vez.
+Neste exemplo, a função `syncTask` é executada de forma síncrona: 
+
+<img width="922" alt="Resultado de função síncrona" src="https://github.com/sabrinabm94/javascript/assets/17547039/c45bb47b-227b-4925-b187-b8b235de6ece">
+
+
+O programa acima aguarda a conclusão dessa função antes de imprimir "Fim do programa." no console. Isso acontece porque o JavaScript executa o código de maneira sequencial, de cima para baixo, uma função de cada vez.
 
 ## 12.2 Assíncrono (Async)
 
@@ -39,7 +44,11 @@ asyncTask();
 console.log('Fim do programa.');
 ```
 
-Neste exemplo, a função `asyncTask` é executada de forma assíncrona usando `setTimeout`. O programa não espera pela conclusão dessa função e continua a executar, imprimindo "Fim do programa." no console imediatamente após chamar `asyncTask`.
+Neste exemplo, a função `asyncTask` é executada de forma assíncrona usando `setTimeout`:
+
+<img width="921" alt="Resultado de função assíncrona" src="https://github.com/sabrinabm94/javascript/assets/17547039/c877544f-eb75-41d2-8802-9acda08d5ea9">
+
+O programa não espera pela conclusão dessa função e continua a executar, imprimindo "Fim do programa." no console imediatamente após chamar `asyncTask`.
 
 ## 12.3 Síncrono vs Assíncrono
 
