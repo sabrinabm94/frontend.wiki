@@ -228,8 +228,8 @@ form.addEventListener('submit', (event) => {
 
 Quando esse formulário é enviado, uma mensagem é exibida no console. O método `preventDefault()` é usado para evitar o comportamento padrão de envio do formulário, ou seja, ao usar esse método quando um formulário é enviado, a página é não será recarregada.
 
-### 3. Evento de foco (focus):
-Este evento é acionado quando um elemento recebe foco.
+### 11.6.3 Evento de foco (focus):
+Quando o elemento indicado recebe o foco, pelo mouse ou pelo tab do teclado, esse evento é acionado.
 
 ```html
 <input type="text" id="myInput" placeholder="Digite algo...">
@@ -245,10 +245,10 @@ input.addEventListener('focus', () => {
 });
 ```
 
-Quando o campo de entrada recebe foco, uma mensagem é exibida no console.
+Quando o input com id `myInput` recebe foco, uma mensagem é exibida no console do navegador.
 
-### 4. Evento de tecla pressionada (keydown):
-Este evento é acionado quando uma tecla é pressionada enquanto o elemento está focado.
+### 11.6.4 Evento de tecla pressionada (keydown):
+Esse evento é disparado quando uma tecla do teclado é pressionada. Ele é acionado quando a tecla é pressionada para baixo e antes que a tecla seja liberada. Cada pressionamento de tecla dispara esse evento, independentemente de onde o foco está na página.
 
 ```javascript
 // Selecionando o input pelo ID
